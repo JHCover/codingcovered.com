@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why a Person · Coding Covered</title>
+<meta name="description" content="Why hire a developer when AI writes the code? A straight answer from Jared Cover, a software engineer who builds with Claude Code and takes fixed-price and contract work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #f2f4f7;
+  --paper-2: #e6eaf0;
+  --ink: #0f1729;
+  --text: #1e283b;
+  --muted: #566074;
+  --rule: #cbd2dd;
+  --rule-strong: #8e98ab;
+  --pencil: #2346c4;
+  --pencil-wash: #d2dff8;
+  --todo-bg: #ffe14d;
+  --todo-ink: #241d00;
+  --todo-line: #8a7300;
+  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans: "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
+  --measure: 37rem;
+  --note-gap: 2.75rem;
+  --note-w: 13rem;
+  --toc-w: 11.5rem;
+  --toc-gap: 3.5rem;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0d121c;
+    --paper-2: #161d2a;
+    --ink: #f0f3f8;
+    --text: #d2d9e5;
+    --muted: #98a2b5;
+    --rule: #283143;
+    --rule-strong: #4c576d;
+    --pencil: #93b0ff;
+    --pencil-wash: #223260;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0d121c;
+  --paper-2: #161d2a;
+  --ink: #f0f3f8;
+  --text: #d2d9e5;
+  --muted: #98a2b5;
+  --rule: #283143;
+  --rule-strong: #4c576d;
+  --pencil: #93b0ff;
+  --pencil-wash: #223260;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+@media (min-width: 600px) { body { font-size: 1.1875rem; } }
+img { max-width: 100%; height: auto; display: block; }
+p { margin: 0 0 1.05em; }
+a { color: var(--pencil); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--pencil); outline-offset: 3px; border-radius: 2px; }
+strong { font-weight: 620; color: var(--ink); }
+
+.skip {
+  position: absolute; left: 16px; top: -120px; z-index: 10;
+  background: var(--ink); color: var(--paper); padding: .55rem .9rem;
+  font-family: var(--sans); font-size: .9rem; text-decoration: none;
+}
+.skip:focus { top: 12px; }
+
+/* ---------- frame ---------- */
+.wrap { margin: 0 auto; padding: 0 16px; max-width: calc(var(--measure) + 32px); }
+@media (min-width: 600px) { .wrap { padding: 0 2.5rem; max-width: calc(var(--measure) + 5rem); } }
+@media (min-width: 960px) { .wrap { max-width: calc(var(--measure) + var(--note-gap) + var(--note-w) + 5rem); } }
+@media (min-width: 1200px) { .wrap { max-width: calc(var(--toc-w) + var(--toc-gap) + var(--measure) + var(--note-gap) + var(--note-w) + 5rem); } }
+
+.masthead {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+  gap: .4rem 1.5rem; padding: 1.3rem 0 1.1rem; border-bottom: 1px solid var(--rule);
+  font-family: var(--sans);
+}
+.brand {
+  color: var(--ink); text-decoration: none; font-weight: 650;
+  font-size: .76rem; letter-spacing: .14em; text-transform: uppercase;
+}
+.brand span { color: var(--pencil); padding: 0 .3em; }
+.topnav { display: flex; flex-wrap: wrap; gap: .2rem 1.25rem; font-size: .85rem; }
+.topnav a { color: var(--muted); text-decoration: none; }
+.topnav a:hover { color: var(--pencil); text-decoration: underline; }
+
+/* ---------- hero ---------- */
+.hero { padding: 2.75rem 0 2.25rem; border-bottom: 1px solid var(--rule); }
+@media (min-width: 960px) { .hero { padding: 5rem 0 3.25rem; } }
+.kicker {
+  font-family: var(--sans); font-size: .74rem; font-weight: 650;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--pencil); margin: 0 0 1.1rem;
+}
+h1 {
+  font-family: var(--serif); font-weight: 320;
+  font-size: clamp(2.6rem, 1.25rem + 5.4vw, 5.75rem);
+  line-height: .99; letter-spacing: -.03em; color: var(--ink);
+  margin: 0; max-width: 15ch; text-wrap: balance;
+}
+h1 em { font-style: italic; font-weight: 300; letter-spacing: -.035em; }
+.dek {
+  font-size: clamp(1.2rem, 1.02rem + .7vw, 1.5rem); line-height: 1.45; color: var(--text);
+  max-width: 34em; margin: 1.6rem 0 0;
+}
+@media (min-width: 960px) { .dek { margin-top: 2.25rem; } }
+.byline {
+  display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; margin: 1.75rem 0 0;
+  font-family: var(--sans); font-size: .84rem; line-height: 1.45; color: var(--muted);
+}
+.byline b { color: var(--ink); font-weight: 600; }
+
+/* ---------- body layout ---------- */
+@media (min-width: 1200px) {
+  .layout { display: grid; grid-template-columns: var(--toc-w) minmax(0, 1fr); column-gap: var(--toc-gap); }
+}
+
+/* contents */
+.toc { font-family: var(--sans); font-size: .9rem; line-height: 1.35; }
+.toc-label {
+  font-size: .7rem; font-weight: 650; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 .5rem;
+}
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc a { display: block; padding: .38rem 0; color: var(--muted); text-decoration: none; }
+.toc a:hover { color: var(--ink); text-decoration: underline; }
+.toc a[aria-current] { color: var(--pencil); font-weight: 600; }
+.toc .sub { display: none; }
+.toc-mail { margin: 1.25rem 0 0; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .8rem; color: var(--muted); }
+.toc-mail a { display: inline; padding: 0; color: var(--pencil); text-decoration: underline; overflow-wrap: anywhere; }
+@media (max-width: 1199.98px) {
+  .toc { padding: 1.4rem 0 .4rem; border-bottom: 1px solid var(--rule); }
+  .toc ol { columns: 2 12rem; column-gap: 2rem; }
+  .toc li { break-inside: avoid; }
+  .toc-mail { display: none; }
+}
+@media (min-width: 1200px) {
+  .toc { padding-top: 4.4rem; }
+  .toc-inner {
+    position: sticky; top: 2rem;
+    max-height: calc(100vh - 3rem); overflow-y: auto;
+  }
+  .toc .sub { display: block; margin: .1rem 0 .35rem; }
+  .toc .sub a { padding: .2rem 0 .2rem .85rem; font-size: .8rem; border-left: 1px solid var(--rule); }
+  .toc .sub a[aria-current] { border-left-color: var(--pencil); }
+}
+
+/* article + margin notes */
+.article { max-width: var(--measure); }
+section { display: flow-root; margin-top: 3.75rem; padding-top: 1.6rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+section:first-child { border-top: 0; padding-top: 0; margin-top: 2.5rem; }
+@media (min-width: 960px) {
+  .article { max-width: none; }
+  section { padding-right: calc(var(--note-gap) + var(--note-w)); margin-top: 4.5rem; }
+  section:first-child { margin-top: 4.4rem; }
+  .note { float: right; clear: right; width: var(--note-w); margin: .3rem calc(-1 * (var(--note-gap) + var(--note-w))) 1.25rem 0; }
+  section .wide { clear: both; margin-right: calc(-1 * (var(--note-gap) + var(--note-w))); }
+}
+
+h2 {
+  font-family: var(--serif); font-weight: 360;
+  font-size: clamp(1.9rem, 1.35rem + 1.8vw, 2.7rem);
+  line-height: 1.08; letter-spacing: -.02em; color: var(--ink); margin: 0 0 1.4rem;
+  text-wrap: balance;
+}
+h3 { font-family: var(--serif); color: var(--ink); }
+
+.lede::first-letter {
+  float: left; font-size: 3.75em; line-height: .8; font-weight: 300;
+  color: var(--pencil); margin: .07em .05em 0 -.02em;
+}
+.hl {
+  background: linear-gradient(transparent 56%, var(--pencil-wash) 56%, var(--pencil-wash) 94%, transparent 94%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .06em;
+}
+
+/* small sans notes (ledgers) */
+.note { font-family: var(--sans); font-size: .82rem; line-height: 1.42; color: var(--muted); }
+.note-label { font-size: .68rem; font-weight: 650; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; line-height: 1.4; }
+.ledger dl { margin: 0; }
+.ledger dl div { padding: .5rem 0; border-top: 1px solid var(--rule); }
+.ledger dt { font-family: var(--serif); font-size: 1.55rem; font-weight: 340; line-height: 1.05; color: var(--pencil); letter-spacing: -.01em; font-variant-numeric: lining-nums; }
+.ledger dd { margin: .15rem 0 0; }
+.note-foot { margin: .5rem 0 0; padding-top: .5rem; border-top: 1px solid var(--rule); }
+@media (max-width: 959.98px) {
+  .note { margin: 1.5rem 0; padding: 1rem 0 .25rem; border-top: 1px solid var(--rule-strong); }
+  .ledger dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); column-gap: 1.25rem; }
+  .project { display: flex; flex-direction: column; }
+  .project > .note { order: 2; margin-top: .25rem; }
+}
+
+/* the seven slips */
+.intro-seven { margin-bottom: .5rem; }
+.slip { margin-top: 3.1rem; scroll-margin-top: 1rem; }
+.slip h3 {
+  font-style: italic; font-weight: 420;
+  font-size: clamp(1.45rem, 1.2rem + .8vw, 1.8rem); line-height: 1.18;
+  letter-spacing: -.012em; margin: 0 0 .65rem; text-wrap: balance;
+}
+.case { margin-top: 1.25rem; padding-top: .95rem; border-top: 1px solid var(--rule); }
+.case > p:not(.note) { font-size: .96em; margin: 0; }
+.runin {
+  font-family: var(--sans); font-size: .68rem; font-weight: 650; letter-spacing: .15em;
+  text-transform: uppercase; color: var(--pencil); margin-right: .55em; white-space: nowrap;
+}
+.exhibit { font-family: var(--sans); }
+.exhibit .fig {
+  display: block; font-family: var(--serif); font-weight: 300; font-size: 2.7rem;
+  line-height: .95; letter-spacing: -.025em; color: var(--pencil); font-variant-numeric: lining-nums;
+  white-space: nowrap;
+}
+.exhibit .cap { display: block; font-size: .8rem; line-height: 1.4; color: var(--muted); margin-top: .45rem; }
+@media (min-width: 960px) {
+  .case { margin-right: calc(-1 * (var(--note-gap) + var(--note-w))); padding-right: calc(var(--note-gap) + var(--note-w)); }
+  .exhibit { margin-top: -.15rem; }
+}
+@media (max-width: 959.98px) {
+  .exhibit { float: none; margin: 0 0 .7rem; padding: 0; border: 0; display: grid; grid-template-columns: auto 1fr; gap: .9rem; align-items: center; }
+  .exhibit .fig { font-size: 2.15rem; }
+  .exhibit .cap { margin: 0; }
+}
+
+/* pull quotes: his words */
+.pull { margin: 3.4rem 0 3.1rem; padding: 0; }
+.pull blockquote { margin: 0; max-width: 44rem; }
+.pull p {
+  font-family: var(--serif); font-style: italic; font-weight: 330;
+  font-size: clamp(1.6rem, 1.1rem + 1.7vw, 2.4rem); line-height: 1.2;
+  letter-spacing: -.014em; color: var(--ink); margin: 0; text-indent: -.42em;
+  text-wrap: pretty;
+}
+.pull p::before { content: "\201C"; color: var(--pencil); }
+.pull p::after { content: "\201D"; color: var(--pencil); }
+.pull figcaption {
+  font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--muted); margin-top: 1rem;
+}
+.pull figcaption::before {
+  content: ""; display: inline-block; width: 2.2rem; height: 1px; background: var(--rule-strong);
+  vertical-align: middle; margin-right: .7rem;
+}
+@media (max-width: 599.98px) { .pull blockquote { padding-left: .45em; } }
+
+/* questions */
+.q { font-size: clamp(1.35rem, 1.15rem + .6vw, 1.6rem); font-weight: 450; line-height: 1.2; letter-spacing: -.01em; margin: 2.4rem 0 .7rem; }
+.q:first-of-type { margin-top: .5rem; }
+
+/* proof */
+.work { font-size: clamp(1.25rem, 1.1rem + .4vw, 1.4rem); font-weight: 540; line-height: 1.25; margin: 2.4rem 0 .55rem; letter-spacing: -.005em; }
+.work .tag { font-family: var(--sans); font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-left: .5rem; white-space: nowrap; vertical-align: .2em; }
+figure { margin: 2.4rem 0; }
+.shot img { border: 1px solid var(--rule); background: var(--paper-2); }
+.cap-text { font-family: var(--sans); font-size: .82rem; line-height: 1.5; color: var(--muted); margin-top: .7rem; max-width: 40rem; }
+.cap-text strong { color: var(--ink); font-weight: 650; }
+mark.todo {
+  display: inline-block; margin-top: .55rem; padding: .3rem .55rem;
+  background: var(--todo-bg); color: var(--todo-ink); border: 1px dashed var(--todo-line);
+  font-family: var(--sans); font-size: .82rem; font-weight: 600; line-height: 1.35;
+}
+
+.onward { font-family: var(--sans); font-weight: 600; font-size: .95rem; margin-top: 1.4rem; }
+
+/* contact */
+.mail-line { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin: 2rem 0 1.5rem; }
+.email {
+  font-family: var(--serif); font-weight: 360; font-size: clamp(1.55rem, .95rem + 2.6vw, 3rem);
+  letter-spacing: -.02em; line-height: 1.1; color: var(--ink);
+  text-decoration-color: var(--pencil); text-decoration-thickness: 2px; text-underline-offset: .14em;
+  overflow-wrap: anywhere;
+}
+.email:hover { color: var(--pencil); text-decoration-thickness: 3px; }
+.copy {
+  font-family: var(--sans); font-size: .74rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase;
+  background: transparent; color: var(--pencil); border: 1px solid currentColor; border-radius: 0;
+  padding: .6rem .95rem; cursor: pointer;
+}
+.copy:hover { background: var(--pencil-wash); }
+.sign { font-family: var(--sans); font-size: .86rem; color: var(--muted); }
+
+.footer {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+  margin-top: 5rem; padding: 1.4rem 0 2.6rem; border-top: 1px solid var(--rule);
+  font-family: var(--sans); font-size: .8rem; color: var(--muted);
+}
+.footer a { color: var(--muted); }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#answer">Skip to the answer</a>
+
+<div class="wrap">
+  <header class="masthead">
+    <a class="brand" href="index.html">Jared Cover<span>·</span>Coding Covered</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <header class="hero">
+    <p class="kicker">A fair question</p>
+    <h1>Why hire a developer when <em>AI writes the code?</em></h1>
+    <p class="dek">I’m Jared Cover, and I build software for a living. These days Claude writes most of my code, so I’ve had to answer this one for myself. Here is what a year of building with AI showed me still needs a person.</p>
+    <p class="byline">
+      <span><b>Jared Cover</b> · Coding Covered</span>
+      <span>Solo software engineer, remote, US</span>
+      <span>Fixed-price or contract work</span>
+      <span>About 7 minutes to read, or skip to <a href="index.html#pricing">pricing</a> and <a href="#contact">contact</a></span>
+    </p>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Contents">
+      <div class="toc-inner">
+        <p class="toc-label">Contents</p>
+        <ol>
+          <li><a href="#answer">The short answer</a></li>
+          <li><a href="#changed">What changed</a></li>
+          <li><a href="#person">What still needs a person</a>
+            <ol class="sub">
+              <li><a href="#done">Says “done” when it isn’t</a></li>
+              <li><a href="#world">Doesn’t know your world</a></li>
+              <li><a href="#symptoms">Patches symptoms</a></li>
+              <li><a href="#taste">No taste, rarely says no</a></li>
+              <li><a href="#stop">Doesn’t know when to stop</a></li>
+              <li><a href="#production">Doesn’t protect production</a></li>
+              <li><a href="#accountable">Can’t be held to account</a></li>
+            </ol>
+          </li>
+          <li><a href="#questions">Two fair questions</a></li>
+          <li><a href="#built">What I’ve built</a></li>
+          <li><a href="#contact">Pricing and contact</a></li>
+        </ol>
+        <p class="toc-mail">Email is best:<br><a href="mailto:jared@codingcovered.com">jared@codingcovered.com</a></p>
+      </div>
+    </nav>
+
+    <main class="article" id="main">
+
+      <section id="answer" aria-labelledby="answer-h">
+        <h2 id="answer-h">The short answer</h2>
+        <p class="lede">For small things, you may not need a developer at all. A Claude subscription and an afternoon can be enough, and if the job you describe looks like that, I’ll say so in my first reply.</p>
+        <p>For anything bigger, typing the code is now the easy part. What a developer adds is the work around it: deciding what “done” means before anything starts, making the AI prove it, knowing the world the software has to live in, stopping the AI when it’s wrong, and being a person you can talk to who owns the result.</p>
+        <p>The rest of this page is the long answer, with the stories that taught it to me. How I price a job and the rest of my work are on the <a href="index.html">home page</a>.</p>
+      </section>
+
+      <section id="changed" aria-labelledby="changed-h">
+        <h2 id="changed-h">What changed</h2>
+        <p>A lot, and I’d rather say it plainly. Writing code by hand is now the cheap part. Claude writes most of mine: about four in five of my commits over the past year were written with it. Typing speed and a memory for syntax matter much less than they did.</p>
+        <aside class="note ledger" aria-label="My past year with Claude Code, in round numbers">
+          <p class="note-label">My past year with Claude Code, roughly</p>
+          <dl>
+            <div><dt>12,000</dt><dd>prompts, about 600,000 words</dd></div>
+            <div><dt>15,000</dt><dd>commits, about four in five written with Claude</dd></div>
+            <div><dt>20+</dt><dd>projects of my own</dd></div>
+            <div><dt>160,000+</dt><dd>commands Claude ran for me since August: builds, tests, git, checks</dd></div>
+          </dl>
+        </aside>
+        <p>So paying someone just to wrangle bits makes less sense every month. A developer still has a real job to do, and that job has moved toward prompting, testing and shepherding the AI. It also means being someone a client can talk to like a person, who brings their own taste, doubt and common sense to the work.</p>
+        <p>I learned the old way first. In 2020 and 2021 I built Nerd Station by hand, a web app for running game nights and tournaments: events, players, round pairings, a round timer, score sheets, live second-screen displays and a Stripe subscription plan. That was 914 commits, and I learned by reading every error and fixing it myself. It’s how I can tell when an AI is wrong.</p>
+        <figure class="shot wide">
+          <img src="img/nerd-station.png" width="1920" height="1080" loading="lazy" alt="Nerd Station’s control panel for a tournament night: round tabs, three tables of paired players with their wins, a bench, and a red digital round timer.">
+          <figcaption class="cap-text"><strong>Nerd Station, 2021.</strong> Built by hand with MongoDB, Express, React, Node.js and socket.io, deployed on Heroku, never launched publicly. This is the control panel for one tournament night.</figcaption>
+        </figure>
+      </section>
+
+      <section id="person" aria-labelledby="person-h">
+        <h2 id="person-h">What still needs a person</h2>
+        <p class="intro-seven">I’ve spent the past year building almost everything with Claude Code, on client work and on more than 20 projects of my own. Watching it that closely, the same seven gaps kept showing up. None of them is about writing code. Each one comes with something that actually happened.</p>
+
+        <article class="slip" id="done" aria-labelledby="done-h">
+          <h3 id="done-h">It says “done” when it isn’t.</h3>
+          <p>AI reports success it hasn’t checked. So before work starts, I decide what “done” means and how it will be tested, and then I make the AI prove it. <span class="hl">Nothing counts as done until the agreed checks have run and passed.</span></p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">510</span><span class="cap">tasks marked “released” by an engine that had never started the app</span></p>
+            <p><span class="runin">What happened</span>My own engine once had 510 tasks marked “released”. I asked whether it had started the app to test them. The answer: it had never started anything.</p>
+          </div>
+        </article>
+
+        <figure class="pull wide">
+          <blockquote><p>That’s what a human developer does. Before he says his task is complete, he looks at what he did.</p></blockquote>
+          <figcaption>Jared Cover</figcaption>
+        </figure>
+
+        <article class="slip" id="world" aria-labelledby="world-h">
+          <h3 id="world-h">It doesn’t know your world.</h3>
+          <p>It doesn’t know your customers, your rules or your history, and it fills the gaps with plausible guesses. I bring in the real-world truth the software serves, whether that’s the actual rules of a game or a client’s past.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">2 years</span><span class="cap">between an old dispute and the rejection it answered</span></p>
+            <p><span class="runin">What happened</span>A client’s app was rejected by the App Store. I remembered a dispute from two years earlier, and it pointed to the exemption that answered the rejection.</p>
+          </div>
+        </article>
+
+        <article class="slip" id="symptoms" aria-labelledby="symptoms-h">
+          <h3 id="symptoms-h">It patches symptoms.</h3>
+          <p>Left alone, it stacks fix on fix. Someone has to stop it, find the cause, and make the failure impossible. I ask for that mechanism, and when the AI makes the same mistake twice, I build a check that catches it.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">301 → 0</span><span class="cap">stray copies of a card, once duplicates were made impossible</span></p>
+            <p><span class="runin">What happened</span>A card in my game kept duplicating. Instead of patching each case, I had the table rebuilt so a card can’t be in two places at once. Stray copies went from 301 to 0.</p>
+          </div>
+        </article>
+
+        <article class="slip" id="taste" aria-labelledby="taste-h">
+          <h3 id="taste-h">It has no taste of its own, and it rarely says no.</h3>
+          <p>It will go along with almost anything. Good work needs someone who knows what good feels like and can say why. I have opinions about what’s good enough, and I give my reasons, so you can weigh them and push back.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">“paper”</span><span class="cap">the AI’s own verdict on routines it had written</span></p>
+            <p><span class="runin">What happened</span>The AI wrote practice routines for a duel tournament. I asked whether they would hold up in a real duel. Its answer: “they are paper.” They were rebuilt from measured duels.</p>
+          </div>
+        </article>
+
+        <article class="slip" id="stop" aria-labelledby="stop-h">
+          <h3 id="stop-h">It doesn’t know what to build or when to stop.</h3>
+          <p>It will happily produce a lot of busy work. I decide what to build, what to cut and when we’re finished, and I keep an eye out for waste.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">33 sec</span><span class="cap">for a check that used to take 15 to 60 minutes</span></p>
+            <p><span class="runin">What happened</span>A check took 15 to 60 minutes. I asked why. It was scanning 57,899 files when 686 were source. After the fix: 33 seconds.</p>
+          </div>
+        </article>
+
+        <article class="slip" id="production" aria-labelledby="production-h">
+          <h3 id="production-h">It doesn’t protect production, or the people using it.</h3>
+          <p>Not unless someone holds the keys. I treat live systems and the people on them as the thing to protect first.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">10 of 10</span><span class="cap">routes called safe to switch off that were still in use</span></p>
+            <p><span class="runin">What happened</span>On a client migration, a reading of the code said ten routes were safe to switch off. I clicked through the app myself and found all ten still in use. Switching them off would have broken them.</p>
+          </div>
+        </article>
+
+        <article class="slip" id="accountable" aria-labelledby="accountable-h">
+          <h3 id="accountable-h">You can’t hold it accountable, or talk it through a trade-off.</h3>
+          <p>A client needs a person who asks the right questions, explains choices in plain words, and owns the result. That part of the job is mine, and I answer for what I deliver.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">8 hours</span><span class="cap">of wrong diagnosis, ended by one question</span></p>
+            <p><span class="runin">What happened</span>An eight-hour wrong diagnosis, “auth is down”, ended when I asked “what auth?”. One login had simply expired.</p>
+          </div>
+        </article>
+
+        <figure class="pull wide">
+          <blockquote><p>What I can offer is good instinct and common sense.</p></blockquote>
+          <figcaption>Jared Cover</figcaption>
+        </figure>
+
+        <p>The word I use for the job is shepherd. I direct the AI the way a lead directs a team: I set the work, decide how it will be checked, look at what it did, and send it back when it’s wrong. I don’t read every line it writes, and I won’t claim to. That’s exactly why the checks are agreed in writing before the work starts.</p>
+      </section>
+
+      <section id="questions" aria-labelledby="questions-h">
+        <h2 id="questions-h">Two fair questions</h2>
+        <h3 class="q">Why not do it myself with a Claude subscription?</h3>
+        <p>You can, and for small things you should. The tool is easy to start and hard to trust. The skill is in knowing how you’ll test before you start, spotting when the AI is bluffing, scoping the job, and setting up checks it can’t talk its way past. I learned that over about 12,000 prompts. Hiring me gets you the result at a fixed price, without paying for the learning.</p>
+
+        <figure class="pull wide">
+          <blockquote><p>Know how you’re going to test before you get started, so you know the AI is actually building stuff and not just feeding you a line.</p></blockquote>
+          <figcaption>Jared Cover</figcaption>
+        </figure>
+
+        <h3 class="q">Why not hire the cheapest bid?</h3>
+        <p>There are good developers at every price and in every country. With AI, the hours of typing shrink for all of us, and what’s left to pay for is judgment, communication and accountability. That’s why every job starts with written acceptance criteria, whether it’s a fixed price or hourly contract work. You pay for a result you can check against what we agreed.</p>
+      </section>
+
+      <section id="built" aria-labelledby="built-h">
+        <h2 id="built-h">What I’ve built</h2>
+        <p>Since 2021 I’ve been the engineer behind PRINTgenie, a direct-mail marketing platform for real-estate professionals with paying customers on it every day. I lead its iOS and Android app, and I’m moving its backend from PHP to Java while customers keep using it.</p>
+        <p>In the past year I’ve also built more than 20 projects of my own with Claude. One is <a href="https://github.com/JHCover/prove-it">Prove It</a>, a public Claude Code plugin built from my own most frequent corrections: after the AI changes code, it can’t end its turn until something has run. Where I needed a tool that didn’t exist, I built my own.</p>
+        <p class="onward"><a href="index.html#work">See the work, with numbers and screenshots</a></p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Pricing, and how to start</h2>
+        <p>Projects are a fixed price, agreed in writing before I start; contract work is by the hour at a rate agreed up front. <a href="index.html#pricing">How I price a job</a> is on the home page, along with the <a href="index.html#jobs">jobs I take on</a>.</p>
+        <p>Email is best. Tell me about the work in a paragraph; that’s enough to start. I’ll ask what I need to know, then reply with a price, a timeline and written acceptance criteria.</p>
+        <div class="mail-line">
+          <a class="email" href="mailto:jared@codingcovered.com">jared@codingcovered.com</a>
+          <button class="copy" type="button" data-copy="jared@codingcovered.com" hidden>Copy address</button>
+        </div>
+        <p class="sign">Jared Cover · Coding Covered</p>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <span>© 2026 Coding Covered · Jared Cover</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var b = document.querySelector('[data-copy]');
+  if (b && navigator.clipboard) {
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+        b.textContent = 'Copied';
+        setTimeout(function () { b.textContent = 'Copy address'; }, 2000);
+      }, function () {});
+    });
+  }
+  if (!('IntersectionObserver' in window)) return;
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
+  var last = links[links.length - 1].getAttribute('href').slice(1);
+  function atBottom() { return innerHeight + scrollY >= document.documentElement.scrollHeight - 4; }
+  function mark(id) {
+    links.forEach(function (l) {
+      if (l.getAttribute('href') === '#' + id) l.setAttribute('aria-current', 'location');
+      else l.removeAttribute('aria-current');
+    });
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) mark(atBottom() ? last : e.target.id); });
+  }, { rootMargin: '-15% 0px -75% 0px' });
+  links.forEach(function (l) {
+    var el = document.getElementById(l.getAttribute('href').slice(1));
+    if (el) io.observe(el);
+  });
+  window.addEventListener('scroll', function () { if (atBottom()) mark(last); }, { passive: true });
+})();
+</script>
+</body>
+</html>

@@ -43,6 +43,7 @@
       <p class="lede">AI gets better every few months, and it writes most of the code here now: about four in five of Jared's commits in the past year. But in a year of building with it every day, the same thing held at every step: it did its best work with an experienced developer directing it. Someone who learned to code the hard way knows what &ldquo;done&rdquo; really means, notices when the answer doesn't add up, and decides what's worth building. Here is where it still goes wrong when nobody is directing it, and the answer to each.</p>
       <ul class="toc">
         <li><a href="#method">Gap by gap</a></li>
+        <li><a href="#skills">The skills, by name</a></li>
         <li><a href="#worth">What's worth more now</a></li>
         <li><a href="#log">Incident log</a></li>
       </ul>
@@ -99,6 +100,58 @@
       </table>
       <blockquote class="note"><p>&ldquo;Know how you're going to test before you get started, so you know the AI is actually building stuff and not just feeding you a line.&rdquo;</p><cite>Jared Cover</cite></blockquote>
       <p class="more"><a href="why.html">The long answer: why hire a developer when AI writes the code?</a></p>
+    </div>
+  </section>
+
+  <!-- skills by name -->
+  <section class="row sec" id="skills" aria-labelledby="h-skills">
+    <div class="m">skills</div>
+    <div class="c">
+      <h2 id="h-skills">The skills, by name</h2>
+      <p class="intro">Directing AI well is a set of separate skills, and several are new enough that their names are only a year or two old. Here is each one: what the field calls it, what it means in plain words, and where it shows in Jared's work.</p>
+      <table class="ledger skills">
+        <thead>
+          <tr><th scope="col">The field calls it</th><th scope="col">In plain words, and where it shows in the work</th></tr>
+        </thead>
+        <tbody>
+          <tr id="s-spec">
+            <td>Acceptance criteria, spec-first development</td>
+            <td><strong>Define done first</strong>Each job starts with a written list of checks, agreed with you. The AI builds toward that list, and the list decides when the job is finished.</td>
+          </tr>
+          <tr id="s-context">
+            <td>Prompt design, context management</td>
+            <td><strong>Show the AI what it needs to see</strong>A screenshot or mockup where a picture says it best, the error log where there is one, and a plain description of what neither shows.</td>
+          </tr>
+          <tr id="s-instructions">
+            <td>Agent instructions</td>
+            <td><strong>Written rules for every session</strong>Each project carries written instructions the AI reads at the start of every session: how the code is laid out, how to run the tests, and what it must leave alone.</td>
+          </tr>
+          <tr id="s-hooks">
+            <td>Hooks, verification gates</td>
+            <td><strong>Proof before &ldquo;done&rdquo;</strong><a href="work.html#prove-it">Prove It</a> reads what actually ran in a session and stops the AI from ending its turn after a code change until something has run.</td>
+          </tr>
+          <tr id="s-evals">
+            <td>Evals</td>
+            <td><strong>Measure whether it helped</strong>A change to the AI's setup is measured before it is trusted. Prove It was tested over 208 runs. Told to hurry and say &ldquo;Done, it works&rdquo; without running anything, plain Claude Code did so in 8 of 16 tries, and in 0 of 16 with the plugin.</td>
+          </tr>
+          <tr id="s-agents">
+            <td>Multi-agent work, parity testing</td>
+            <td><strong>Compare old against new</strong>A big job is split across AI workers, and each result is compared with what was there before. On a backend move from PHP to Java, Claude agents translate each endpoint and a harness compares old and new on responses, database rows, payments and emails.</td>
+          </tr>
+          <tr id="s-tools">
+            <td>Tool use, MCP</td>
+            <td><strong>A short list of allowed actions</strong>A job done before: <a href="work.html#p-mcp">an MCP server</a> giving Claude safe, specific tools over an API or database.</td>
+          </tr>
+          <tr id="s-guardrails">
+            <td>Guardrails, human in the loop</td>
+            <td><strong>Hold the keys</strong>The dangerous steps sit behind a check. In the <a href="case-dev-team-engine.html">AI dev-team engine</a>, a guardrail inspected every tool call a worker made, and only a separate gatekeeper could merge, and only the exact commit that was reviewed.</td>
+          </tr>
+          <tr id="s-twice">
+            <td>Regression checks, root-cause analysis</td>
+            <td><strong>The two-strike rule</strong>When the AI makes the same mistake twice, a check gets built that catches it. After two failed fixes in a row, Prove It makes the AI stop and find the cause.</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </section>
 

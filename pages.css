@@ -247,6 +247,7 @@ s { text-decoration-color: var(--red); text-decoration-thickness: 2px; color: va
 .ledger td:first-child { width: 38%; color: var(--ink-2); font-size: 17.5px; }
 .ledger td:last-child { padding-right: 0; }
 .ledger td strong { display: block; font-weight: 800; font-size: 20px; margin-bottom: 2px; }
+.ledger.skills td:first-child { color: var(--ink); font-weight: 700; }
 .ledger tr:target td { background: color-mix(in srgb, var(--red) 9%, transparent); }
 .note {
   margin: 34px 0 0;
@@ -449,6 +450,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .ledger td, .ledger td:first-child { width: auto; padding: 0; border: 0; }
   .ledger td:first-child { font-size: 16.5px; line-height: 1.45; margin-bottom: 8px; }
   .ledger td:first-child::before { content: "left alone, the AI "; display: block; font: 400 13.5px/1.5 var(--mono); color: var(--ink-3); }
+  .ledger.skills td:first-child::before { content: "the field calls it "; }
   .split { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .split .shot { margin-top: 20px; max-width: 300px; }
   .jobs td { padding: 16px 0; }

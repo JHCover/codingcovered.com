@@ -37,6 +37,18 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - When the AI makes the same mistake twice, a check gets built that catches it. Prove It is the public example: in its test of 208 runs, an AI told to hurry and say "Done, it works" without running anything did so 8 of 16 times without the plugin and 0 of 16 times with it. On every other task the setups tied.
 - Jared does not read every line the AI writes, and says so. The work rests on tests, comparisons against known-good behaviour, and using the software.
 
+## The skills, by the field's names
+
+- Acceptance criteria, spec-first development: each job starts with a written list of checks agreed with the client, and the list decides when the job is finished.
+- Prompt design, context management: the AI is shown what it needs to see: a screenshot or mockup, the error log where there is one, and a plain description of what neither shows.
+- Agent instructions: each project carries written instructions the AI reads at the start of every session.
+- Hooks, verification gates: Prove It stops the AI from ending its turn after a code change until something has run.
+- Evals: Prove It was tested over 208 runs before its results were claimed.
+- Multi-agent work, parity testing: on a backend move from PHP to Java, Claude agents translate each endpoint and a harness compares old and new on responses, database rows, payments and emails.
+- Tool use, MCP: an MCP server giving Claude safe, specific tools over an API or database.
+- Guardrails, human in the loop: in the AI dev-team engine, a guardrail inspected every tool call a worker made, and only a separate gatekeeper could merge.
+- Regression checks, root-cause analysis: a mistake made twice becomes an automatic check; after two failed fixes in a row, Prove It makes the AI stop and find the cause.
+
 ## Jobs Coding Covered takes on
 
 - A review of an AI-built app (built with Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It is a review of the common risks, and it is not a certified security audit.
@@ -56,7 +68,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - [Home](https://codingcovered.com/): what Coding Covered does, the three jobs, four pieces of work, how a job works, common questions.
 - [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, written for anyone hiring a contract developer. Printable.
 - [Work on record](https://codingcovered.com/work.html): every project, with numbers, and the specific jobs done before.
-- [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, and seven incidents from real work with the Claude model in use at the time.
+- [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.
 - [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code.
 - [About](https://codingcovered.com/about.html): how Jared learned to program and what was built by hand before AI coding tools.
 - [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.

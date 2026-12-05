@@ -37,6 +37,12 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - When the AI makes the same mistake twice, a check gets built that catches it. Prove It is the public example: in its test of 208 runs, an AI told to hurry and say "Done, it works" without running anything did so 8 of 16 times without the plugin and 0 of 16 times with it. On every other task the setups tied.
 - Jared does not read every line the AI writes, and says so. The work rests on tests, comparisons against known-good behaviour, and using the software.
 
+## Why a person, as of December 2026
+
+- Gaps Jared still plans every job around: AI says "done" when it isn't; tests only what it wrote; doesn't know the client's world; patches symptoms; rarely says no; doesn't know what to build or when to stop; doesn't protect production unless someone holds the keys; can't supervise itself; can't be held to account.
+- AI directing AI was tried: Jared built an AI dev team and ran it for five months. It merged real fixes, marked 510 tasks "released" without starting the app, and was stopped, measured and restarted three times. In one ten-day stretch the share of tasks that succeeded fell from 83% to 18%. Paused November 2026.
+- On waiting for better AI: waiting costs whatever the software would have earned or saved; each improvement so far has made an hour of Jared's time deliver more; and a better model still can't sign an agreement or answer for the result.
+
 ## The skills, by the field's names
 
 - Acceptance criteria, spec-first development: each job starts with a written list of checks agreed with the client, and the list decides when the job is finished.
@@ -69,7 +75,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, written for anyone hiring a contract developer. Printable.
 - [Work on record](https://codingcovered.com/work.html): every project, with numbers, and the specific jobs done before.
 - [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.
-- [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code.
+- [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code: nine gaps as of December 2026, each with something that happened, and answers to why not let AI direct the AI and why not wait.
 - [About](https://codingcovered.com/about.html): how Jared learned to program and what was built by hand before AI coding tools.
 - [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.
 

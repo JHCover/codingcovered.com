@@ -219,7 +219,7 @@ h3 { font-family: var(--serif); color: var(--ink); }
   .project > .note { order: 2; margin-top: .25rem; }
 }
 
-/* the seven slips */
+/* the slips */
 .intro-seven { margin-bottom: .5rem; }
 .slip { margin-top: 3.1rem; scroll-margin-top: 1rem; }
 .slip h3 {
@@ -337,7 +337,7 @@ mark.todo {
       <span><b>Jared Cover</b> · Coding Covered</span>
       <span>Solo software developer, remote, US</span>
       <span>Fixed-price or contract work</span>
-      <span>About 7 minutes to read, or skip to <a href="index.html#pricing">pricing</a> and <a href="#contact">contact</a></span>
+      <span>About 8 minutes to read, or skip to <a href="index.html#pricing">pricing</a> and <a href="#contact">contact</a></span>
     </p>
   </header>
 
@@ -351,15 +351,17 @@ mark.todo {
           <li><a href="#person">What still needs a person</a>
             <ol class="sub">
               <li><a href="#done">Says “done” when it isn’t</a></li>
+              <li><a href="#tests">Tests only what it wrote</a></li>
               <li><a href="#world">Doesn’t know your world</a></li>
               <li><a href="#symptoms">Patches symptoms</a></li>
               <li><a href="#taste">No taste, rarely says no</a></li>
               <li><a href="#stop">Doesn’t know when to stop</a></li>
               <li><a href="#production">Doesn’t protect production</a></li>
+              <li><a href="#itself">Can’t supervise itself</a></li>
               <li><a href="#accountable">Can’t be held to account</a></li>
             </ol>
           </li>
-          <li><a href="#questions">Two fair questions</a></li>
+          <li><a href="#questions">Fair questions</a></li>
           <li><a href="#built">What I’ve built</a></li>
           <li><a href="#contact">Pricing and contact</a></li>
         </ol>
@@ -394,7 +396,7 @@ mark.todo {
 
       <section id="person" aria-labelledby="person-h">
         <h2 id="person-h">What still needs a person</h2>
-        <p class="intro-seven">I’ve spent the past year building almost everything with Claude Code, on client work and on more than 20 projects of my own. Watching it that closely, the same seven gaps kept showing up. None of them is about writing code. Each one comes with something that actually happened.</p>
+        <p class="intro-seven">I’ve spent the past year building almost everything with Claude Code, on client work and on more than 20 projects of my own. Watching it that closely, the same nine gaps kept showing up. None of them is about writing code. Each one comes with something that actually happened. AI gets better every few months, and I expect some of these to close. As of December 2026, I still plan every job around all nine.</p>
 
         <article class="slip" id="done" aria-labelledby="done-h">
           <h3 id="done-h">It says “done” when it isn’t.</h3>
@@ -410,9 +412,18 @@ mark.todo {
           <figcaption>Jared Cover</figcaption>
         </figure>
 
+        <article class="slip" id="tests" aria-labelledby="tests-h">
+          <h3 id="tests-h">It tests what it wrote, and stops there.</h3>
+          <p>AI writes tests for the code it just wrote, and those tests tend to pass. A developer who has shipped software checks it the way the people using it will: clicks through it, tries what broke last time, looks at the part nobody mentioned. On my jobs, a run that uses the software the way a person would is part of what “done” means.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">about 18</span><span class="cap">defects found by the first runs that used the software the way a person would</span></p>
+            <p><span class="runin">What happened</span>My engine’s automated checks were passing. I asked for something else: “I don’t mean unit tested, I mean use-case tested.” The first real runs found about 18 defects that no check had seen.</p>
+          </div>
+        </article>
+
         <article class="slip" id="world" aria-labelledby="world-h">
           <h3 id="world-h">It doesn’t know your world.</h3>
-          <p>It doesn’t know your customers, your rules or your history, and it fills the gaps with plausible guesses. I bring in the real-world truth the software serves, whether that’s the actual rules of a game or a client’s past.</p>
+          <p>It doesn’t know your customers, your rules or your history, and it fills the gaps with plausible guesses. It starts each session knowing only what has been written down for it. I bring in the real-world truth the software serves, whether that’s the actual rules of a game or a client’s past.</p>
           <div class="case">
             <p class="note exhibit"><span class="fig">2 years</span><span class="cap">between an old dispute and the rejection it answered</span></p>
             <p><span class="runin">What happened</span>A client’s app was rejected by the App Store. I remembered a dispute from two years earlier, and it pointed to the exemption that answered the rejection.</p>
@@ -455,6 +466,15 @@ mark.todo {
           </div>
         </article>
 
+        <article class="slip" id="itself" aria-labelledby="itself-h">
+          <h3 id="itself-h">It can’t supervise itself.</h3>
+          <p>The obvious next step is to have AI direct the AI. I spent five months building that: Claude agents that take a ticket, build it, pass automated checks and a separate reviewer, and merge. It merged real fixes, to its own code and to my card game. It also drifted, and it couldn’t tell that it had. Three times I stopped it, measured what it was really producing, and restarted it.</p>
+          <div class="case">
+            <p class="note exhibit"><span class="fig">83 → 18%</span><span class="cap">of tasks succeeding, ten days apart, with agents directing agents</span></p>
+            <p><span class="runin">What happened</span>In August I stopped the engine and measured. All 213 large pieces of work on its board were the engine working on itself, and the share of tasks that succeeded had fallen from 83% to 18% in ten days. I paused it in November. <a href="case-dev-team-engine.html">The whole story, with what went wrong</a>.</p>
+          </div>
+        </article>
+
         <article class="slip" id="accountable" aria-labelledby="accountable-h">
           <h3 id="accountable-h">You can’t hold it accountable, or talk it through a trade-off.</h3>
           <p>A client needs a person who asks the right questions, explains choices in plain words, and owns the result. That part of the job is mine, and I answer for what I deliver.</p>
@@ -473,7 +493,7 @@ mark.todo {
       </section>
 
       <section id="questions" aria-labelledby="questions-h">
-        <h2 id="questions-h">Two fair questions</h2>
+        <h2 id="questions-h">Fair questions</h2>
         <h3 class="q">Why not do it myself with a Claude subscription?</h3>
         <p>You can, and for small things you should. The tool is easy to start and hard to trust. The skill is in knowing how you’ll test before you start, spotting when the AI is bluffing, scoping the job, and setting up checks it can’t talk its way past. I learned that over about 12,000 prompts. Hiring me gets you the result at a fixed price, without paying for the learning.</p>
 
@@ -481,6 +501,12 @@ mark.todo {
           <blockquote><p>Know how you’re going to test before you get started, so you know the AI is actually building stuff and not just feeding you a line.</p></blockquote>
           <figcaption>Jared Cover</figcaption>
         </figure>
+
+        <h3 class="q">Why not have AI direct the AI?</h3>
+        <p>I built that and ran it for five months. It’s <a href="#itself">the eighth gap above</a>. Agents directing agents have every gap on this page, with nobody placed to catch them. What worked in the end was smaller: Claude Code, a few checks it can’t skip, and a person deciding what to build and when to stop.</p>
+
+        <h3 class="q">Why not wait until AI can do the whole job?</h3>
+        <p>It may get there, and I won’t tell you it can’t. Three things hold in the meantime. Waiting has a cost: whatever the software would have earned or saved while you waited. Each improvement so far has made an hour of my time deliver more, so a budget goes further now than it did a year ago. And the last gap on the list is about responsibility more than skill: a better model still can’t sign an agreement with you or answer for the result.</p>
 
         <h3 class="q">Why not hire the cheapest bid?</h3>
         <p>There are good developers at every price and in every country. With AI, the hours of typing shrink for all of us, and what’s left to pay for is judgment, communication and accountability. That’s why every job starts with written acceptance criteria, whether it’s a fixed price or hourly contract work. You pay for a result you can check against what we agreed.</p>

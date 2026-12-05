@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample App Review · Coding Covered</title>
+<meta name="description" content="A sample of the written review I do for apps built with AI tools: what I found, how I checked it, what to fix first. Written for an invented app to show the format.">
+<link rel="canonical" href="https://codingcovered.com/sample-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="Sample App Review · Coding Covered">
+<meta property="og:description" content="A sample of the written review I do for apps built with AI tools: what I found, how I checked it, what to fix first. Written for an invented app to show the format.">
+<meta property="og:url" content="https://codingcovered.com/sample-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<p class="sample-flag">Sample report, written for an invented app to show what you get. No real client or app is described.</p>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m"><a class="back" href="index.html#p-review">&larr; the review offer</a></div>
+    <div class="c">
+      <p class="kicker">App review &middot; sample report</p>
+      <h1 id="h-top">Review of a salon booking app</h1>
+      <p class="lede">The app in this sample: a booking site for a small salon, built by its owner with Lovable on a Supabase database. Customers sign up, pick a time and pay a deposit through Stripe. About 300 customers so far.</p>
+      <dl class="brief">
+        <div><dt>verdict</dt><dd><strong>Repair it.</strong> The data is laid out sensibly, so a rebuild isn't needed.</dd></div>
+        <div><dt>fix first</dt><dd>Three problems put customer data or money at risk today. Fix those before taking another booking: about two and a half days of work.</dd></div>
+        <div><dt>found</dt><dd>3 high, 5 medium, 2 low. 4 things checked and found in good order.</dd></div>
+        <div><dt>looked at</dt><dd>All of the code, the database rules, the payment flow, sign-in, and how the app is deployed.</dd></div>
+        <div><dt>needed from you</dt><dd>Read-only access to the code and one test account. No passwords and no live keys.</dd></div>
+      </dl>
+      <ul class="toc">
+        <li><a href="#findings">Findings</a></li>
+        <li><a href="#fine">In good order</a></li>
+        <li><a href="#plan">Fix plan</a></li>
+        <li><a href="#limits">What this review is not</a></li>
+        <li><a href="#how">How I do it</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="row sec" id="findings" aria-labelledby="h-find">
+    <div class="m">findings</div>
+    <div class="c">
+      <h2 id="h-find">What I found, worst first</h2>
+      <p class="intro">Each finding says what is wrong in plain words, what it could cost, how I checked it, and what the fix is.</p>
+      <div class="wide">
+      <table class="findings">
+        <thead><tr><th>risk</th><th>finding</th><th>fix takes</th></tr></thead>
+        <tbody>
+          <tr><td><span class="sev high">high</span></td><td><a href="#f1">Any customer can read every customer's bookings and phone numbers</a></td><td>half a day</td></tr>
+          <tr><td><span class="sev high">high</span></td><td><a href="#f2">The secret payment key is sent to every visitor's browser</a></td><td>1 day</td></tr>
+          <tr><td><span class="sev high">high</span></td><td><a href="#f3">A booking can be marked paid without a payment</a></td><td>1 day</td></tr>
+          <tr><td><span class="sev med">medium</span></td><td><a href="#f4">The staff page is hidden but open to any customer</a></td><td>half a day</td></tr>
+          <tr><td><span class="sev med">medium</span></td><td><a href="#f5">Two customers can book the same time slot</a></td><td>half a day</td></tr>
+          <tr><td><span class="sev med">medium</span></td><td><a href="#f6">There is no backup you could restore from</a></td><td>half a day</td></tr>
+          <tr><td><span class="sev med">medium</span></td><td><a href="#f7">Nothing limits sign-up or password-reset requests</a></td><td>half a day</td></tr>
+          <tr><td><span class="sev med">medium</span></td><td><a href="#f8">When something breaks, nobody is told</a></td><td>half a day</td></tr>
+          <tr><td><span class="sev">low</span></td><td><a href="#f9">No automated tests on booking or payment</a></td><td>1 to 2 days</td></tr>
+          <tr><td><span class="sev">low</span></td><td><a href="#f10">Test bookings and real bookings share one database</a></td><td>half a day</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <article class="row sub entry" id="f1" aria-labelledby="f1-h">
+    <div class="m"><span class="sev high">high</span><span class="ctx">finding 1</span></div>
+    <div class="c">
+      <h3 id="f1-h">Any customer can read every customer's bookings and phone numbers</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>The app shows each customer only their own bookings, but that filtering happens in the browser. The database itself hands the whole bookings table to anyone who is signed in. Row-level security is switched off on that table.</dd>
+        <dt>what it costs</dt><dd>One curious customer can download every name, phone number and appointment. In many places you would have to tell your customers about it.</dd>
+        <dt>how I checked</dt><dd>Signed in with a second test account and asked the database for the bookings table directly. It returned all rows, including the first test account's.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">Turn on row-level security on every table, with a rule for each: customers see their own rows, staff see all. Then a test that signs in as two customers and proves neither can see the other's bookings.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f2" aria-labelledby="f2-h">
+    <div class="m"><span class="sev high">high</span><span class="ctx">finding 2</span></div>
+    <div class="c">
+      <h3 id="f2-h">The secret payment key is sent to every visitor's browser</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>Stripe gives you two keys: one that is safe to show the public and one that must stay on a server. The secret one is in the code your site sends to every visitor.</dd>
+        <dt>what it costs</dt><dd>Anyone who finds it can issue refunds from your account and read your payment records.</dd>
+        <dt>how I checked</dt><dd>Searched the site's published JavaScript for the secret-key prefix and found it. I did not use the key.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">Today, and you can do this yourself in two minutes: replace the key in your Stripe dashboard so the exposed one stops working. Then I move the payment calls to a small server function, so the new key never reaches a browser.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f3" aria-labelledby="f3-h">
+    <div class="m"><span class="sev high">high</span><span class="ctx">finding 3</span></div>
+    <div class="c">
+      <h3 id="f3-h">A booking can be marked paid without a payment</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>After paying, the customer lands on a &ldquo;thank you&rdquo; page, and loading that page is what marks the booking as paid. The app never asks Stripe whether money arrived.</dd>
+        <dt>what it costs</dt><dd>Anyone who opens that page's address directly gets a confirmed booking for free.</dd>
+        <dt>how I checked</dt><dd>On the test setup, started a booking, skipped the payment, and opened the thank-you address by hand. The booking showed as paid.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">Mark a booking paid only when Stripe itself reports the payment to your server, with Stripe's signature checked. The thank-you page then only displays the result.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f4" aria-labelledby="f4-h">
+    <div class="m"><span class="sev med">medium</span><span class="ctx">finding 4</span></div>
+    <div class="c">
+      <h3 id="f4-h">The staff page is hidden but open to any customer</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>The menu link to the staff page is hidden for customers. The page still loads, with its data, for any signed-in customer who types its address.</dd>
+        <dt>how I checked</dt><dd>Signed in as a customer test account and typed the staff page's address. It opened and let me cancel a booking.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">Check the staff role in the database rules, where a browser can't skip it. Covered by the same test as finding 1.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f5" aria-labelledby="f5-h">
+    <div class="m"><span class="sev med">medium</span><span class="ctx">finding 5</span></div>
+    <div class="c">
+      <h3 id="f5-h">Two customers can book the same time slot</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>The app checks that a slot is free, then saves the booking. Two people booking in the same second both pass the check.</dd>
+        <dt>how I checked</dt><dd>Sent two bookings for one slot at the same moment with a short script on the test setup. Both were saved.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">A rule in the database that allows one booking per stylist per slot. The second customer sees &ldquo;that time was just taken&rdquo; and picks another.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f6" aria-labelledby="f6-h">
+    <div class="m"><span class="sev med">medium</span><span class="ctx">finding 6</span></div>
+    <div class="c">
+      <h3 id="f6-h">There is no backup you could restore from</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>The database is on a plan without restorable backups, and nothing exports the data anywhere else.</dd>
+        <dt>what it costs</dt><dd>One mistaken delete, yours or an AI tool's, and the bookings are gone.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">A nightly export to storage you own, and one practice restore so you know it works.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f7" aria-labelledby="f7-h">
+    <div class="m"><span class="sev med">medium</span><span class="ctx">finding 7</span></div>
+    <div class="c">
+      <h3 id="f7-h">Nothing limits sign-up or password-reset requests</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>A script can ask for thousands of sign-ups or password-reset emails a minute.</dd>
+        <dt>what it costs</dt><dd>Your email sender can be suspended for spam, and then real customers stop getting their confirmations.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">A limit per visitor on those two forms, and a bot check on sign-up.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f8" aria-labelledby="f8-h">
+    <div class="m"><span class="sev med">medium</span><span class="ctx">finding 8</span></div>
+    <div class="c">
+      <h3 id="f8-h">When something breaks, nobody is told</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>A failed booking shows the customer a blank page. Nothing records the error and nothing alerts you.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">Error monitoring that emails you when something fails, and a plain &ldquo;that didn't work, please try again&rdquo; page for the customer.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f9" aria-labelledby="f9-h">
+    <div class="m"><span class="sev">low</span><span class="ctx">finding 9</span></div>
+    <div class="c">
+      <h3 id="f9-h">No automated tests on booking or payment</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>Every change to the app, by you or by an AI tool, can break booking without anyone noticing until a customer complains.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">Five browser tests for the paths that earn money (sign up, book, pay, cancel, staff view), run automatically on every change.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" id="f10" aria-labelledby="f10-h">
+    <div class="m"><span class="sev">low</span><span class="ctx">finding 10</span></div>
+    <div class="c">
+      <h3 id="f10-h">Test bookings and real bookings share one database</h3>
+      <dl class="trio">
+        <dt>what's wrong</dt><dd>There is one copy of the app. Trying a change means trying it on your customers.</dd>
+        <dt class="fix">the fix</dt><dd class="fix">A second, private copy with made-up data, where changes are tried first.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <section class="row sec" id="fine" aria-labelledby="h-fine">
+    <div class="m">in good order</div>
+    <div class="c">
+      <h2 id="h-fine">Checked and found in good order</h2>
+      <p class="intro">A review also tells you what you don't need to pay to fix.</p>
+      <ul>
+        <li><span class="sev ok">ok</span> Card numbers never touch the app. Customers type them on Stripe's own page.</li>
+        <li><span class="sev ok">ok</span> Passwords are handled by the sign-in provider. The app never stores one.</li>
+        <li><span class="sev ok">ok</span> Every page is served over an encrypted connection.</li>
+        <li><span class="sev ok">ok</span> The tables for customers, stylists, services and bookings are laid out sensibly. This is why the verdict is repair.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="row sec" id="plan" aria-labelledby="h-plan">
+    <div class="m">fix plan</div>
+    <div class="c">
+      <h2 id="h-plan">The fix plan</h2>
+      <p class="intro">Three stages. Each comes with a fixed price in the real report, and you can stop after any of them.</p>
+      <ol class="steps">
+        <li><div><strong>Before the next booking: findings 1, 2 and 3.</strong> About two and a half days. Ends with tests that prove a customer can't read another customer's data and can't get a paid booking without paying.</div></li>
+        <li><div><strong>Within the month: findings 4 to 8.</strong> About two and a half days. Ends with a practice restore from backup and a test error arriving in your inbox.</div></li>
+        <li><div><strong>When you plan to keep changing the app: findings 9 and 10.</strong> About two days. Ends with the five tests running on every change.</div></li>
+      </ol>
+      <p>The report is yours to keep and use, whether or not you hire me for the fixes.</p>
+    </div>
+  </section>
+
+  <section class="row sec" id="limits" aria-labelledby="h-limits">
+    <div class="m">limits</div>
+    <div class="c">
+      <h2 id="h-limits">What this review is not</h2>
+      <p>It is one developer's review of the risks that most often hurt small apps built with AI tools. Every real report says so in these words:</p>
+      <ul class="nolist">
+        <li>A penetration test or a certified security audit.</li>
+        <li>A compliance sign-off (PCI, HIPAA, SOC 2 or similar).</li>
+        <li>A promise that nothing else is wrong. I report what I looked at and what I found.</li>
+        <li>A line-by-line reading of all the code by me. Claude reads all of it against my checklist, and I confirm each finding myself.</li>
+        <li>Legal advice about your privacy policy or terms.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="row sec" id="how" aria-labelledby="h-how">
+    <div class="m">method</div>
+    <div class="c">
+      <h2 id="h-how">How I do a review</h2>
+      <ol class="steps">
+        <li><div><strong>You give read-only access</strong> to the code and one test account. I don't ask for passwords, live payment keys or your customers' data.</div></li>
+        <li><div><strong>Claude reads the whole codebase</strong> against my checklist: who can read and change what, where secrets live, how money is confirmed, what happens when two things happen at once, backups, errors and deployment.</div></li>
+        <li><div><strong>I check each suspected problem myself.</strong> A finding goes in the report only when I've reproduced it on a test setup or can point to the exact place in the code. Each one says which.</div></li>
+        <li><div><strong>You get the written report,</strong> ranked by risk, with a fix plan in stages and a fixed price for each stage.</div></li>
+        <li><div><strong>We go through it together</strong> on a short call, in plain words.</div></li>
+      </ol>
+      <div class="next">
+        <p><strong>Want this for your app?</strong> Send a paragraph about it to <a href="mailto:jared@codingcovered.com?subject=App%20review">jared@codingcovered.com</a>.</p>
+        <p><a href="index.html#p-review">The review offer</a> &middot; <a href="work.html">Work on record</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Sample report. The app described is invented.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

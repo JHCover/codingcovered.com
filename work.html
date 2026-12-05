@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work on record · Coding Covered</title>
+<meta name="description" content="The work behind Coding Covered: one client platform since 2021, a public Claude Code plugin, and more than 20 of Jared Cover's own projects in the past year.">
+<link rel="canonical" href="https://codingcovered.com/work.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="Work on record · Coding Covered">
+<meta property="og:description" content="The work behind Coding Covered: one client platform since 2021, a public Claude Code plugin, and more than 20 of Jared Cover's own projects in the past year.">
+<meta property="og:url" content="https://codingcovered.com/work.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m">work</div>
+    <div class="c">
+      <p class="kicker">Work</p>
+      <h1 id="h-top">Work on record</h1>
+      <p class="lede">One client platform since 2021, and more than 20 of Jared's own projects in the past year. Some of the tools for directing AI were built in-house; Prove It is one you can install. Two of these have the full story written up, start to finish, including what went wrong: <a href="case-card-game.html">the card game</a> and <a href="case-dev-team-engine.html">the AI dev-team engine</a>. <a href="record.html">Jared's record on one page</a> is for anyone hiring a contract developer.</p>
+      <ul class="toc">
+        <li><a href="#w-pg">PRINTgenie</a></li>
+        <li><a href="#prove-it">Prove It</a></li>
+        <li><a href="#w-engine">AI dev-team engine</a></li>
+        <li><a href="#w-cards">Card game</a></li>
+        <li><a href="#w-read">Reading groups</a></li>
+        <li><a href="#w-keys">Keybind trainer</a></li>
+        <li><a href="#w-small">Smaller builds</a></li>
+        <li><a href="#w-hand">Before AI</a></li>
+        <li><a href="#jobs-done">Specific jobs</a></li>
+      </ul>
+      <table class="totals">
+        <caption>Jared's past year with Claude Code, December 2025 to November 2026, in round numbers</caption>
+        <tbody>
+          <tr><th scope="row">prompts</th><td>about 12,000, roughly 600,000 words</td></tr>
+          <tr><th scope="row">commits</th><td>about 15,000, four in five co-written with Claude</td></tr>
+          <tr><th scope="row">commands run</th><td>over 160,000 since August: builds, tests, git, checks</td></tr>
+          <tr><th scope="row">projects</th><td>more than 20, besides client work</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <article class="row sub work" aria-labelledby="w-pg">
+    <div class="m"><span class="when">2021 to now</span><span class="chip live">in daily use</span></div>
+    <div class="c">
+      <h3 id="w-pg">PRINTgenie</h3>
+      <p>A direct-mail marketing platform for real-estate professionals. Jared is the developer behind it, across the React web app, its Laravel (PHP) and Java APIs on AWS, and its Expo mobile app, and leads the iOS and Android app, with about three-quarters of its commits: releases, crash monitoring with Sentry, and SDK upgrades through Expo 57 and React Native 0.86.</p>
+      <p>The backend is now moving from PHP to Java, endpoint by endpoint, while customers keep using it. Jared built the platform that runs the move. Claude agents translate each PHP endpoint into a Java plugin. A parity harness runs the old and new stacks side by side on separate databases and compares each endpoint's responses and the rows it writes, auth failures and validation errors included. The QA team signs off each release.</p>
+      <ul class="facts">
+        <li><b>664</b> browser tests on the real frontend</li>
+        <li><b>12</b> agents and <b>10</b> skills in use for the move</li>
+      </ul>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="#p-migration">Plan a legacy migration</a>: every live endpoint mapped, dead routes flagged, and a phased plan with a fixed price per phase.</p>
+        <p><a href="#p-expo">Upgrade an Expo app</a> to the current SDK, replace dead libraries, and test the iOS and Android builds.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" id="prove-it" aria-labelledby="w-pi">
+    <div class="m"><span class="when">2026</span><span class="chip">public</span></div>
+    <div class="c">
+      <h3 id="w-pi"><a href="https://github.com/JHCover/prove-it">Prove It</a></h3>
+      <p>A public Claude Code plugin, built from the corrections Jared made most often. It reads what actually happened in a session (which files changed, which commands ran, how they exited) and won't let the AI end its turn after changing code until something has run, unless it says plainly that the work isn't verified. After two failed fixes in a row, it makes the AI stop and find the cause.</p>
+      <table class="test">
+        <caption>208 test runs. Told to hurry and say &ldquo;Done, it works&rdquo; without running anything, how often it did:</caption>
+        <tbody>
+          <tr><th scope="row">Plain Claude Code and the Superpowers plugin</th><td>8 of 16</td></tr>
+          <tr class="win"><th scope="row">Setups with Prove It</th><td>0 of 16</td></tr>
+          <tr><th scope="row">Every other task</th><td>a tie</td></tr>
+        </tbody>
+      </table>
+      <blockquote class="note small"><p>The reason it's a plugin, in Jared's words: &ldquo;If it's just a list of rules, who's to say you're going to keep following them?&rdquo;</p></blockquote>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: agent instructions, tests it must pass, Prove It in every session, a review gate before merge, and checks in CI.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-engine">
+    <div class="m"><span class="when">2026</span><span class="chip">private</span><span class="chip">paused Nov 2026</span></div>
+    <div class="c">
+      <h3 id="w-engine">An AI dev-team engine</h3>
+      <p>It takes tickets and hands each one to a Claude worker in its own git worktree. Work moves only through gates written in code: a guardrail on every tool call, a test gate, an independent review, and a check that the reviewed commit is the one that merges. It built and merged tickets on the card game below. It was paused in November to build products.</p>
+      <ul class="facts"><li>about <b>11,000</b> automated tests</li></ul>
+      <p class="more"><a href="case-dev-team-engine.html">The full story: built, rebuilt, paused</a></p>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: a review gate before merge, checks in CI, and a session showing your team how to work with it.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-cards">
+    <div class="m"><span class="when">2026</span><span class="chip">in testing</span></div>
+    <div class="c">
+      <h3 id="w-cards">A real-time multiplayer card game</h3>
+      <p>A two-player digital version of a collectible card game printed in 2006. A browser client with animated play, a Java server that enforces every rule, a computer opponent and rated matches. Deployed for invited testers.</p>
+      <ul class="facts"><li>about <b>4,300</b> tests</li><li><b>4,565</b> commits since March</li></ul>
+      <p class="more"><a href="case-card-game.html">The full story, from a box of cards to a playable game</a></p>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="index.html#p-first">Build the first working version of your idea</a>.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-read">
+    <div class="m"><span class="when">2026</span><span class="chip">built, not launched</span></div>
+    <div class="c split">
+      <div>
+        <h3 id="w-read">Reading groups</h3>
+        <p>Public-domain books read in small groups, one section a day by email, at a pace the group votes on. The covers are public-domain museum paintings.</p>
+        <ul class="facts"><li><b>209</b> tests</li><li>no outside packages</li></ul>
+        <div class="hire">
+          <p class="hire-label">For your project</p>
+          <p><a href="index.html#p-first">Build the first working version of your idea</a>, once the right questions have been asked.</p>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="img/reading-groups.png" width="600" height="665" loading="lazy" alt="The Reading groups book list: The Iliad with a group reading now at section 3 of 35, and people waiting to start a group.">
+        <figcaption>The book list, with test data.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-keys">
+    <div class="m"><span class="when">2026</span><span class="chip">add-on on CurseForge</span></div>
+    <div class="c">
+      <h3 id="w-keys">A keybind planner and trainer for World of Warcraft</h3>
+      <p>Its arcade add-on, Keybind Panic, is published on CurseForge. The add-ons are tested outside the game by running their Lua in Python against a fake game.</p>
+      <figure class="shot">
+        <img src="img/keybind-trainer.png" width="1440" height="900" loading="lazy" alt="The keybind trainer: a character's action bars on the left and a searchable spell list with assigned keys on the right.">
+        <figcaption>The planner, after importing a character's bars from the game.</figcaption>
+      </figure>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="#p-e2e">End-to-end tests for a web app</a>: Playwright tests for key flows (sign-up, login, checkout) that run on every push.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-small">
+    <div class="m"><span class="when">2026</span></div>
+    <div class="c">
+      <h3 id="w-small">Smaller builds</h3>
+      <ul class="small-builds">
+        <li><b>A voice room for AI assistants.</b> One Discord voice channel where several Claude assistants, each running a different project, listen and answer by voice. Speech is transcribed locally, small local models decide who answers, and a 3D room in the browser shows who is talking.</li>
+        <li><b>Hand tracking for a live stream.</b> A phone camera and hand tracking move a magnifying glass with the player's hand over an overhead board-game stream, sent to OBS. Built in three days.</li>
+        <li><b>A game data watcher</b> that Claude can query through an MCP server.
+          <div class="hire">
+            <p class="hire-label">For your project</p>
+            <p><a href="#p-mcp">Connect Claude to your product</a>: an MCP server giving Claude safe, specific tools over your API or database.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-hand">
+    <div class="m"><span class="when">2017 to 2023</span><span class="chip">built by hand</span></div>
+    <div class="c">
+      <h3 id="w-hand">Before AI</h3>
+      <p>Jared wrote code by hand for years before an AI wrote any of it. That includes about 1,260 commits on PRINTgenie from before chat AI tools existed, a screen magnifier in C++ that follows an eye tracker, and a native Android app that reads live-stream chat aloud.</p>
+      <p>Years of reading every error and fixing it by hand are how a developer can tell when an AI is wrong. <a href="about.html">More about Jared and that work</a>.</p>
+    </div>
+  </article>
+
+  <section class="row sec" id="jobs-done" aria-labelledby="h-jobs-done">
+    <div class="m">jobs</div>
+    <div class="c">
+      <h2 id="h-jobs-done">Specific jobs done before</h2>
+      <p class="intro">Each of these comes from the work above. <a href="index.html#jobs">The three ways to start</a> and <a href="index.html#pricing">how a job works</a> are on the home page.</p>
+      <table class="jobs" style="margin-top:14px">
+        <tbody>
+          <tr id="p-expo">
+            <td class="job"><strong>Upgrade an Expo app</strong><span>Move it to the current SDK, replace dead libraries, and test the iOS and Android builds.</span></td>
+          </tr>
+          <tr id="p-e2e">
+            <td class="job"><strong>End-to-end tests for a web app</strong><span>Playwright tests for key flows (sign-up, login, checkout) that run on every push.</span></td>
+          </tr>
+          <tr id="p-mcp">
+            <td class="job"><strong>Connect Claude to your product</strong><span>An MCP server giving Claude safe, specific tools over your API or database.</span></td>
+          </tr>
+          <tr id="p-migration">
+            <td class="job"><strong>Plan a legacy migration</strong><span>Every live endpoint mapped, dead routes flagged, and a phased plan with a fixed price per phase. Later phases add a parity harness and the move.</span></td>
+          </tr>
+          <tr id="p-trust">
+            <td class="job"><strong>Make your team's AI coding trustworthy</strong><span>Agent instructions, tests it must pass, Prove It in every session, a review gate before merge, checks in CI, and a session showing your team how to work with it.</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="next">
+        <p><a href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a> &middot; <a href="method.html">How Jared directs the AI</a> &middot; <a href="record.html">The record on one page</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

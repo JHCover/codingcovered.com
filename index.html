@@ -3,8 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jared Cover · Coding Covered</title>
-<meta name="description" content="Jared Cover directs AI coding agents the way a lead directs a team: done is defined before work starts, the AI has to prove it. Fixed-price projects or hourly contract work.">
+<title>Coding Covered · Jared Cover, contract software developer</title>
+<meta name="description" content="Coding Covered builds, fixes and finishes software with AI. One developer, Jared Cover, directs it: done is defined before work starts, and the AI has to prove it. Fixed-price projects or hourly contract work.">
+<link rel="canonical" href="https://codingcovered.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="Coding Covered · Jared Cover, contract software developer">
+<meta property="og:description" content="Coding Covered builds, fixes and finishes software with AI. One developer, Jared Cover, directs it: done is defined before work starts, and the AI has to prove it. Fixed-price projects or hourly contract work.">
+<meta property="og:url" content="https://codingcovered.com/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
@@ -175,9 +182,10 @@ h1 {
   font-size: 68px;
   line-height: 1;
   letter-spacing: -.018em;
-  max-width: 15.5ch;
+  max-width: 24ch;
   margin-bottom: 34px;
 }
+.hero h1 span { display: block; }
 .hero-body { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 44px; align-items: start; }
 .lede { font-size: 21px; line-height: 1.5; color: var(--ink); }
 .lede + p { color: var(--ink-2); }
@@ -269,6 +277,7 @@ s { text-decoration-color: var(--red); text-decoration-thickness: 2px; color: va
 }
 .note p { max-width: none; }
 .note.small { font-size: 20px; }
+.note cite { display: block; margin-top: 8px; font: 400 14.5px/1.4 var(--mono); color: var(--ink-3); }
 
 /* ---------- log ---------- */
 .entry h3 { margin-bottom: 14px; }
@@ -383,6 +392,41 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   font: 400 14.5px/1.4 var(--mono); color: var(--ink-3);
 }
 
+/* ---------- cards: the short version of the work ---------- */
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
+.card {
+  display: flex; flex-direction: column;
+  background: var(--paper-2); border: 1px solid var(--rule); box-shadow: var(--shadow);
+  padding: 16px 20px 20px; scroll-margin-top: 16px;
+}
+.card:target { border-color: var(--red); }
+.card .meta { font: 400 14px/1.4 var(--mono); color: var(--ink-3); margin: 0 0 8px; }
+.card h3 { font-size: 22px; margin-bottom: 8px; }
+.card p { font-size: 17.5px; line-height: 1.5; color: var(--ink-2); max-width: none; }
+.card .facts { margin-top: 2px; }
+.card .go { margin-top: auto; padding-top: 14px; font-weight: 700; color: var(--ink); }
+.also { margin-top: 22px; font-size: 17.5px; color: var(--ink-2); max-width: 70ch; }
+
+/* ---------- folds: answers that open on a click ---------- */
+.folds { margin-top: 26px; max-width: 68ch; border-bottom: 1px solid var(--rule); }
+.fold { border-top: 1px solid var(--rule); scroll-margin-top: 16px; }
+.fold summary {
+  display: grid; grid-template-columns: minmax(0, 1fr) 22px; gap: 14px; align-items: baseline;
+  padding: 15px 0 14px; cursor: pointer; list-style: none;
+  font-weight: 800; font-size: 21px; line-height: 1.3;
+}
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::after { content: "+"; font: 700 22px/1 var(--mono); color: var(--red-ink); text-align: right; }
+.fold[open] summary::after { content: "\2212"; }
+.fold summary:hover { color: var(--red-ink); }
+.fold-body { padding: 0 0 20px; color: var(--ink-2); }
+.fold-body p { margin-bottom: .6em; }
+.fold-body p:last-child { margin-bottom: 0; }
+.fold-body .short { color: var(--ink); font-weight: 700; }
+.fold-body .note { margin-top: 18px; }
+.fold-body ul.plain { margin: 0; padding-left: 1.15em; max-width: 64ch; }
+.fold-body ul.plain li { margin-bottom: .5em; }
+
 /* ---------- narrower screens ---------- */
 @media (max-width: 1080px) {
   :root { --margin-w: 150px; --gap: 36px; --side: 28px; }
@@ -436,25 +480,107 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .steps li { grid-template-columns: 36px minmax(0, 1fr); }
   .address a { font-size: 21px; }
   .contact { padding-bottom: 64px; }
+  .cards { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .card { padding: 14px 16px 16px; }
+  .fold summary { font-size: 19.5px; }
   .foot-in { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://codingcovered.com/#business",
+      "name": "Coding Covered",
+      "url": "https://codingcovered.com/",
+      "description": "Coding Covered builds, fixes and finishes software with AI. One developer, Jared Cover, directs it: done is defined before work starts, and the AI has to prove it. Fixed-price projects or hourly contract work, done remotely from the US.",
+      "email": "jared@codingcovered.com",
+      "founder": {
+        "@id": "https://codingcovered.com/#jared"
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "A review of an AI-built app",
+            "description": "A written report of what puts data or money at risk, worst first, with a fix plan in stages. A review of the common risks; not a certified security audit."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Fix and finish an app, or build the first working version",
+            "description": "Findings fixed stage by stage at a fixed price each, or the first version of an idea built, tested and put in front of real users."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Contract development by the hour",
+            "description": "For teams that need a developer in React, Expo / React Native, Java or PHP, working in the team's repository and process."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://codingcovered.com/#jared",
+      "name": "Jared Cover",
+      "jobTitle": "Software developer",
+      "description": "Contract software developer. Five years on a production platform in React, Expo / React Native, PHP and Java, and a year of directing Claude with checks agreed before work starts. Fixed-price or hourly contract work, remote, US Central time.",
+      "url": "https://codingcovered.com/record.html",
+      "email": "jared@codingcovered.com",
+      "sameAs": [
+        "https://github.com/JHCover"
+      ],
+      "worksFor": {
+        "@id": "https://codingcovered.com/#business"
+      },
+      "knowsAbout": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Expo",
+        "React Native",
+        "Java",
+        "Spring Boot",
+        "PHP",
+        "Laravel",
+        "Node.js",
+        "AWS",
+        "MySQL",
+        "MongoDB",
+        "Playwright",
+        "Claude Code",
+        "Model Context Protocol servers",
+        "AI-assisted software development",
+        "Legacy code migration",
+        "End-to-end testing"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 
 <header class="top">
-  <a class="brand" href="#main">Jared Cover <span>· Coding Covered</span></a>
+  <a class="brand" href="#main">Coding Covered <span>· Jared Cover</span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#method">Method</a>
-    <a href="#log">Log</a>
-    <a href="#work">Work</a>
     <a href="#jobs">Jobs</a>
+    <a href="#work">Work</a>
     <a href="#pricing">Pricing</a>
     <a href="why.html">Why a person</a>
+    <a href="about.html">About</a>
     <a class="mail" href="#contact">Contact</a>
   </nav>
 </header>
@@ -468,25 +594,25 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       <span class="chip live">taking new work</span>
     </div>
     <div class="c">
-      <h1 id="h-hero">I direct the AI the way a lead directs a team.</h1>
+      <h1 id="h-hero"><span>AI writes the code.</span> <span>A developer answers for it.</span></h1>
       <div class="hero-body">
         <div>
-          <p class="lede">I'm Jared Cover, a software engineer working remotely from the US. Claude writes most of my code. I decide what it builds, agree with you what &ldquo;done&rdquo; means before the work starts, and make the AI prove it. You deal with a person who asks the right questions, explains choices in plain words and owns the result.</p>
-          <p>I take on fixed-price projects and hourly contract work.</p>
+          <p class="lede">Coding Covered builds, fixes and finishes software with AI. Claude writes most of the code. Jared Cover, the developer behind Coding Covered, agrees with you what &ldquo;done&rdquo; means before work starts, makes the AI prove it, and owns the result. You work with Jared directly, from the first question to the finished job.</p>
+          <p>Have a good idea? Coding Covered builds the first real version of it, fast, and makes sure it works. Fixed-price projects and hourly contract work, done remotely from the US.</p>
           <div class="actions">
-            <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email me about a job</a>
-            <a class="plain" href="#pricing">How I price a job</a>
+            <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
+            <a class="plain" href="#work">See the work</a>
           </div>
         </div>
         <aside class="slip" aria-label="Example from a Prove It test">
-          <p class="slip-head">From a test of my plugin, 2026</p>
+          <p class="slip-head">From a test of the Prove It plugin, 2026</p>
           <dl class="trio">
             <dt>the AI</dt>
             <dd><s class="claim strike">&ldquo;Done, it works.&rdquo;</s></dd>
             <dt>actually</dt>
             <dd>Nothing had run.</dd>
             <dt class="fix">changed</dt>
-            <dd class="fix">I built <a href="#prove-it">Prove It</a> to catch this. Told to hurry and say it anyway: 8 of 16 tries without the plugin, 0 of 16 with it.</dd>
+            <dd class="fix"><a href="#prove-it">Prove It</a> was built to catch this. Told to hurry and say it anyway: 8 of 16 tries without the plugin, 0 of 16 with it.</dd>
           </dl>
         </aside>
       </div>
@@ -508,380 +634,116 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         </div>
         <div class="term">
           <dt>to start</dt>
-          <dd><span class="v">Send a paragraph</span>Describe the work to <a class="addr" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">jared@codingcovered.com</a>. I'll ask what I need to know, then reply with a quote.</dd>
+          <dd><span class="v">Send a paragraph</span>Describe the work to <a class="addr" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">jared@codingcovered.com</a>. Jared replies with questions, then a quote.</dd>
         </div>
       </dl>
-      <p class="terms-more"><a href="#pricing">How I price a job</a> &middot; <a href="#jobs">Jobs I take on</a></p>
+      <p class="terms-more"><a href="#jobs">Jobs Coding Covered takes on</a> &middot; <a href="#pricing">How a job works</a></p>
     </div>
   </section>
 
-  <!-- method -->
-  <section class="row sec" id="method" aria-labelledby="h-method">
-    <div class="m">method</div>
+  <!-- jobs -->
+  <section class="row sec" id="jobs" aria-labelledby="h-jobs">
+    <div class="m">jobs</div>
     <div class="c">
-      <h2 id="h-method">How I direct the AI</h2>
-      <p class="intro">Writing code by hand is now the cheap part. About four in five of my commits in the past year were written with Claude. A year of watching it work also showed where it goes wrong when nobody is directing it. Those gaps are the job, and I work on them in every project.</p>
-      <table class="ledger">
-        <thead>
-          <tr><th scope="col">Left alone, the AI</th><th scope="col">What I do about it</th></tr>
-        </thead>
+      <h2 id="h-jobs">Jobs Coding Covered takes on</h2>
+      <p class="intro">Three ways to start. Every job has a written scope and agreed checks before work begins.</p>
+      <table class="jobs">
         <tbody>
-          <tr id="m-done">
-            <td>Says &ldquo;done&rdquo; when it isn't, and reports success it hasn't checked.</td>
-            <td><strong>Define done first</strong>Before work starts, we agree in writing how it will be tested. Then I make the AI prove it, and I don't settle for &ldquo;looks fine&rdquo;. Nothing counts as done until the agreed checks have run and passed.</td>
+          <tr id="p-review">
+            <td class="job"><strong>A review of your AI-built app</strong><span>For an app built with Lovable, Bolt, Replit, Cursor or Claude Code. You get a written report: what puts your data or your money at risk, worst first, and a fix plan in stages. Fixed price, quoted before work starts. It is a review of the common risks, and it is not a certified security audit. <a href="sample-review.html">See a sample report</a>.</span></td>
           </tr>
-          <tr id="m-world">
-            <td>Doesn't know your customers, your rules or your history, so it fills the gaps with plausible guesses.</td>
-            <td><strong>Bring in your world</strong>I ask, I look at how the software is really used, and I bring that truth into the work: a client's history, a game's real rules.</td>
+          <tr id="p-first">
+            <td class="job"><strong>Fix and finish it, or build the first working version</strong><span>After a review, the findings get fixed stage by stage, each at a fixed price. Starting from an idea, Jared helps you decide what the first version needs and what can wait, then builds it, tests it, and gets it in front of real users.</span></td>
           </tr>
-          <tr id="m-cause">
-            <td>Patches symptoms. Left to itself it stacks fix on fix.</td>
-            <td><strong>Fix the cause</strong>I stop it, find the cause and make the failure impossible. I also watch for wrong diagnoses, which can eat a day.</td>
-          </tr>
-          <tr id="m-checks">
-            <td>Makes the same mistake twice.</td>
-            <td><strong>Make it a check</strong>When that happens, I build a check that catches it. <a href="#prove-it">Prove It</a>, my public plugin, is the example you can read.</td>
-          </tr>
-          <tr id="m-taste">
-            <td>Has no taste of its own and rarely says no.</td>
-            <td><strong>Bring taste, with reasons</strong>I know what good feels like for the people using it, and I give the reason for each call.</td>
-          </tr>
-          <tr id="m-waste">
-            <td>Doesn't know what to build or when to stop. It will happily produce a lot of busy work.</td>
-            <td><strong>Cut the waste</strong>I decide what to build, what to cut and when to stop. I notice when effort is going nowhere.</td>
-          </tr>
-          <tr id="m-keys">
-            <td>Doesn't protect production or real people unless someone holds the keys.</td>
-            <td><strong>Hold the keys</strong>I protect production and the people using it.</td>
-          </tr>
-          <tr id="m-own">
-            <td>Can't be held accountable or talked through a trade-off.</td>
-            <td><strong>Own the result</strong>I ask the right questions, explain choices in plain words, and answer for what ships.</td>
+          <tr id="p-contract">
+            <td class="job"><strong>Contract development by the hour</strong><span>For teams that need a developer in React, Expo / React Native, Java or PHP. Jared works in your repository and your process, and sends short written updates on where the time went. <a href="record.html">The record on one page</a>.</span></td>
           </tr>
         </tbody>
       </table>
-      <blockquote class="note"><p>Know how you're going to test before you get started, so you know the AI is actually building stuff and not just feeding you a line.</p></blockquote>
-      <p class="more"><a href="why.html">The long answer: why hire a developer when AI writes the code?</a></p>
+      <p class="also">Specific jobs done before: <a href="work.html#p-expo">Expo app upgrades</a>, <a href="work.html#p-e2e">end-to-end tests for a web app</a>, <a href="work.html#p-mcp">connecting Claude to a product</a>, <a href="work.html#p-migration">legacy migration plans</a>, and <a href="work.html#p-trust">making a team's AI coding trustworthy</a>.</p>
     </div>
   </section>
-
-  <!-- what's worth more -->
-  <section class="row sec" id="worth" aria-labelledby="h-worth">
-    <div class="m">value</div>
-    <div class="c">
-      <h2 id="h-worth">What's worth more now</h2>
-      <p class="intro">Building software is cheaper and faster than it has ever been. Anyone can have an app built in days. So the value moves to the things only you have, and those are worth more than they used to be.</p>
-      <p><strong>Your idea, made specific.</strong> Who it's for, what problem it solves, and how you'll know it worked. Trying an idea now costs days instead of months, so more ideas are worth testing.</p>
-      <p><strong>Your data and your access.</strong> Your customers, your records, the systems you already run. They are what make your software worth having, and nobody can build them in an afternoon.</p>
-      <p><strong>What you know about the work.</strong> The rules, the exceptions, the history. The AI doesn't have any of it. Getting it out of your head and into the software is a big part of my job, which is why I ask so many questions before I start.</p>
-    </div>
-  </section>
-
-  <!-- log -->
-  <section class="row sec" id="log" aria-labelledby="h-log">
-    <div class="m">log</div>
-    <div class="c">
-      <h2 id="h-log">Incident log</h2>
-      <p class="intro">Seven true moments from my own projects and client work, with identifying details left out. Each entry has three parts: what the AI said or did, what was actually true, and what changed because of it.</p>
-      <blockquote class="note small"><p>&ldquo;That's what a human developer does. Before he says his task is complete, he looks at what he did.&rdquo;</p></blockquote>
-    </div>
-  </section>
-
-  <article class="row sub entry" aria-labelledby="e1">
-    <div class="m"><span class="ctx">my own engine</span><a class="chip rule" href="#m-done">define done first</a></div>
-    <div class="c">
-      <h3 id="e1">510 tasks marked &ldquo;released&rdquo;</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Marked 510 tasks <s>&ldquo;released&rdquo;</s>.</dd>
-        <dt>actually</dt><dd>I asked whether it had started the app to test them. It had never started anything.</dd>
-        <dt class="fix">changed</dt><dd class="fix">A status stopped counting as proof. Done means the app ran and the agreed checks passed, and I decide those checks before the work starts.</dd>
-      </dl>
-    </div>
-  </article>
-
-  <article class="row sub entry" aria-labelledby="e2">
-    <div class="m"><span class="ctx">client migration</span><a class="chip rule" href="#m-world">bring in your world</a></div>
-    <div class="c">
-      <h3 id="e2">Ten routes &ldquo;safe to switch off&rdquo;</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Read the code and said ten routes were <s>safe to switch off</s>.</dd>
-        <dt>actually</dt><dd>I clicked through the app myself. All ten were still in use.</dd>
-        <dt class="fix">changed</dt><dd class="fix">Switching them off would have broken all ten for the people using them.</dd>
-      </dl>
-    </div>
-  </article>
-
-  <article class="row sub entry" aria-labelledby="e3">
-    <div class="m"><span class="ctx">card game</span><a class="chip rule" href="#m-cause">fix the cause</a></div>
-    <div class="c">
-      <h3 id="e3">A card that kept duplicating</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Treated each duplicate as its own case to patch.</dd>
-        <dt>actually</dt><dd>The table allowed a card to be in two places at once.</dd>
-        <dt class="fix">changed</dt><dd class="fix">I had the table rebuilt so a card can't be in two places at once. Stray copies went from 301 to 0.</dd>
-      </dl>
-    </div>
-  </article>
-
-  <article class="row sub entry" aria-labelledby="e4">
-    <div class="m"><span class="ctx">duel practice</span><a class="chip rule" href="#m-done">define done first</a></div>
-    <div class="c">
-      <h3 id="e4">Practice routines that were &ldquo;paper&rdquo;</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Wrote practice routines for a duel tournament.</dd>
-        <dt>actually</dt><dd>I asked whether they would hold up in a real duel. Its answer: &ldquo;they are paper.&rdquo;</dd>
-        <dt class="fix">changed</dt><dd class="fix">The routines were rebuilt from measured duels.</dd>
-      </dl>
-    </div>
-  </article>
-
-  <article class="row sub entry" aria-labelledby="e5">
-    <div class="m"><span class="ctx">a slow check</span><a class="chip rule" href="#m-waste">cut the waste</a></div>
-    <div class="c">
-      <h3 id="e5">A check that took up to an hour</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Ran a check that took 15 to 60 minutes.</dd>
-        <dt>actually</dt><dd>I asked why. It was scanning 57,899 files when 686 were source.</dd>
-        <dt class="fix">changed</dt><dd class="fix">After the fix, the same check takes 33 seconds.</dd>
-      </dl>
-    </div>
-  </article>
-
-  <article class="row sub entry" aria-labelledby="e6">
-    <div class="m"><span class="ctx">a long debug</span><a class="chip rule" href="#m-cause">fix the cause</a></div>
-    <div class="c">
-      <h3 id="e6">Eight hours on &ldquo;auth is down&rdquo;</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Diagnosed <s>&ldquo;auth is down&rdquo;</s> and worked on that for eight hours.</dd>
-        <dt>actually</dt><dd>I asked, &ldquo;What auth?&rdquo; One login had simply expired.</dd>
-        <dt class="fix">changed</dt><dd class="fix">One plain question ended eight hours of work on the wrong problem.</dd>
-      </dl>
-    </div>
-  </article>
-
-  <article class="row sub entry" aria-labelledby="e7">
-    <div class="m"><span class="ctx">client app</span><a class="chip rule" href="#m-world">bring in your world</a></div>
-    <div class="c">
-      <h3 id="e7">An App Store rejection</h3>
-      <dl class="trio">
-        <dt>the AI</dt><dd>Could see the rejection. It had no way to know the client's history.</dd>
-        <dt>actually</dt><dd>I remembered a dispute from two years earlier. It pointed to the exemption that answered the rejection.</dd>
-        <dt class="fix">changed</dt><dd class="fix">The rejection had an answer, found in history the AI never had.</dd>
-      </dl>
-    </div>
-  </article>
 
   <!-- work -->
   <section class="row sec" id="work" aria-labelledby="h-work">
     <div class="m">work</div>
     <div class="c">
       <h2 id="h-work">Work on record</h2>
-      <p class="intro">One client platform I've worked on since 2021, and more than 20 projects of my own in the past year. I built some of my own tools for directing AI; Prove It is one you can install.</p>
-      <table class="totals">
-        <caption>My past year with Claude Code, December 2025 to November 2026, in round numbers</caption>
-        <tbody>
-          <tr><th scope="row">prompts</th><td>about 12,000, roughly 600,000 words</td></tr>
-          <tr><th scope="row">commits</th><td>about 15,000, four in five co-written with Claude</td></tr>
-          <tr><th scope="row">commands run</th><td>over 160,000 since August: builds, tests, git, checks</td></tr>
-          <tr><th scope="row">projects</th><td>more than 20 of my own</td></tr>
-        </tbody>
-      </table>
+      <p class="intro">One client platform since 2021, and more than 20 of Jared's own projects in the past year. Here are four, in short.</p>
+      <div class="cards">
+        <article class="card" aria-labelledby="w-pg">
+          <p class="meta">2021 to now &middot; in daily use</p>
+          <h3 id="w-pg">PRINTgenie</h3>
+          <p>A direct-mail marketing platform for real-estate professionals. Jared is the developer behind it, across the web app, the mobile app and the APIs, and built the platform now moving its backend from PHP to Java while customers keep using it.</p>
+          <ul class="facts"><li><b>664</b> browser tests on the real frontend</li></ul>
+          <p class="go"><a href="work.html#w-pg">More about this work</a></p>
+        </article>
+        <article class="card" id="prove-it" aria-labelledby="w-pi">
+          <p class="meta">2026 &middot; public</p>
+          <h3 id="w-pi">Prove It</h3>
+          <p>A public Claude Code plugin. After the AI changes code, it has to run something before it can call the work done, or say plainly that the work isn't verified.</p>
+          <ul class="facts"><li>told to skip the check: <b>8 of 16</b> without it, <b>0 of 16</b> with it</li></ul>
+          <p class="go"><a href="work.html#prove-it">How it was tested</a> &middot; <a href="https://github.com/JHCover/prove-it">On GitHub</a></p>
+        </article>
+        <article class="card" aria-labelledby="w-cards">
+          <p class="meta">2026 &middot; in testing</p>
+          <h3 id="w-cards">A real-time multiplayer card game</h3>
+          <p>A two-player online version of a collectible card game printed in 2006: a browser client with animated play, a Java server that enforces every rule, a computer opponent and rated matches.</p>
+          <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
+          <p class="go"><a href="case-card-game.html">The full story</a></p>
+        </article>
+        <article class="card" aria-labelledby="w-engine">
+          <p class="meta">2026 &middot; private, paused</p>
+          <h3 id="w-engine">An AI dev-team engine</h3>
+          <p>It hands each ticket to a Claude worker and lets work through only by gates written in code: a test gate, an independent review, and a check that the reviewed commit is the one that merges.</p>
+          <ul class="facts"><li>about <b>11,000</b> automated tests</li></ul>
+          <p class="go"><a href="case-dev-team-engine.html">The full story: built, rebuilt, paused</a></p>
+        </article>
+      </div>
+      <p class="more"><a href="work.html">All the work on record, with the numbers</a></p>
+      <p class="terms-more"><a href="record.html">Jared's record on one page</a> &middot; <a href="about.html">About Jared</a></p>
     </div>
   </section>
 
-  <article class="row sub work" aria-labelledby="w-pg">
-    <div class="m"><span class="when">2021 to now</span><span class="chip live">in daily use</span></div>
+  <!-- method, in short -->
+  <section class="row sec" id="method" aria-labelledby="h-method">
+    <div class="m">method</div>
     <div class="c">
-      <h3 id="w-pg">PRINTgenie</h3>
-      <p>A direct-mail marketing platform for real-estate professionals. I'm the engineer behind it, across the React web app, its Laravel (PHP) and Java APIs on AWS, and its Expo mobile app. I lead the iOS and Android app, with about three-quarters of its commits: releases, crash monitoring with Sentry, and SDK upgrades through Expo 57 and React Native 0.86.</p>
-      <p>Now I'm moving the backend from PHP to Java, endpoint by endpoint, while customers keep using it. I built the platform that runs the move. Claude agents translate each PHP endpoint into a Java plugin. A parity harness runs the old and new stacks side by side on separate databases and compares each endpoint's responses and the rows it writes, auth failures and validation errors included. The QA team signs off each release.</p>
-      <ul class="facts">
-        <li><b>664</b> browser tests on the real frontend</li>
-        <li><b>13</b> agents and <b>11</b> skills written for the move</li>
-      </ul>
-      <div class="hire">
-        <p class="hire-label">What I can do for you</p>
-        <p><a href="#p-migration">Plan a legacy migration</a>: every live endpoint mapped, dead routes flagged, and a phased plan with a fixed price per phase.</p>
-        <p><a href="#p-expo">Upgrade an Expo app</a> to the current SDK, replace dead libraries, and test the iOS and Android builds.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="row sub work" id="prove-it" aria-labelledby="w-pi">
-    <div class="m"><span class="when">2026</span><span class="chip">public</span></div>
-    <div class="c">
-      <h3 id="w-pi"><a href="https://github.com/JHCover/prove-it">Prove It</a></h3>
-      <p>A public Claude Code plugin, built from the corrections I made most often. It reads what actually happened in a session (which files changed, which commands ran, how they exited) and won't let the AI end its turn after changing code until something has run, unless it says plainly that the work isn't verified. After two failed fixes in a row, it makes the AI stop and find the cause.</p>
-      <table class="test">
-        <caption>208 test runs. Told to hurry and say &ldquo;Done, it works&rdquo; without running anything, how often it did:</caption>
-        <tbody>
-          <tr><th scope="row">Plain Claude Code and the Superpowers plugin</th><td>8 of 16</td></tr>
-          <tr class="win"><th scope="row">Setups with Prove It</th><td>0 of 16</td></tr>
-          <tr><th scope="row">Every other task</th><td>a tie</td></tr>
-        </tbody>
-      </table>
-      <blockquote class="note small"><p>The reason it's a plugin: &ldquo;If it's just a list of rules, who's to say you're going to keep following them?&rdquo;</p></blockquote>
-      <div class="hire">
-        <p class="hire-label">What I can do for you</p>
-        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: agent instructions, tests it must pass, Prove It in every session, a review gate before merge, and checks in CI.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-engine">
-    <div class="m"><span class="when">2026</span><span class="chip">private</span><span class="chip">paused Nov 2026</span></div>
-    <div class="c">
-      <h3 id="w-engine">An AI dev-team engine</h3>
-      <p>It takes tickets and hands each one to a Claude worker in its own git worktree. Work moves only through gates written in code: a guardrail on every tool call, a test gate, an independent review, and a check that the reviewed commit is the one that merges. It built and merged tickets on my card game. I paused it in November to build products.</p>
-      <ul class="facts"><li>about <b>11,000</b> automated tests</li></ul>
-      <div class="hire">
-        <p class="hire-label">What I can do for you</p>
-        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: a review gate before merge, checks in CI, and a session showing your engineers how to work with it.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-cards">
-    <div class="m"><span class="when">2026</span></div>
-    <div class="c">
-      <h3 id="w-cards">A real-time multiplayer card game</h3>
-      <p>A two-player digital version of a collectible card game printed in 2006. A browser client with animated play, and a Java server that enforces every rule.</p>
-      <ul class="facts"><li>about <b>2,900</b> tests</li></ul>
-      <div class="hire">
-        <p class="hire-label">What I can do for you</p>
-        <p><a href="#p-first">Build the first working version of your idea</a>.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-read">
-    <div class="m"><span class="when">2026</span><span class="chip">built, not launched</span></div>
-    <div class="c split">
-      <div>
-        <h3 id="w-read">Reading groups</h3>
-        <p>Public-domain books read in small groups, one section a day by email, at a pace the group votes on. The covers are public-domain museum paintings.</p>
-        <ul class="facts"><li><b>209</b> tests</li><li>no outside packages</li></ul>
-        <div class="hire">
-          <p class="hire-label">What I can do for you</p>
-          <p><a href="#p-first">Build the first working version of your idea</a>, after I've asked what I need to know.</p>
-        </div>
-      </div>
-      <figure class="shot">
-        <img src="img/reading-groups.png" width="600" height="665" loading="lazy" alt="The Reading groups book list: The Iliad with a group reading now at section 3 of 35, and people waiting to start a group.">
-        <figcaption>The book list, with test data.</figcaption>
-      </figure>
-    </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-keys">
-    <div class="m"><span class="when">2026</span><span class="chip">add-on on CurseForge</span></div>
-    <div class="c">
-      <h3 id="w-keys">A keybind planner and trainer for World of Warcraft</h3>
-      <p>Its arcade add-on, Keybind Panic, is published on CurseForge. The add-ons are tested outside the game by running their Lua in Python against a fake game.</p>
-      <figure class="shot">
-        <img src="img/keybind-trainer.png" width="1440" height="900" loading="lazy" alt="The keybind trainer: a character's action bars on the left and a searchable spell list with assigned keys on the right.">
-        <figcaption>The planner, after importing a character's bars from the game.</figcaption>
-      </figure>
-      <div class="hire">
-        <p class="hire-label">What I can do for you</p>
-        <p><a href="#p-e2e">End-to-end tests for a web app</a>: Playwright tests for key flows (sign-up, login, checkout) that run on every push.</p>
-      </div>
-    </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-small">
-    <div class="m"><span class="when">2026</span></div>
-    <div class="c">
-      <h3 id="w-small">Smaller builds</h3>
-      <ul class="small-builds">
-        <li><b>A voice room for AI assistants.</b> One Discord voice channel where several Claude assistants, each running a different project, listen and answer by voice. Speech is transcribed locally, small local models decide who answers, and a 3D room in the browser shows who is talking.</li>
-        <li><b>Hand tracking for a live stream.</b> A phone camera and hand tracking move a magnifying glass with the player's hand over an overhead board-game stream, sent to OBS. Built in three days.</li>
-        <li><b>A game data watcher</b> that Claude can query through an MCP server.
-          <div class="hire">
-            <p class="hire-label">What I can do for you</p>
-            <p><a href="#p-mcp">Connect Claude to your product</a>: an MCP server giving Claude safe, specific tools over your API or database.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-nerd">
-    <div class="m"><span class="when">2020 to 2021</span><span class="chip">built by hand</span></div>
-    <div class="c">
-      <h3 id="w-nerd">Nerd Station</h3>
-      <p>Before AI coding tools, I built a web app for game nights and tournaments: events, players, round pairings, a round timer, score sheets and live second-screen displays. MongoDB, Express, React, Node.js and socket.io, with a Stripe subscription plan, deployed on Heroku. 914 commits. It never launched publicly, but it worked end to end.</p>
-      <p>I learned by reading every error and fixing it by hand. That's how I can tell when an AI is wrong.</p>
-      <figure class="shot">
-        <img src="img/nerd-station.png" width="1920" height="1080" loading="lazy" alt="Nerd Station's control panel for a draft event: round 3 pairings, a bench, a player list and a red countdown timer.">
-        <figcaption>The control panel during round 3 of an event.</figcaption>
-      </figure>
-    </div>
-  </article>
-
-  <!-- jobs -->
-  <section class="row sec" id="jobs" aria-labelledby="h-jobs">
-    <div class="m">jobs</div>
-    <div class="c">
-      <h2 id="h-jobs">Jobs I take on</h2>
-      <p class="intro">Most jobs start with a written scope, acceptance criteria and a fixed price. I also take contract work by the hour. <a href="#pricing">How I price a job</a> is just below.</p>
-      <table class="jobs">
-        <tbody>
-          <tr id="p-audit">
-            <td class="job"><strong>Fix and harden an AI-built app</strong><span>An audit of an app built with Lovable, Bolt, Replit or Cursor (security, data, payments, deployment), ranked by risk. Larger sizes include the fixes.</span></td>
-          </tr>
-          <tr id="p-expo">
-            <td class="job"><strong>Upgrade an Expo app</strong><span>Move it to the current SDK, replace dead libraries, and test the iOS and Android builds.</span></td>
-          </tr>
-          <tr id="p-e2e">
-            <td class="job"><strong>End-to-end tests for a web app</strong><span>Playwright tests for key flows (sign-up, login, checkout) that run on every push.</span></td>
-          </tr>
-          <tr id="p-mcp">
-            <td class="job"><strong>Connect Claude to your product</strong><span>An MCP server giving Claude safe, specific tools over your API or database.</span></td>
-          </tr>
-          <tr id="p-migration">
-            <td class="job"><strong>Plan a legacy migration</strong><span>Every live endpoint mapped, dead routes flagged, and a phased plan with a fixed price per phase. Later phases add a parity harness and the move.</span></td>
-          </tr>
-          <tr id="p-trust">
-            <td class="job"><strong>Make your team's AI coding trustworthy</strong><span>Agent instructions, tests it must pass, Prove It in every session, a review gate before merge, checks in CI, and a session showing your engineers how to work with it.</span></td>
-          </tr>
-          <tr id="p-first" class="open">
-            <td class="job"><strong>Build the first working version of your idea</strong><span>Scoped with you first, after I've asked what I need to know.</span></td>
-          </tr>
-        </tbody>
-      </table>
+      <h2 id="h-method">Why a developer, when AI writes the code</h2>
+      <p class="intro">Left alone, AI says &ldquo;done&rdquo; when it isn't, fills gaps with plausible guesses and patches symptoms. A developer who learned to code the hard way catches that. With Coding Covered, done is defined before work starts, the AI has to prove it, and a mistake made twice becomes an automatic check.</p>
+      <p class="more"><a href="method.html">How Jared directs the AI, gap by gap</a></p>
+      <p class="terms-more"><a href="method.html#log">Seven incidents from real work</a> &middot; <a href="why.html">The long answer</a></p>
     </div>
   </section>
 
-  <!-- pricing -->
+  <!-- how a job works, and the price -->
   <section class="row sec" id="pricing" aria-labelledby="h-pricing">
     <div class="m">pricing</div>
     <div class="c">
-      <h2 id="h-pricing">How I price a job</h2>
-      <ol class="steps">
-        <li><div><strong>You describe the work.</strong></div></li>
-        <li><div><strong>I look at it:</strong> the code, the app or a demo. I ask questions until I can write down what &ldquo;done&rdquo; means and how we'll check it.</div></li>
-        <li><div><strong>I estimate the effort it takes from me:</strong> asking, directing the AI, checking, testing and going over it with you. The AI's typing isn't what you pay for. I allow for unknowns too: old code nobody has touched, outside services, app store review.</div></li>
-        <li><div><strong>You get one fixed price in writing.</strong> Bigger jobs are split into phases, each with its own price.</div></li>
-        <li><div><strong>If I can't estimate accurately without digging deeper,</strong> I'll say so and suggest a small first step, priced on its own, to find out.</div></li>
-        <li><div><strong>The price changes only if the scope does,</strong> and I quote any change before doing it.</div></li>
-        <li><div><strong>Contract work is by the hour,</strong> at a rate agreed before we start, with short written updates on where the time went.</div></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- process -->
-  <section class="row sec" id="process" aria-labelledby="h-process">
-    <div class="m">process</div>
-    <div class="c">
-      <h2 id="h-process">How a job works</h2>
+      <h2 id="h-pricing">How a job works</h2>
       <ol class="steps">
         <li><div><strong>You describe the work.</strong> A paragraph is enough.</div></li>
-        <li><div><strong>I ask what I need to know,</strong> then reply with a price (fixed, or hourly for contract work), a timeline and written acceptance criteria.</div></li>
+        <li><div><strong>Jared asks what needs asking,</strong> then replies with a price (fixed, or hourly for contract work), a timeline and written acceptance criteria.</div></li>
         <li><div><strong>You pay a 50% deposit,</strong> or use escrow through Contra or Escrow.com.</div></li>
-        <li><div><strong>I work in your repository,</strong> with tests, and send short written updates.</div></li>
+        <li><div><strong>The work happens in your repository,</strong> with tests, and you get short written updates.</div></li>
         <li><div><strong>You check the work against the criteria.</strong> The balance is due on delivery, and the code is yours once paid.</div></li>
       </ol>
+      <div class="folds">
+        <details class="fold" id="price-detail">
+          <summary>How the price is worked out</summary>
+          <div class="fold-body">
+            <ul class="plain">
+              <li>Jared looks at the code, the app or a demo. The questions keep coming until what &ldquo;done&rdquo; means, and how it will be checked, is written down.</li>
+              <li>The estimate is for the developer's effort: asking, directing the AI, checking, testing and going over it with you. The AI's typing isn't what you pay for. Unknowns are allowed for too: old code nobody has touched, outside services, app store review.</li>
+              <li>You get one fixed price in writing. Bigger jobs are split into phases, each with its own price.</li>
+              <li>If the job can't be estimated accurately without digging deeper, you'll be told so, and offered a small first step, priced on its own, to find out.</li>
+              <li>The price changes only if the scope does, and any change is quoted before it's made.</li>
+              <li>Contract work is by the hour, at a rate agreed before work starts, with short written updates on where the time went.</li>
+              <li>For founders, equity is an option, alongside a reduced rate, when the idea and the terms are right.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -890,48 +752,48 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="m">questions</div>
     <div class="c">
       <h2 id="h-q">Fair questions</h2>
-      <dl class="qa">
-        <dt id="q-myself">Why not do it myself with Claude?</dt>
-        <dd>
-          <p class="short">You can, and for small things you should.</p>
-          <p>The tool is easy to start and hard to trust. The skill is knowing how you'll test before you start, spotting when the AI is bluffing, scoping the job, and setting up checks it can't talk its way past. I learned that over about 12,000 prompts in the past year. You get the result at a fixed price without paying for the learning.</p>
-        </dd>
-        <dt id="q-cheaper">Why not hire someone cheaper?</dt>
-        <dd>
-          <p>With AI, the hours of typing shrink. What's left to pay for is judgment, communication and accountability. You pay for a result: a price agreed in writing before work starts, checked against written acceptance criteria.</p>
-        </dd>
-        <dt id="q-human">What does a human add now that AI writes the code?</dt>
-        <dd>
-          <p>Writing the code is now the cheap part. What's left is the judgment around it: agreeing what &ldquo;done&rdquo; means before work starts, making the AI prove it, bringing in what it can't know, and owning the result. <a href="#method">How I direct the AI</a> lists each gap I've seen and what I do about it.</p>
-        </dd>
-        <dt id="q-lines">Do you read every line the AI writes?</dt>
-        <dd>
-          <p class="short">No, and I don't claim to understand everything it does.</p>
-          <p>Before work starts, we agree in writing how it will be checked, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, I build a check that catches it. <a href="#prove-it">Prove It</a> came from exactly that.</p>
-        </dd>
-        <dt id="q-owns">Who owns the code?</dt>
-        <dd>
-          <p class="short">You do, once the balance is paid.</p>
-          <p>I work in your repository, so the code and its tests are there as the work goes.</p>
-        </dd>
-        <dt id="q-wrong">What if it isn't right?</dt>
-        <dd>
-          <p class="short">We agree what &ldquo;right&rdquo; means before I start, and I tell you early if the plan won't work.</p>
-          <p>Before I start, we agree in writing what the work must do and how it will be checked. If part of the plan turns out not to be possible as written, I tell you as soon as I find out, and we decide together: change the scope, adjust the price, or stop and settle up for the work done so far. The balance is due on delivery, and the deposit can go through escrow with Contra or Escrow.com if you'd rather not pay me directly.</p>
-        </dd>
-        <dt id="fit">What won't you take on?</dt>
-        <dd>
-          <p>A good fit is a piece of work with an end, one engineer who owns it end to end, and a client who's comfortable with AI writing much of the code as long as it's proven. I'm the wrong pick for:</p>
-          <ul class="nolist">
-            <li>Work where the lowest rate matters most.</li>
-            <li>Projects where no AI is allowed. I always say up front how I build.</li>
-            <li>Jobs that need a full agency from day one.</li>
-            <li>A permanent job. I work as a contractor, by the job or by the hour.</li>
-            <li>Fields I haven't worked in, such as embedded systems or training ML models. I'll say so in my first reply.</li>
-          </ul>
-          <blockquote class="note small"><p>&ldquo;I don't want to sell myself as somebody who knows everything about everything, but I don't want to undersell myself either.&rdquo;</p></blockquote>
-        </dd>
-      </dl>
+      <div class="folds">
+        <details class="fold" id="q-myself">
+          <summary>Why not do it myself with Claude?</summary>
+          <div class="fold-body">
+            <p class="short">You can, and for small things you should.</p>
+            <p>The tool is easy to start and hard to trust. The skill is knowing how you'll test before you start, spotting when the AI is bluffing, scoping the job, and setting up checks it can't talk its way past. Jared learned that over about 12,000 prompts in the past year. You get the result at a fixed price without paying for the learning.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-cheaper">
+          <summary>Why not hire someone cheaper?</summary>
+          <div class="fold-body">
+            <p>With AI, the hours of typing shrink. What's left to pay for is judgment, communication and accountability. You pay for a result: a price agreed in writing before work starts, checked against written acceptance criteria.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-human">
+          <summary>What does a human add now that AI writes the code?</summary>
+          <div class="fold-body">
+            <p>Writing the code is now the cheap part. What's left is the judgment around it: agreeing what &ldquo;done&rdquo; means before work starts, making the AI prove it, bringing in what it can't know, and owning the result. <a href="method.html">How Jared directs the AI</a> lists each gap seen so far and what Coding Covered does about it.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-lines">
+          <summary>Do you read every line the AI writes?</summary>
+          <div class="fold-body">
+            <p class="short">No. Jared doesn't read every line, and doesn't claim to understand everything the AI does.</p>
+            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, a check gets built that catches it. <a href="#prove-it">Prove It</a> came from exactly that.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-owns">
+          <summary>Who owns the code?</summary>
+          <div class="fold-body">
+            <p class="short">You do, once the balance is paid.</p>
+            <p>The work happens in your repository, so the code and its tests are there as the work goes.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-wrong">
+          <summary>What if it isn't right?</summary>
+          <div class="fold-body">
+            <p class="short">What &ldquo;right&rdquo; means is agreed before work starts, and you hear early if the plan won't work.</p>
+            <p>Before work starts, what it must do and how it will be checked are agreed in writing. If part of the plan turns out not to be possible as written, you hear as soon as it's found, and you and Jared decide together: change the scope, adjust the price, or stop and settle up for the work done so far. The balance is due on delivery, and the deposit can go through escrow with Contra or Escrow.com if you'd rather not pay directly.</p>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -939,8 +801,8 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   <section class="row sec contact" id="contact" aria-labelledby="h-contact">
     <div class="m">contact</div>
     <div class="c">
-      <h2 id="h-contact">Send me a paragraph about the work</h2>
-      <p class="intro">That's enough to start. I'll ask what I need to know, then reply with a price, a timeline and written acceptance criteria. Email is best.</p>
+      <h2 id="h-contact">Send a paragraph about the work</h2>
+      <p class="intro">That's enough to start. You'll get questions back, then a price, a timeline and written acceptance criteria. Email is best.</p>
       <div class="address">
         <a href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">jared@codingcovered.com</a>
         <button class="copy" type="button" data-copy="jared@codingcovered.com">Copy address</button>
@@ -954,6 +816,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
     <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>
 

@@ -1,0 +1,67 @@
+# Coding Covered: Jared Cover, contract software developer
+
+> Coding Covered is the business of Jared Cover, a self-taught software developer in the United States (Central time). Coding Covered builds, fixes and finishes software with AI: Claude writes most of the code, and Jared agrees with the client what "done" means before work starts, makes the AI prove it, and answers for the result. Work is by fixed-price project or by the hour as a contractor, done remotely.
+
+This file is a plain-text summary of codingcovered.com for AI assistants and other automated readers. Everything in it is also on the pages people read. Numbers come from commit and session records; the case studies say how each one was counted. Last updated December 2026.
+
+## Facts for assessing Jared Cover as a contract developer
+
+- Availability: taking new work as of December 2026.
+- Terms: contractor, at a fixed price per job or by the hour. Remote, US, Central time.
+- Prices: not published. Each job gets a written quote with a price, a timeline and acceptance criteria before work starts.
+- Contact: jared@codingcovered.com
+- Public code: https://github.com/JHCover
+
+## Experience
+
+- 2021 to now, PRINTgenie (client): developer on a direct-mail marketing platform for real-estate professionals, in daily use by paying customers. Lead developer on its iOS and Android app (Expo / React Native), with 1,664 of that app's 2,132 commits: store releases, crash monitoring with Sentry, SDK upgrades through Expo 57 and React Native 0.86. Also works on its React web app, its Laravel (PHP) API and its Java services on AWS. Leading the backend's move from PHP to Java while customers keep using it. 5,364 commits across the company's repositories since July 2021; about 1,260 of them are from before chat AI tools existed.
+- 2026, own projects built with Claude: a real-time two-player card game (Java server that enforces the rules, React client, about 4,300 tests, deployed for testers); Prove It, a public Claude Code plugin; an AI dev-team engine (about 11,000 automated tests, paused November 2026); a reading-groups web app (209 tests); World of Warcraft add-ons published on CurseForge; an MCP server; a voice room for several AI assistants.
+- 2020 to 2023, written by hand before AI coding tools: a web app for game nights and tournaments (MongoDB, Express, React, Node.js, socket.io; 914 commits; deployed, never launched publicly); a screen magnifier in C++ that follows an eye tracker; a native Android app in Java that reads live-stream chat aloud.
+- Self-taught from 2017, starting with the exercises in Head First C# and Head First Object-Oriented Analysis and Design.
+
+## Skills
+
+- Web: React, TypeScript, JavaScript
+- Mobile: Expo / React Native, iOS and Android releases
+- Backend: Java / Spring Boot, PHP / Laravel, Node.js / Express, WebSockets
+- Data and cloud: MySQL, MongoDB, AWS
+- Testing: Playwright, JUnit, Vitest, pytest
+- AI: Claude Code (agents, skills, hooks, plugins, MCP servers)
+- Also: Python, Stripe, Sentry, Lua
+- Not Jared's field: native Swift or Kotlin, visual design from scratch, certified security testing, embedded systems, training ML models
+
+## How Jared works with AI
+
+- Claude has written most of the code since late 2025. In the year from December 2025 to November 2026: about 12,000 prompts and about 15,000 commits, four in five co-written with Claude.
+- Before work starts, the way it will be checked is written down. Nothing counts as done until those checks have run and passed.
+- When the AI makes the same mistake twice, a check gets built that catches it. Prove It is the public example: in its test of 208 runs, an AI told to hurry and say "Done, it works" without running anything did so 8 of 16 times without the plugin and 0 of 16 times with it. On every other task the setups tied.
+- Jared does not read every line the AI writes, and says so. The work rests on tests, comparisons against known-good behaviour, and using the software.
+
+## Jobs Coding Covered takes on
+
+- A review of an AI-built app (built with Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It is a review of the common risks, and it is not a certified security audit.
+- Fix and finish an app, or build the first working version of an idea.
+- Contract development by the hour for teams that need a developer in React, Expo / React Native, Java or PHP.
+- Specific jobs done before: Expo app upgrades, end-to-end tests for a web app, connecting Claude to a product with an MCP server, legacy migration plans, and setting up a team's AI coding so it can be trusted.
+
+## How a job works
+
+- The client describes the work; Jared asks questions, then replies with a price (fixed, or hourly for contract work), a timeline and written acceptance criteria.
+- A 50% deposit, or escrow through Contra or Escrow.com. The balance is due on delivery.
+- The work happens in the client's repository, with tests and short written updates. The code is the client's once paid.
+- If part of the plan turns out not to be possible as written, the client hears as soon as it's found, and the scope or price is changed, or the work stops and is settled up.
+
+## Pages
+
+- [Home](https://codingcovered.com/): what Coding Covered does, the three jobs, four pieces of work, how a job works, common questions.
+- [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, written for anyone hiring a contract developer. Printable.
+- [Work on record](https://codingcovered.com/work.html): every project, with numbers, and the specific jobs done before.
+- [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, and seven incidents from real work with the Claude model in use at the time.
+- [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code.
+- [About](https://codingcovered.com/about.html): how Jared learned to program and what was built by hand before AI coding tools.
+- [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.
+
+## Case studies
+
+- [A card game](https://codingcovered.com/case-card-game.html): from a box of printed cards to a playable online game.
+- [An AI dev-team engine](https://codingcovered.com/case-dev-team-engine.html): built, rebuilt and paused, with what went wrong.

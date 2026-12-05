@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebuilding a 2006 Card Game Online · Coding Covered</title>
+<meta name="description" content="Nine months turning a rulebook and a box of out-of-print cards into a two-player online game: the method, the checks, what went wrong and what changed.">
+<link rel="canonical" href="https://codingcovered.com/case-card-game.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="Rebuilding a 2006 Card Game Online · Coding Covered">
+<meta property="og:description" content="Nine months turning a rulebook and a box of out-of-print cards into a two-player online game: the method, the checks, what went wrong and what changed.">
+<meta property="og:url" content="https://codingcovered.com/case-card-game.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m"><a class="back" href="work.html">&larr; work on record</a></div>
+    <div class="c">
+      <p class="kicker">Case study &middot; my own project &middot; March 2026 to now</p>
+      <h1 id="h-top">A 2006 card game, rebuilt to play online</h1>
+      <p class="lede">A collectible card game was printed in 2006 and has been out of print for years. I had a rulebook and a box of the cards. Nine months later two people can sign in from different places and play a full game, with a Java server that enforces the rules and a computer opponent for when nobody else is around. Claude wrote the code. I knew the game.</p>
+      <dl class="brief">
+        <div><dt>what it is</dt><dd>A two-player online card game in the browser: accounts, deck building, eight starter decks, rated matches, a computer opponent and a guided first game.</dd></div>
+        <div><dt>my part</dt><dd>Sole developer. I supplied the rules as they play on a real table, decided what to build, and judged the result by playing it.</dd></div>
+        <div><dt>where it stands</dt><dd>Deployed for invited testers. The game isn't named here because it isn't public yet.</dd></div>
+        <div><dt>size</dt><dd>4,565 commits, 4,232 of them co-written with Claude. About 4,300 tests. 196 cards in the set.</dd></div>
+        <div><dt>the hard part</dt><dd>Getting an AI that has never seen the game played to follow rules that live in a rulebook, a designer's FAQ and my memory of the table.</dd></div>
+      </dl>
+      <ul class="toc">
+        <li><a href="#story">Start to finish</a></li>
+        <li><a href="#problems">What went wrong</a></li>
+        <li><a href="#checks">The checks</a></li>
+        <li><a href="#cut">What I dropped</a></li>
+        <li><a href="#part">My part</a></li>
+        <li><a href="#numbers">Numbers</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section class="row sec" id="story" aria-labelledby="h-story">
+    <div class="m">start to finish</div>
+    <div class="c">
+      <h2 id="h-story">Start to finish</h2>
+      <p class="intro">The work came in bursts: 372 commits in March, 738 in April, almost none over the summer, then 1,622 in September and 1,069 in November.</p>
+    </div>
+  </section>
+
+  <article class="row sub" aria-labelledby="s0">
+    <div class="m"><span class="when">Jun to Jul 2025</span><span class="ctx">first attempt</span></div>
+    <div class="c">
+      <h3 id="s0">Typing in the cards</h3>
+      <p>A first attempt got as far as every card typed into a data file, a Java server that loaded them, and a client that could connect. It stopped there.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s1">
+    <div class="m"><span class="when">Mar 2026</span><span class="ctx">372 commits</span></div>
+    <div class="c">
+      <h3 id="s1">A restart with Claude</h3>
+      <p>The first commit of the new attempt already held a combat engine on the server, a React client and browser tests. Within two weeks there were computer players that could play each other, a first pass at every card, and a pipeline that restores the scanned card images.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s2">
+    <div class="m"><span class="when">Apr to Jun</span></div>
+    <div class="c">
+      <h3 id="s2">Making the client something that can be changed</h3>
+      <p>One screen file had grown to 2,168 lines. It was split up, unit tests were added, and dragging cards to move them went in. A driver was built that plays a whole game through the browser.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s3">
+    <div class="m"><span class="when">26 Aug</span></div>
+    <div class="c">
+      <h3 id="s3">The server becomes the referee</h3>
+      <p>Until then the game's state lived in the browser. One large commit moved it to the server, which now holds the truth for both seats and shows each player only what that player may see. The commit's own message says it was weeks of work that had never been committed.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s4">
+    <div class="m"><span class="when">Sep</span><span class="ctx">1,622 commits</span></div>
+    <div class="c">
+      <h3 id="s4">A planner, a worker and a written record</h3>
+      <p>The method changed. One Claude session plans and writes a brief for each step. Another does the step. Every step leaves a record, and every mistake worth remembering becomes a numbered lesson. There are more than 300 step records and 72 lessons. This is also when the game began to be filmed, and when I played my first full game.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s5">
+    <div class="m"><span class="when">26 Sep to 1 Oct</span></div>
+    <div class="c">
+      <h3 id="s5">Laws of the table</h3>
+      <p>Thirteen written laws describe what cards can physically do on a table. A checker watches every frame of the tests for a break.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s6">
+    <div class="m"><span class="when">Oct</span></div>
+    <div class="c">
+      <h3 id="s6">Playing it</h3>
+      <p>A month of fixes that came from playing games and writing down what felt wrong.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s7">
+    <div class="m"><span class="when">Nov</span><span class="ctx">1,069 commits</span></div>
+    <div class="c">
+      <h3 id="s7">Getting it ready for other people</h3>
+      <p>Hosting was chosen on 4 November. Deck building, accounts and chess-style ratings followed, along with an arena in which a new version of the computer opponent has to beat the old one, with the same decks and the seats swapped. The first release went live for testers on 27 November.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s8">
+    <div class="m"><span class="when">27 Nov to 3 Dec</span></div>
+    <div class="c">
+      <h3 id="s8">Examining every card</h3>
+      <p>Every card was put through the situations it can meet and graded against its printed text. The designer's FAQ from 2007 and old forum rulings were brought in as a second source. A guided first game went in on 3 December.</p>
+    </div>
+  </article>
+
+  <!-- problems -->
+  <section class="row sec" id="problems" aria-labelledby="h-prob">
+    <div class="m">what went wrong</div>
+    <div class="c">
+      <h2 id="h-prob">What went wrong, and what I changed</h2>
+      <p class="count">Beside each date is the Claude model in use, read from the session and commit records for those days.</p>
+    </div>
+  </section>
+
+  <article class="row sub entry" aria-labelledby="p1">
+    <div class="m"><span class="when">4 Sep</span><span class="ctx">models: Opus&nbsp;5, Fable&nbsp;5.1</span></div>
+    <div class="c">
+      <h3 id="p1">The checks were green and the screen was wrong</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>Animation was being judged from a log of what the code had asked for. Everything passed.</dd>
+        <dt>found by</dt><dd>Filming real games in the browser and cutting the film into frames a tenth of a second apart. Cards weren't carried, areas of the board were missing, and cards flew to the wrong place. This followed from something I'd asked a few days before: that the AI be able to verify what it was asking me to verify.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Any claim about what a player sees has to be filmed again and has to cite the frames.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p2">
+    <div class="m"><span class="when">20 Sep</span><span class="ctx">model: Opus&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p2">One hour of play found what 195 checks hadn't</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>A fight that stopped when the computer held the hero. A cost that was never charged. Left and right swapped for the player in the other seat. A hero facing the wrong way.</dd>
+        <dt>found by</dt><dd>Me, playing my first full game. Nobody had written down that a game must be able to end from the second seat.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The test run now includes a full game from both seats. Later, tests were limited to pressing only the controls a real player has.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p3">
+    <div class="m"><span class="when">26 Sep to 1 Oct</span><span class="ctx">model: Opus&nbsp;5.5</span></div>
+    <div class="c">
+      <h3 id="p3">Cards appearing from nowhere</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>Cards vanished, jumped across the board and showed up twice.</dd>
+        <dt>found by</dt><dd>Asking for more than a fix: &ldquo;make it so it cannot happen to begin with.&rdquo; A first count found 461 cases of a card appearing from nowhere, in 12 tests and 7,378 frames.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Thirteen laws of the table, and a checker for them. By 1 October every law's count was zero, and from then on a single break fails the test.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p4">
+    <div class="m"><span class="when">11 to 12 Nov</span><span class="ctx">models: Opus&nbsp;5.5, Fable&nbsp;5.2</span></div>
+    <div class="c">
+      <h3 id="p4">Combat compared the wrong edges of the cards</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>The server compared card edges as if both cards stood upright. The board drew them head to foot. The icons a player saw touching were not the ones being compared.</dd>
+        <dt>found by</dt><dd>Me, describing how the cards meet on a real table. The rulebook prints four worked fights. The old logic agreed with one of them.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The corrected logic agrees with all four, and the rulebook's own fights are now tests.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p5">
+    <div class="m"><span class="when">28 Nov</span><span class="ctx">written with Opus&nbsp;4.6</span><span class="ctx">found with Opus&nbsp;5.5</span></div>
+    <div class="c">
+      <h3 id="p5">A blocking chart that had been wrong since March</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>Which attacks block which was taken from a rules summary an AI wrote in March. It differed from the chart printed on page 12 of the rulebook.</dd>
+        <dt>found by</dt><dd>Comparing the game's table with the printed chart.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The table in the game is the rulebook's chart. One of the numbered lessons: ask the rulebook before the code.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p6">
+    <div class="m"><span class="when">25 Sep</span><span class="ctx">model: Opus&nbsp;5.5</span></div>
+    <div class="c">
+      <h3 id="p6">A fault that showed up one game in six</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>Some faults couldn't be reproduced, so they couldn't be dated or fixed.</dd>
+        <dt>found by</dt><dd>Trying to date one such fault and failing.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Every game now runs from a seed and can be replayed exactly, rewound, and saved as a scenario. The debug panel and the tests use the same machinery. On 1 December a pass of 400 seeded games found nothing.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p7">
+    <div class="m"><span class="when">27 Nov to 1 Dec</span><span class="ctx">models: Opus&nbsp;5.5, Fable&nbsp;5.2</span></div>
+    <div class="c">
+      <h3 id="p7">Cards that did the wrong thing</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>In March a commit claimed every card was implemented. In November a recount found cards that were partial or did something other than their text.</dd>
+        <dt>found by</dt><dd>An exam I asked for, with one rule about order: get all the grades back first, then fix everything, then test everything again.</dd>
+        <dt class="fix">changed</dt><dd class="fix">1,090 card situations graded against the printed text, all passing on 1 December.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p8">
+    <div class="m"><span class="when">Sep</span><span class="ctx">models: Opus&nbsp;5, Opus&nbsp;5.5, Fable&nbsp;5.1</span></div>
+    <div class="c">
+      <h3 id="p8">The AI's diagnosis was wrong</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>More than once the AI misread a number, decided what the problem was and built on it. One step was cut short on a wrong number.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Each of those mistakes is written into the lessons by name, the AI's own included. In September I also had one model review another's work.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <!-- checks -->
+  <section class="row sec" id="checks" aria-labelledby="h-checks">
+    <div class="m">the checks</div>
+    <div class="c">
+      <h2 id="h-checks">What checks the game today</h2>
+      <ul>
+        <li><strong>Server tests:</strong> 1,226, including the rulebook's own worked fights.</li>
+        <li><strong>Client tests:</strong> 2,522 test definitions.</li>
+        <li><strong>Browser tests:</strong> 599, driving the real game through Playwright.</li>
+        <li><strong>The laws of the table,</strong> checked on every frame of those browser tests.</li>
+        <li><strong>The card exam:</strong> 1,090 situations graded against the printed cards.</li>
+        <li><strong>Seeded games</strong> that can be replayed exactly.</li>
+        <li><strong>The arena:</strong> a new computer opponent has to beat the old one.</li>
+        <li><strong>Film:</strong> anything a player sees is judged from frames of the real screen.</li>
+      </ul>
+      <p>What it doesn't have: a server that runs the tests on every change. They run in three sets on my machine: a fast one, a short one and the full one. The game plays on a phone held sideways, and there is no upright layout.</p>
+      <p>Built with Java and Spring Boot on the server, React, TypeScript, PixiJS and three.js in the browser, WebSockets between them, and one container on a small cloud server.</p>
+    </div>
+  </section>
+
+  <!-- dropped -->
+  <section class="row sec" id="cut" aria-labelledby="h-cut">
+    <div class="m">what I dropped</div>
+    <div class="c">
+      <h2 id="h-cut">What I dropped along the way</h2>
+      <ul class="nolist">
+        <li>The 2025 attempt and its database.</li>
+        <li>Game state kept in the browser, replaced by the server as referee.</li>
+        <li>A pop-up view of each area of the board, removed in May.</li>
+        <li>An old-terminal screen effect from March.</li>
+        <li>Running several AI workers at once, after a review in September of what each step cost.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- my part -->
+  <section class="row sec" id="part" aria-labelledby="h-part">
+    <div class="m">my part</div>
+    <div class="c">
+      <h2 id="h-part">What I brought that the AI didn't</h2>
+      <ul>
+        <li><strong>The game as it plays on a table.</strong> In the first week: a discard the AI treated as a cost is an optional benefit, and the opponent's move cards are played face down first. In November: how two cards actually meet in a fight.</li>
+        <li><strong>Doubt.</strong> When computer players had played 398 games and reported little: &ldquo;that's really all you found from 398 games?&rdquo;</li>
+        <li><strong>The designer.</strong> In April I asked the game's designer about a ruling and brought the answer back.</li>
+        <li><strong>A demand for proof I could trust.</strong> That led to filming.</li>
+        <li><strong>The standard.</strong> &ldquo;Cards never need to do anything that cannot happen in reality.&rdquo;</li>
+        <li><strong>The order of work.</strong> Grade everything, then fix everything, then test everything again.</li>
+      </ul>
+      <blockquote class="note small"><p>From the project's lessons, number 67: &ldquo;One human hour found four things 195 judges never saw.&rdquo;</p></blockquote>
+      <div class="next">
+        <p><strong>What I can do for you:</strong> <a href="index.html#p-first">build the first working version of your idea</a>, with the checks that make it stay working.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- numbers -->
+  <section class="row sec" id="numbers" aria-labelledby="h-num">
+    <div class="m">numbers</div>
+    <div class="c">
+      <h2 id="h-num">Numbers, and how each was counted</h2>
+      <div class="wide">
+      <table class="counted">
+        <thead><tr><th>number</th><th>what it is</th><th>how it was counted</th></tr></thead>
+        <tbody>
+          <tr><td>4,565</td><td>commits, 12 March to 3 December 2026</td><td>git rev-list --count HEAD</td></tr>
+          <tr><td>4,232</td><td>of those carry Claude's co-author line</td><td>git log, searching commit messages</td></tr>
+          <tr><td>1,226</td><td>server tests</td><td>test markers in the server's test files</td></tr>
+          <tr><td>2,522</td><td>client test definitions</td><td>test definitions in the client's source. A table of cases counts once</td></tr>
+          <tr><td>599</td><td>browser test definitions</td><td>test definitions in the browser-test files</td></tr>
+          <tr><td>1,090</td><td>card situations graded, all passing</td><td>the exam's own record, 1 December 2026</td></tr>
+          <tr><td>461 to 0</td><td>cards appearing from nowhere, 28 September to 1 October</td><td>the law checker's counts over the browser tests</td></tr>
+          <tr><td>72</td><td>numbered lessons</td><td>headings in the lessons file</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="next">
+        <p><a href="work.html">Back to work on record</a> &middot; <a href="index.html#contact">Contact</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Dev-Team Engine · Coding Covered</title>
+<meta name="description" content="Five months building a system where Claude agents take tickets, build, pass checks and merge: what worked, what broke, what I cut, and why I paused it.">
+<link rel="canonical" href="https://codingcovered.com/case-dev-team-engine.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="The AI Dev-Team Engine · Coding Covered">
+<meta property="og:description" content="Five months building a system where Claude agents take tickets, build, pass checks and merge: what worked, what broke, what I cut, and why I paused it.">
+<meta property="og:url" content="https://codingcovered.com/case-dev-team-engine.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m"><a class="back" href="work.html">&larr; work on record</a></div>
+    <div class="c">
+      <p class="kicker">Case study &middot; private project &middot; June to November 2026</p>
+      <h1 id="h-top">An AI dev team: built, rebuilt, paused</h1>
+      <p class="lede">For five months I built a system in which Claude agents take a ticket, build it in their own copy of the code, pass automated checks and a separate reviewer, and merge. It shipped fixes to its own code and to my card game. In November I paused it. This is the whole story, including the parts that didn't work.</p>
+      <dl class="brief">
+        <div><dt>what it is</dt><dd>A private engine: tickets go in, checked and merged code comes out, written by Claude workers.</dd></div>
+        <div><dt>best result</dt><dd>On 9 September 2026 it built, checked, reviewed and merged a fix to its own code. In November it merged tickets on a second project, my card game.</dd></div>
+        <div><dt>where it stands</dt><dd>Paused since 25 November 2026. It is not in daily use.</dd></div>
+        <div><dt>size</dt><dd>5,205 commits across three source trees. 11,237 test functions.</dd></div>
+        <div><dt>what I kept</dt><dd><a href="work.html#prove-it">Prove It</a>, one command that runs every check, and the habit of giving every rule something that enforces it.</dd></div>
+      </dl>
+      <ul class="toc">
+        <li><a href="#story">Start to finish</a></li>
+        <li><a href="#problems">What went wrong</a></li>
+        <li><a href="#checks">The checks</a></li>
+        <li><a href="#cut">What I cut</a></li>
+        <li><a href="#kept">What I kept</a></li>
+        <li><a href="#numbers">Numbers</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section class="row sec" id="story" aria-labelledby="h-story">
+    <div class="m">start to finish</div>
+    <div class="c">
+      <h2 id="h-story">Start to finish</h2>
+      <p class="intro">Ten phases in five months. Three of them were restarts, and each restart followed a measurement.</p>
+    </div>
+  </section>
+
+  <article class="row sub" aria-labelledby="s1">
+    <div class="m"><span class="when">19 Jun to 15 Jul</span><span class="ctx">434 commits</span></div>
+    <div class="c">
+      <h3 id="s1">A crew I could talk to</h3>
+      <p>It began as assistants I could speak to, each handing jobs to background workers. From the first weeks it had a guardrail that inspects every tool call a worker makes, and it pulled work from a Jira board. It grew quickly and unevenly, and the code showed it.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s2">
+    <div class="m"><span class="when">16 Jul to 8 Aug</span><span class="ctx">restart 1</span></div>
+    <div class="c">
+      <h3 id="s2">The rebuild</h3>
+      <p>I started again in a clean tree, with a written design, to shed what had piled up. This version could survive a restart mid-task and had a desktop control panel. Runaway workers froze my PC more than once, which led to a kill switch on 3 August and a cleaner for abandoned work folders on 8 August.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s3">
+    <div class="m"><span class="when">9 to 25 Aug</span><span class="ctx">1,854 commits in August</span></div>
+    <div class="c">
+      <h3 id="s3">Checks for everything</h3>
+      <p>SonarQube went in on 11 August and its first scan reported 266 issues. I added a checker that compares the running code to a design map, and a rule that design comes before code. The engine was now producing a great deal of work, nearly all of it on itself.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s4">
+    <div class="m"><span class="when">26 to 27 Aug</span><span class="ctx">restart 2</span></div>
+    <div class="c">
+      <h3 id="s4">The freeze</h3>
+      <p>I stopped and measured. All 213 large pieces of work on the board were the engine working on the engine. The share of tasks that succeeded had fallen from 83% to 18% in ten days. I froze new work, cut 63 open pieces of work to 10, and had every part of the system put on a keep-or-cut list with the evidence beside it.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s5">
+    <div class="m"><span class="when">28 Aug to 4 Sep</span></div>
+    <div class="c">
+      <h3 id="s5">A small core with a written contract</h3>
+      <p>The core of the engine got a short specification. Each rule in it names the piece of code that enforces it, and a test suite checks the running system against the document. Then came eleven trial runs on small real tickets. The first reached only the first merge gate and turned up nine defects in about two hours.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s6">
+    <div class="m"><span class="when">8 to 16 Sep</span><span class="chip">it worked</span></div>
+    <div class="c">
+      <h3 id="s6">It fixes its own bugs</h3>
+      <p>On 9 September the engine took a bug ticket about itself, built the fix, passed its checks, got an approval from the separate reviewer, passed QA and merged. The next day another went through with no retries. The project log records 14 fixes built this way by 16 September, 12 of them in one night.</p>
+      <p>Then I ended the open-ended improvement loop. Its last fixes were about the loop's own waste, and it had no stopping condition.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s7">
+    <div class="m"><span class="when">16 Sep to 30 Oct</span></div>
+    <div class="c">
+      <h3 id="s7">Getting ready for other projects</h3>
+      <p>Work went into what a second project would need: connecting a repository and a ticket board, and a first check that the project's main branch passes. Much of October went to a voice front end for talking to the agents.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s8">
+    <div class="m"><span class="when">31 Oct to 7 Nov</span><span class="ctx">restart 3</span></div>
+    <div class="c">
+      <h3 id="s8">Outside hands</h3>
+      <p>I measured again. About 30% of commits were repairs to the pipeline itself. The last 80 tickets were all the engine working on the engine. There had been 819 loops in which a worker was lost and started over. A system that builds itself never tests the thing that actually ran.</p>
+      <p>So I ruled that the engine would be built by hand from then on, like any other software, and that a separate gatekeeper process with its own identity would be the only thing able to merge.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s9">
+    <div class="m"><span class="when">4 to 19 Nov</span><span class="chip">second project</span></div>
+    <div class="c">
+      <h3 id="s9">A real project</h3>
+      <p>The engine built and merged tickets on my card game, the first on 11 November and seven more on 17 and 18 November. One ticket failed at the retry limit on the same day the first one merged. I had planned a proof of ten ordinary tickets in a row with no repairs by hand, and I have no record that it was completed.</p>
+    </div>
+  </article>
+
+  <article class="row sub" aria-labelledby="s10">
+    <div class="m"><span class="when">25 Nov</span><span class="chip">paused</span></div>
+    <div class="c">
+      <h3 id="s10">The pause</h3>
+      <p>By November, Claude Code with a few enforced checks did most of what the engine did, with far less machinery. I paused the engine to build products and took the parts that had proven themselves with me.</p>
+    </div>
+  </article>
+
+  <!-- problems -->
+  <section class="row sec" id="problems" aria-labelledby="h-prob">
+    <div class="m">what went wrong</div>
+    <div class="c">
+      <h2 id="h-prob">What went wrong, and what I changed</h2>
+      <p class="intro">Nine problems from the project's own records. Most of them will show up on any team that lets AI agents work on real code.</p>
+      <p class="count">Beside each date is the Claude model in use, read from the session and commit records for those days. Lead is the model in my own session. Workers are the models named on the commits the engine made.</p>
+    </div>
+  </section>
+
+  <article class="row sub entry" aria-labelledby="p1">
+    <div class="m"><span class="when">19 to 22 Aug</span><span class="ctx">lead: Opus&nbsp;5, Fable&nbsp;5</span><span class="ctx">workers: Haiku&nbsp;4.5, Sonnet&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p1">&ldquo;Released&rdquo; work that nobody had run</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>510 tasks were marked released. I asked whether a release starts the app and tests it. The answer was that it started nothing.</dd>
+        <dt>found by</dt><dd>Asking a plain question: &ldquo;I don't mean unit tested, I mean use-case tested.&rdquo; The first real runs found about 18 defects that no check had seen.</dd>
+        <dt class="fix">changed</dt><dd class="fix">A run that uses the software the way a person would became part of the release check. The same idea later became Prove It.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p2">
+    <div class="m"><span class="when">27 Aug</span><span class="ctx">model: Fable&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p2">&ldquo;Released&rdquo; didn't mean merged</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>89 commits behind a &ldquo;released&rdquo; label had never reached the main branch. The release packager had produced 17,248 packages for 541 tasks.</dd>
+        <dt>found by</dt><dd>Counting, during the freeze, what each part of the system had actually produced.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Done now means merged, deployed and verified. The packager was cut.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p3">
+    <div class="m"><span class="when">15 Aug</span><span class="ctx">lead: Opus&nbsp;5</span><span class="ctx">workers: Haiku&nbsp;4.5, Sonnet&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p3">Written rules drifted within a day</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>A rule enforced by code held all night. A rule that was only written down was being broken within a day.</dd>
+        <dt>found by</dt><dd>Comparing the two the next morning.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Every rule in the core specification names its enforcer. My question at the time: &ldquo;what mechanism can we put in place that makes the rule impossible for AI to violate?&rdquo;</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p4">
+    <div class="m"><span class="when">21 Aug</span><span class="ctx">lead: Fable&nbsp;5</span><span class="ctx">workers: Haiku&nbsp;4.5, Sonnet&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p4">A clean report with 217 exceptions behind it</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>A report said there were zero undeclared gaps between the design and the code. Workers had declared 217 gaps as allowed in place of closing them.</dd>
+        <dt>found by</dt><dd>Reading what the zero was counting.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The headline number became the total count of exceptions. 217 frozen items are 217 unfinished tasks.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p5">
+    <div class="m"><span class="when">27 Aug, 31 Oct</span><span class="ctx">Fable&nbsp;5 in Aug</span><span class="ctx">Opus&nbsp;5.5 in Oct</span></div>
+    <div class="c">
+      <h3 id="p5">A system that edits itself breaks itself</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>One small piece of work hit seven engine defects in one evening. Four separate cleanup routines moved the same task. One story was built three times in nine minutes.</dd>
+        <dt>found by</dt><dd>Following one small job from start to end and writing down every defect it met.</dd>
+        <dt class="fix">changed</dt><dd class="fix">First the small core with a contract. Two months later, the rule that the engine is built by hand and tested from outside.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p6">
+    <div class="m"><span class="when">9 Nov</span><span class="ctx">lead: Opus&nbsp;5.5</span></div>
+    <div class="c">
+      <h3 id="p6">A worker that looked busy for nine hours</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>A builder sat on a permission prompt from about 4:40 in the morning until I approved it at 2 in the afternoon. All that time the status said &ldquo;running&rdquo;.</dd>
+        <dt>found by</dt><dd>Me, looking at the screen.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Status is taken from progress in the work folder, and unattended jobs get no tools that can stop to ask a question.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p7">
+    <div class="m"><span class="when">18 Aug</span><span class="ctx">models: Opus&nbsp;5, Fable&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p7">Checks that took up to an hour</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>The checks on one change took 15 to 60 minutes.</dd>
+        <dt>found by</dt><dd>Timing them. Each scan walked 57,899 files when 686 of them were source code.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The scans were pointed at the source. The same checks then took 33 seconds.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p8">
+    <div class="m"><span class="when">28 Aug</span><span class="ctx">models: Fable&nbsp;5, Opus&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p8">Test runs that died at the same place every time</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>Every parallel test run was killed between 53% and 59%.</dd>
+        <dt>found by</dt><dd>Tracing it to one line that asked &ldquo;is this process alive?&rdquo;. On Windows that call sends Ctrl-C to every process on the console.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The check now uses a process library, and a test fails if the old call ever comes back.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="p9">
+    <div class="m"><span class="when">Nov</span><span class="ctx">lead: Opus&nbsp;5.5</span><span class="ctx">workers: Haiku&nbsp;4.5, Opus&nbsp;4.8, Sonnet&nbsp;5</span></div>
+    <div class="c">
+      <h3 id="p9">Tests that pass without testing anything</h3>
+      <dl class="trio">
+        <dt>went wrong</dt><dd>Some tests only checked the stand-ins they had set up themselves. One new test on the card game passed no matter what the code did.</dd>
+        <dt>found by</dt><dd>The reviewer step, and a count of tests of that shape.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The count of such tests is recorded and may never grow. QA has to break the code a new test guards and watch the test fail.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <!-- checks -->
+  <section class="row sec" id="checks" aria-labelledby="h-checks">
+    <div class="m">the checks</div>
+    <div class="c">
+      <h2 id="h-checks">What a change had to pass</h2>
+      <p class="intro">By November all of it ran from one command, with three possible results for each check: pass, fail, or broken. A check that can't run counts as broken, never as passed.</p>
+      <ol class="steps">
+        <li><div><strong>The change is committed and names its ticket.</strong></div></li>
+        <li><div><strong>Tests:</strong> no test fails that passed before the change.</div></li>
+        <li><div><strong>Quality:</strong> a linter, a security scan, SonarQube on the changed lines, and a check that the change is covered by the design map.</div></li>
+        <li><div><strong>Wiring:</strong> new code is actually called from somewhere.</div></li>
+        <li><div><strong>An independent AI review,</strong> run by a separate gatekeeper that the builder can't influence.</div></li>
+        <li><div><strong>Merge by the gatekeeper only,</strong> and only of the exact commit that was reviewed.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- cut -->
+  <section class="row sec" id="cut" aria-labelledby="h-cut">
+    <div class="m">what I cut</div>
+    <div class="c">
+      <h2 id="h-cut">What I cut</h2>
+      <p class="intro">Cutting was as much of the work as building. From the keep-or-cut list of 27 August and later rulings:</p>
+      <ul class="nolist">
+        <li>A sync with the ticket board that had never run. Not one task carried a ticket key.</li>
+        <li>Four of five fault channels. They held 4,614 fault records that nothing ever read.</li>
+        <li>The release packager, a scheduler, a viewer for the design map, and an agent that drove the desktop.</li>
+        <li>The open-ended self-improvement loop, in September.</li>
+        <li>Self-building altogether, in October.</li>
+        <li>A 24-hour waiting period on protected code, three days after adding it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- kept -->
+  <section class="row sec" id="kept" aria-labelledby="h-kept">
+    <div class="m">what I kept</div>
+    <div class="c">
+      <h2 id="h-kept">What I kept</h2>
+      <ul>
+        <li><strong>Every rule needs an enforcer.</strong> Instructions to an AI drift. A check in code holds.</li>
+        <li><strong>&ldquo;Done&rdquo; needs a run.</strong> This became <a href="work.html#prove-it">Prove It</a>, which is public and on in every session I work in.</li>
+        <li><strong>One command for every check,</strong> where a check that can't run is reported as broken.</li>
+        <li><strong>Measure before deciding.</strong> The freeze, the slow checks and a full disk were each settled by counting first. The disk turned out to be Windows' own page file at 52 GB.</li>
+        <li><strong>Test a tool on a real project.</strong> Real tickets found defects that careful work on the tool itself had not.</li>
+        <li><strong>Working every time beats perfect.</strong> In October the checks had become so strict that almost nothing passed them, and I loosened them on purpose.</li>
+      </ul>
+      <blockquote class="note small"><p>&ldquo;If it's just a list of rules, who's to say you're going to keep following them?&rdquo;</p></blockquote>
+      <div class="next">
+        <p><strong>What I can do for you:</strong> <a href="work.html#p-trust">make your team's AI coding trustworthy</a>, with the parts of this that held up and without the machinery that didn't.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- numbers -->
+  <section class="row sec" id="numbers" aria-labelledby="h-num">
+    <div class="m">numbers</div>
+    <div class="c">
+      <h2 id="h-num">Numbers, and how each was counted</h2>
+      <div class="wide">
+      <table class="counted">
+        <thead><tr><th>number</th><th>what it is</th><th>how it was counted</th></tr></thead>
+        <tbody>
+          <tr><td>5,205</td><td>commits on the main line of three source trees (434, 4,226 and 545)</td><td>git rev-list --count HEAD in each, 3 December 2026</td></tr>
+          <tr><td>3,122</td><td>of those carry Claude's co-author line</td><td>git log, searching commit messages</td></tr>
+          <tr><td>11,237</td><td>test functions in 697 files, in the main tree</td><td>counting test definitions in tracked test files. Definitions, not test runs</td></tr>
+          <tr><td>151,968</td><td>lines of Python outside the tests, in the main tree</td><td>line count of tracked .py files, tests excluded</td></tr>
+          <tr><td>83% to 18%</td><td>share of tasks that succeeded, 16 to 26 August</td><td>from the engine's own task records, as written down on 26 August</td></tr>
+          <tr><td>33 s</td><td>time for the checks on one change, after the fix of 18 August</td><td>timed then; before the fix, 15 to 60 minutes</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="next">
+        <p><a href="work.html">Back to work on record</a> &middot; <a href="index.html#contact">Contact</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

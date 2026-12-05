@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Jared directs the AI · Coding Covered</title>
+<meta name="description" content="Where AI coding still goes wrong when nobody directs it, what Coding Covered does about each gap, and seven incidents from real work.">
+<link rel="canonical" href="https://codingcovered.com/method.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="How Jared directs the AI · Coding Covered">
+<meta property="og:description" content="Where AI coding still goes wrong when nobody directs it, what Coding Covered does about each gap, and seven incidents from real work.">
+<meta property="og:url" content="https://codingcovered.com/method.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m">method</div>
+    <div class="c">
+      <p class="kicker">Method</p>
+      <h1 id="h-top">How Jared directs the AI</h1>
+      <p class="lede">AI gets better every few months, and it writes most of the code here now: about four in five of Jared's commits in the past year. But in a year of building with it every day, the same thing held at every step: it did its best work with an experienced developer directing it. Someone who learned to code the hard way knows what &ldquo;done&rdquo; really means, notices when the answer doesn't add up, and decides what's worth building. Here is where it still goes wrong when nobody is directing it, and the answer to each.</p>
+      <ul class="toc">
+        <li><a href="#method">Gap by gap</a></li>
+        <li><a href="#worth">What's worth more now</a></li>
+        <li><a href="#log">Incident log</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- method -->
+  <section class="row sec" id="method" aria-labelledby="h-method">
+    <div class="m">gaps</div>
+    <div class="c">
+      <h2 id="h-method">Gap by gap</h2>
+      <table class="ledger">
+        <thead>
+          <tr><th scope="col">Left alone, the AI</th><th scope="col">What Coding Covered does about it</th></tr>
+        </thead>
+        <tbody>
+          <tr id="m-done">
+            <td>Says &ldquo;done&rdquo; when it isn't, and reports success it hasn't checked.</td>
+            <td><strong>Define done first</strong>Before work starts, you and Jared agree in writing how it will be tested. Then the AI has to prove it, and &ldquo;looks fine&rdquo; isn't accepted. Nothing counts as done until the agreed checks have run and passed.</td>
+          </tr>
+          <tr id="m-world">
+            <td>Doesn't know your customers, your rules or your history, so it fills the gaps with plausible guesses.</td>
+            <td><strong>Bring in your world</strong>Jared asks, looks at how the software is really used, and brings that truth into the work: a client's history, a game's real rules.</td>
+          </tr>
+          <tr id="m-cause">
+            <td>Patches symptoms. Left to itself it stacks fix on fix.</td>
+            <td><strong>Fix the cause</strong>Jared stops it, finds the cause and makes the failure impossible, and watches for wrong diagnoses, which can eat a day.</td>
+          </tr>
+          <tr id="m-checks">
+            <td>Makes the same mistake twice.</td>
+            <td><strong>Make it a check</strong>When that happens, a check gets built that catches it. <a href="work.html#prove-it">Prove It</a>, a public plugin, is the example you can read.</td>
+          </tr>
+          <tr id="m-taste">
+            <td>Has no taste of its own and rarely says no.</td>
+            <td><strong>Bring taste, with reasons</strong>A person judges what good feels like for the people using it, and you get the reason for each call.</td>
+          </tr>
+          <tr id="m-waste">
+            <td>Doesn't know what to build or when to stop. It will happily produce a lot of busy work.</td>
+            <td><strong>Cut the waste</strong>A developer decides what to build, what to cut and when to stop, and notices when effort is going nowhere.</td>
+          </tr>
+          <tr id="m-keys">
+            <td>Doesn't protect production or real people unless someone holds the keys.</td>
+            <td><strong>Hold the keys</strong>A person holds the keys, and protects production and the people using it.</td>
+          </tr>
+          <tr id="m-own">
+            <td>Can't be held accountable or talked through a trade-off.</td>
+            <td><strong>Own the result</strong>Jared asks the right questions, explains choices in plain words, and answers for what ships.</td>
+          </tr>
+        </tbody>
+      </table>
+      <blockquote class="note"><p>&ldquo;Know how you're going to test before you get started, so you know the AI is actually building stuff and not just feeding you a line.&rdquo;</p><cite>Jared Cover</cite></blockquote>
+      <p class="more"><a href="why.html">The long answer: why hire a developer when AI writes the code?</a></p>
+    </div>
+  </section>
+
+  <!-- what's worth more -->
+  <section class="row sec" id="worth" aria-labelledby="h-worth">
+    <div class="m">value</div>
+    <div class="c">
+      <h2 id="h-worth">What's worth more now</h2>
+      <p class="intro">Building software is cheaper and faster than it has ever been. Anyone can have an app built in days. So the value moves to the things only you have, and those are worth more than they used to be.</p>
+      <p><strong>Your idea, made specific.</strong> Who it's for, what problem it solves, and how you'll know it worked. Trying an idea now costs days instead of months, so more ideas are worth testing.</p>
+      <p><strong>Your data and your access.</strong> Your customers, your records, the systems you already run. They are what make your software worth having, and nobody can build them in an afternoon.</p>
+      <p><strong>What you know about the work.</strong> The rules, the exceptions, the history. The AI doesn't have any of it. Getting it out of your head and into the software is a big part of the job, which is why so many questions come before any code.</p>
+    </div>
+  </section>
+
+  <!-- log -->
+  <section class="row sec" id="log" aria-labelledby="h-log">
+    <div class="m">log</div>
+    <div class="c">
+      <h2 id="h-log">Incident log</h2>
+      <p class="intro">Seven true moments from Jared's own projects and client work, with identifying details left out. Each entry has three parts: what the AI said or did, what was actually true, and what changed because of it. Beside each one is the month and the Claude model in use at the time, read from the session and commit records.</p>
+      <blockquote class="note small"><p>&ldquo;That's what a human developer does. Before he says his task is complete, he looks at what he did.&rdquo;</p><cite>Jared Cover</cite></blockquote>
+    </div>
+  </section>
+
+  <article class="row sub entry" aria-labelledby="e1">
+    <div class="m"><span class="ctx">dev-team engine</span><span class="ctx">Aug 2026</span><span class="ctx">lead: Opus&nbsp;5</span><span class="ctx">workers: Haiku&nbsp;4.5, Sonnet&nbsp;5</span><a class="chip rule" href="#m-done">define done first</a></div>
+    <div class="c">
+      <h3 id="e1">510 tasks marked &ldquo;released&rdquo;</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Marked 510 tasks <s>&ldquo;released&rdquo;</s>.</dd>
+        <dt>actually</dt><dd>Jared asked whether it had started the app to test them. It had never started anything.</dd>
+        <dt class="fix">changed</dt><dd class="fix">A status stopped counting as proof. Done means the app ran and the agreed checks passed, and those checks are decided before the work starts.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="e2">
+    <div class="m"><span class="ctx">client migration</span><span class="ctx">Nov 2026</span><span class="ctx">model: Opus&nbsp;5.5</span><a class="chip rule" href="#m-world">bring in your world</a></div>
+    <div class="c">
+      <h3 id="e2">Ten routes &ldquo;safe to switch off&rdquo;</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Read the code and said ten routes were <s>safe to switch off</s>.</dd>
+        <dt>actually</dt><dd>Jared clicked through the app by hand. All ten were still in use.</dd>
+        <dt class="fix">changed</dt><dd class="fix">Switching them off would have broken all ten for the people using them.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="e3">
+    <div class="m"><span class="ctx">card game</span><span class="ctx">Sep 2026</span><span class="ctx">model: Opus&nbsp;5.5</span><a class="chip rule" href="#m-cause">fix the cause</a></div>
+    <div class="c">
+      <h3 id="e3">A card that kept duplicating</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Treated each duplicate as its own case to patch.</dd>
+        <dt>actually</dt><dd>The table allowed a card to be in two places at once.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The table was rebuilt so a card can't be in two places at once. Stray copies went from 301 to 0.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="e4">
+    <div class="m"><span class="ctx">duel practice</span><span class="ctx">Oct 2026</span><span class="ctx">model: Fable&nbsp;5.1</span><a class="chip rule" href="#m-done">define done first</a></div>
+    <div class="c">
+      <h3 id="e4">Practice routines that were &ldquo;paper&rdquo;</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Wrote practice routines for a duel tournament.</dd>
+        <dt>actually</dt><dd>Asked whether they would hold up in a real duel, it answered: &ldquo;they are paper.&rdquo;</dd>
+        <dt class="fix">changed</dt><dd class="fix">The routines were rebuilt from measured duels.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="e5">
+    <div class="m"><span class="ctx">a slow check</span><span class="ctx">Aug 2026</span><span class="ctx">models: Opus&nbsp;5, Fable&nbsp;5</span><a class="chip rule" href="#m-waste">cut the waste</a></div>
+    <div class="c">
+      <h3 id="e5">A check that took up to an hour</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Ran a check that took 15 to 60 minutes.</dd>
+        <dt>actually</dt><dd>Jared asked why. It was scanning 57,899 files when 686 were source.</dd>
+        <dt class="fix">changed</dt><dd class="fix">After the fix, the same check takes 33 seconds.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="e6">
+    <div class="m"><span class="ctx">a long debug</span><span class="ctx">Sep 2026</span><span class="ctx">models: Opus&nbsp;5, Fable&nbsp;5.1</span><a class="chip rule" href="#m-cause">fix the cause</a></div>
+    <div class="c">
+      <h3 id="e6">Eight hours on &ldquo;auth is down&rdquo;</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Diagnosed <s>&ldquo;auth is down&rdquo;</s> and worked on that for eight hours.</dd>
+        <dt>actually</dt><dd>Jared asked, &ldquo;What auth?&rdquo; One login had simply expired.</dd>
+        <dt class="fix">changed</dt><dd class="fix">One plain question ended eight hours of work on the wrong problem.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="row sub entry" aria-labelledby="e7">
+    <div class="m"><span class="ctx">client app</span><span class="ctx">Oct 2026</span><span class="ctx">model: Fable&nbsp;5.1</span><a class="chip rule" href="#m-world">bring in your world</a></div>
+    <div class="c">
+      <h3 id="e7">An App Store rejection</h3>
+      <dl class="trio">
+        <dt>the AI</dt><dd>Could see the rejection. It had no way to know the client's history.</dd>
+        <dt>actually</dt><dd>Jared remembered a dispute from two years earlier. It pointed to the exemption that answered the rejection.</dd>
+        <dt class="fix">changed</dt><dd class="fix">The rejection had an answer, found in history the AI never had.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <section class="row sub" aria-label="Where next">
+    <div class="m">next</div>
+    <div class="c">
+      <p><a href="work.html">Work on record</a> &middot; <a href="index.html#jobs">Jobs Coding Covered takes on</a> &middot; <a href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

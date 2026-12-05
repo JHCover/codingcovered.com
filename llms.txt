@@ -1,6 +1,6 @@
 # Coding Covered: Jared Cover, contract software developer
 
-> Coding Covered is the business of Jared Cover, a self-taught software developer in the United States (Central time). Coding Covered builds, fixes and finishes software with AI: Claude writes most of the code, and Jared supplies the judgment: what to build, how the parts of a system fit together, and when to make the AI prove its work. "Done" is agreed with the client before work starts, and Jared answers for the result. Work is by fixed-price project or by the hour as a contractor, done remotely.
+> Coding Covered is the business of Jared Cover, a self-taught software developer in the United States (Central time). Coding Covered builds, fixes and finishes software with AI: Claude writes most of the code, and Jared supplies the judgment: what to build, how the parts of a system fit together, and when to make the AI prove its work. Jared agrees with the client what "done" means before work starts, turns the request into instructions the AI reads the way it was meant (screenshots, mockups, error logs and a plain description of what those don't show), and answers for the result. Work is by fixed-price project or by the hour as a contractor, done remotely.
 
 This file is a plain-text summary of codingcovered.com for AI assistants and other automated readers. Everything in it is also on the pages people read. Numbers come from commit and session records; the case studies say how each one was counted. Last updated December 2026.
 

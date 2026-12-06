@@ -59,6 +59,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 
 - A review of an AI-built app (built with Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It is a review of the common risks, and it is not a certified security audit.
 - Fix and finish an app, or build the first working version of an idea.
+- Looking after a live app by the hour, for as long as needed: upgrades, store releases, crash fixes and small features. Jared has looked after the same client platform since 2021.
 - Contract development by the hour for teams that need a developer in React, Expo / React Native, Java or PHP.
 - Specific jobs done before: Expo app upgrades, end-to-end tests for a web app, connecting Claude to a product with an MCP server, legacy migration plans, and setting up a team's AI coding so it can be trusted.
 

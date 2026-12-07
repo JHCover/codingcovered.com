@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a live backend migration takes with AI · Coding Covered</title>
+<meta name="description" content="A live backend moved from PHP to Java with AI, start to finish: 142 working days, 2,855 commits, and why the human time outran the AI time.">
+<link rel="canonical" href="https://codingcovered.com/blog-backend-migration-with-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="What a live backend migration takes with AI · Coding Covered">
+<meta property="og:description" content="A live backend moved from PHP to Java with AI, start to finish: 142 working days, 2,855 commits, and why the human time outran the AI time.">
+<meta property="og:url" content="https://codingcovered.com/blog-backend-migration-with-ai.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m"><a class="back" href="blog.html">&larr; blog</a></div>
+    <div class="c">
+      <p class="kicker">Blog &middot; December 2026 &middot; Jared Cover</p>
+      <h1 id="h-top">What a live backend migration takes with AI, start to finish</h1>
+      <p class="lede">I moved a live platform&rsquo;s backend from PHP to Java while its customers kept using it, with Claude agents doing most of the translating. Here is what that took, measured from the commit history and the AI session logs.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-num">
+    <div class="m">numbers</div>
+    <div class="c">
+      <h2 id="h-num">The numbers</h2>
+      <dl class="brief">
+        <div><dt>span</dt><dd>October 2025 to November 2026: 142 working days.</dd></div>
+        <div><dt>commits</dt><dd>2,855.</dd></div>
+        <div><dt>measured</dt><dd>August to December: 921 prompt cycles, about 130 hours of my time and about 95 hours of AI working time.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-method">
+    <div class="m">method</div>
+    <div class="c">
+      <h2 id="h-method">How it was done</h2>
+      <ul>
+        <li><strong>Map first.</strong> Every live endpoint listed, and the dead ones flagged so nobody spends time translating code no one calls.</li>
+        <li><strong>Translate one endpoint at a time.</strong> Claude agents write the Java version of each.</li>
+        <li><strong>Compare old and new.</strong> A test harness sends the same requests to both and compares the responses, the database rows written, the payments and the emails sent.</li>
+        <li><strong>Switch over in pieces.</strong> Each part moves only when the comparison is clean, so customers never notice.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-judge">
+    <div class="m">judgment</div>
+    <div class="c">
+      <h2 id="h-judge">Why my time outran the AI&rsquo;s here</h2>
+      <p>On the card game, Claude worked about four hours for each of mine. On the migration it was the other way round. Every difference the harness finds needs a decision: is the old behaviour a bug to fix, or something customers rely on that must stay exactly as it is? The AI can find the differences quickly. Deciding which ones matter takes knowledge of the business.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-cost">
+    <div class="m">cost</div>
+    <div class="c">
+      <h2 id="h-cost">What a migration like this costs</h2>
+      <p>A migration of this size runs to roughly 2,000 to 3,000 prompt cycles, about 650 to 1,000 hours of my time, plus AI and hardware costs. It usually starts with a fixed-price migration plan, so you know the size and the phases before committing to the rest.</p>
+      <div class="next"><p><a href="blog.html">More from the blog</a> &middot; <a href="index.html#contact">Contact</a></p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

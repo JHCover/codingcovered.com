@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What it takes to build an app with AI · Coding Covered</title>
+<meta name="description" content="A card game built with AI, start to finish: 141 working days, 5,216 commits, about 2,700 prompt cycles, and where the time went.">
+<link rel="canonical" href="https://codingcovered.com/blog-build-an-app-with-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coding Covered">
+<meta property="og:title" content="What it takes to build an app with AI · Coding Covered">
+<meta property="og:description" content="A card game built with AI, start to finish: 141 working days, 5,216 commits, about 2,700 prompt cycles, and where the time went.">
+<meta property="og:url" content="https://codingcovered.com/blog-build-an-app-with-ai.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <nav class="nav" aria-label="Site">
+    <a href="work.html">Work</a>
+    <a href="index.html#jobs">Jobs</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="why.html">Why a person</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a class="mail" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<hr class="page-rule">
+
+<main id="main" class="sheet">
+  <section class="row page-hero" aria-labelledby="h-top">
+    <div class="m"><a class="back" href="blog.html">&larr; blog</a></div>
+    <div class="c">
+      <p class="kicker">Blog &middot; December 2026 &middot; Jared Cover</p>
+      <h1 id="h-top">What it takes to build an app with AI: a card game, start to finish</h1>
+      <p class="lede">I rebuilt a 2006 collectible card game as a two-player online game, with Claude writing the code. Here is what that took, measured from the commit history and the AI session logs, so you can see where the time goes when an app is built this way.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-num">
+    <div class="m">numbers</div>
+    <div class="c">
+      <h2 id="h-num">The numbers</h2>
+      <dl class="brief">
+        <div><dt>span</dt><dd>March 12 to December 7, 2026: 141 working days over nine months.</dd></div>
+        <div><dt>commits</dt><dd>5,216, each a saved, reviewable step.</dd></div>
+        <div><dt>prompt cycles</dt><dd>About 2,700. Measured directly from August to December: 1,245 cycles in 65 working days, about 19 a day.</dd></div>
+        <div><dt>AI time</dt><dd>About 24 minutes of Claude working per cycle; about 1,100 hours in all.</dd></div>
+        <div><dt>my time</dt><dd>About 20 minutes per cycle reviewing, deciding and writing; about 900 hours in all.</dd></div>
+        <div><dt>code</dt><dd>About 97,000 lines of Java on the server, a React and TypeScript client, and 952 test files with about 4,300 tests.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-cycle">
+    <div class="m">the cycle</div>
+    <div class="c">
+      <h2 id="h-cycle">What a prompt cycle is</h2>
+      <p>The unit of work is a prompt cycle. I review what the AI just built, usually by using it, decide what comes next, and write or speak the next instruction. Claude then works on my workstation, writing code, running tests and building, until it reports back. Then I review again.</p>
+      <p>On this project Claude worked about four hours for every hour I spent prompting. My hours went into deciding, not typing.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-time">
+    <div class="m">the time</div>
+    <div class="c">
+      <h2 id="h-time">How the nine months went</h2>
+      <ul>
+        <li><strong>March to May:</strong> the rules engine and the first playable games, about 1,300 commits.</li>
+        <li><strong>June to August:</strong> a quiet stretch while other work took priority.</li>
+        <li><strong>September to December:</strong> the push to two people playing from different places, with a computer opponent for when nobody else is around: about 3,600 commits.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-judge">
+    <div class="m">judgment</div>
+    <div class="c">
+      <h2 id="h-judge">Where my time actually went</h2>
+      <p>Most changes came from playing a build and saying what should work differently. A rulebook never covers everything: what the screen shows while the other player decides, what happens when two effects trigger at once, how fast a turn should feel. Each of those was a call I made, and Claude built it.</p>
+      <p>The rest went into checking. The AI often says a thing is done before it has run. Every claim got checked against a test or a real game before it counted.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-cost">
+    <div class="m">cost</div>
+    <div class="c">
+      <h2 id="h-cost">What a project like this costs</h2>
+      <p>Priced for a client, about 2,700 cycles at 20 minutes of my time each comes to about 900 hours, plus AI and hardware costs. Every quote starts from an estimate like this one. A second project of this kind goes faster, because the methods and checks already exist.</p>
+      <p>Clear requirements up front cut that number. Every rule, screen and edge case written down before work starts is a decision I don&rsquo;t have to make along the way.</p>
+      <div class="next"><p><a href="case-card-game.html">The full case study</a> &middot; <a href="blog.html">More from the blog</a> &middot; <a href="index.html#contact">Contact</a></p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>&copy; 2026 Coding Covered · Jared Cover</span>
+    <span>Fixed-price or hourly contract work.</span>
+    <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
+  </div>
+</footer>
+</body>
+</html>

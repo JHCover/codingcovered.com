@@ -81,6 +81,8 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - [About](https://codingcovered.com/about.html): how Jared learned to program and what was built by hand before AI coding tools.
 - [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.
 - [Blog](https://codingcovered.com/blog.html): guides from real work with AI.
+- [What it takes to build an app with AI](https://codingcovered.com/blog-build-an-app-with-ai.html): the card game, measured: 141 working days, 5,216 commits, about 2,700 prompt cycles at about 20 minutes of Jared's time and 24 minutes of AI time each.
+- [What a live backend migration takes with AI](https://codingcovered.com/blog-backend-migration-with-ai.html): PHP to Java while customers kept using it: 142 working days, 2,855 commits, endpoint-by-endpoint comparison of old and new.
 - [Give your AI the books it hasn't read](https://codingcovered.com/blog-scan-your-books.html): scanning books you own and giving them to Claude or NotebookLM.
 
 ## Case studies

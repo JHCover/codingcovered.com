@@ -80,6 +80,8 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code: nine gaps as of December 2026, each with something that happened, and answers to why not let AI direct the AI and why not wait.
 - [About](https://codingcovered.com/about.html): how Jared learned to program and what was built by hand before AI coding tools.
 - [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.
+- [Blog](https://codingcovered.com/blog.html): guides from real work with AI.
+- [Give your AI the books it hasn't read](https://codingcovered.com/blog-scan-your-books.html): scanning books you own and giving them to Claude or NotebookLM.
 
 ## Case studies
 

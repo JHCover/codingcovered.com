@@ -46,6 +46,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 ## The skills, by the field's names
 
 - Acceptance criteria, spec-first development: each job starts with a written list of checks agreed with the client, and the list decides when the job is finished.
+- Product judgment, user acceptance testing: Jared uses each build the way the client's customers will and settles the details the request left open. On the card game, most changes came from playing a build and saying what should work differently.
 - Prompt design, context management: the AI is shown what it needs to see: a screenshot or mockup, the error log where there is one, and a plain description of what neither shows.
 - Agent instructions: each project carries written instructions the AI reads at the start of every session.
 - Hooks, verification gates: Prove It stops the AI from ending its turn after a code change until something has run.

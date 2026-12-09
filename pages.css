@@ -279,7 +279,7 @@ s { text-decoration-color: var(--red); text-decoration-thickness: 2px; color: va
 .split { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 36px; align-items: start; }
 .shot { margin: 22px 0 0; max-width: 780px; }
 .split .shot { margin-top: 2px; }
-.shot img { border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
+.shot img, .shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
 .shot figcaption { font: 400 14px/1.45 var(--mono); color: var(--ink-3); margin-top: 9px; }
 mark.todo {
   display: inline-block;

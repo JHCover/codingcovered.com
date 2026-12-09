@@ -490,6 +490,8 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+.card.feature { grid-column: 1 / -1; }
+.card.feature video { display: block; width: 100%; height: auto; margin: 6px 0 12px; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
 </style>
 <script type="application/ld+json">
 {
@@ -696,6 +698,14 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       <h2 id="h-work">Past projects</h2>
       <p class="intro">One client platform since 2021, and more than 20 of Jared's own projects in the past year. Here are four, in short.</p>
       <div class="cards">
+        <article class="card feature" aria-labelledby="w-cards">
+          <p class="meta">2026 &middot; in testing</p>
+          <h3 id="w-cards"><a href="https://aquilonia.net">Aquilonia.net</a></h3>
+          <video src="img/card-game-play.mp4" width="1280" height="614" autoplay muted loop playsinline preload="metadata" aria-label="Aquilonia.net in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
+          <p>An online revival of a collectible card game printed in 2006, played in the browser: animated two-player games, a Java server that enforces every rule, a computer opponent and rated matches.</p>
+          <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
+          <p class="go"><a href="https://aquilonia.net">Aquilonia.net</a> &middot; <a href="case-card-game.html">The full story</a></p>
+        </article>
         <article class="card" aria-labelledby="w-pg">
           <p class="meta">2021 to now &middot; in daily use</p>
           <h3 id="w-pg">PRINTgenie</h3>
@@ -709,13 +719,6 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <p>A public Claude Code plugin. After the AI changes code, it has to run something before it can call the work done, or say plainly that the work isn't verified.</p>
           <ul class="facts"><li>told to skip the check: <b>8 of 16</b> without it, <b>0 of 16</b> with it</li><li>every other task in the test: a tie</li><li>a small test, run by Jared</li></ul>
           <p class="go"><a href="work.html#prove-it">How it was tested</a> &middot; <a href="https://github.com/JHCover/prove-it">On GitHub</a></p>
-        </article>
-        <article class="card" aria-labelledby="w-cards">
-          <p class="meta">2026 &middot; in testing</p>
-          <h3 id="w-cards">A real-time multiplayer card game</h3>
-          <p>A two-player online version of a collectible card game printed in 2006: a browser client with animated play, a Java server that enforces every rule, a computer opponent and rated matches.</p>
-          <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
-          <p class="go"><a href="case-card-game.html">The full story</a></p>
         </article>
         <article class="card" aria-labelledby="w-engine">
           <p class="meta">2026 &middot; private, paused</p>

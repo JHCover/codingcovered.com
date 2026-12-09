@@ -75,7 +75,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 
 - [Home](https://codingcovered.com/): what Coding Covered does, the three jobs, four pieces of work, how a job works, common questions.
 - [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, written for anyone hiring a contract developer. Printable.
-- [Work on record](https://codingcovered.com/work.html): every project, with numbers, and the specific jobs done before.
+- [Past projects](https://codingcovered.com/work.html): every project, with numbers, and the specific jobs done before.
 - [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.
 - [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code: nine gaps as of December 2026, each with something that happened, and answers to why not let AI direct the AI and why not wait.
 - [About](https://codingcovered.com/about.html): what Coding Covered is, and a short note on its founder, Jared Cover.

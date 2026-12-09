@@ -491,7 +491,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   html { scroll-behavior: auto; }
 }
 .card.feature { grid-column: 1 / -1; }
-.card.feature video { display: block; width: 100%; height: auto; margin: 6px 0 12px; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
+.card > img, .card.feature video { display: block; width: 100%; height: auto; margin: 6px 0 12px; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
 </style>
 <script type="application/ld+json">
 {
@@ -696,7 +696,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="m">work</div>
     <div class="c">
       <h2 id="h-work">Past projects</h2>
-      <p class="intro">One client platform since 2021, and more than 20 of Jared's own projects in the past year. Here are four, in short.</p>
+      <p class="intro">One client platform since 2021, and more than 20 of Jared's own projects in the past year. Here are five, in short.</p>
       <div class="cards">
         <article class="card feature" aria-labelledby="w-cards">
           <p class="meta">2026 &middot; in testing</p>
@@ -705,6 +705,14 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <p>An online revival of a collectible card game printed in 2006, played in the browser: animated two-player games, a Java server that enforces every rule, a computer opponent and rated matches.</p>
           <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
           <p class="go"><a href="https://aquilonia.net">Aquilonia.net</a> &middot; <a href="case-card-game.html">The full story</a></p>
+        </article>
+        <article class="card" aria-labelledby="w-gbd">
+          <p class="meta">2026 &middot; paused</p>
+          <h3 id="w-gbd"><a href="https://greatbooksdaily.substack.com">Great Books Daily</a></h3>
+          <img src="img/great-books-daily-postcard.jpg" width="1200" height="858" loading="lazy" alt="The Great Books Daily postcard: the title in gold on maroon over a collage of author portraits, with a QR code.">
+          <p>Mortimer Adler's ten-year reading plan from the <i>Great Books of the Western World</i>, as a daily email. With Claude, Jared mapped 180 assignments to public-domain texts and split about 12.8 million words into daily readings.</p>
+          <ul class="facts"><li>about <b>3,600</b> daily readings</li></ul>
+          <p class="go"><a href="work.html#w-gbd">How it was made</a></p>
         </article>
         <article class="card" aria-labelledby="w-pg">
           <p class="meta">2021 to now &middot; in daily use</p>

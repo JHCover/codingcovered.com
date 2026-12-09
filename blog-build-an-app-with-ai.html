@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What it takes to build an app with AI · Coding Covered</title>
-<meta name="description" content="A card game built with AI, start to finish: 141 working days, 5,216 commits, about 2,700 prompt cycles, and where the time went.">
+<meta name="description" content="A card game built with AI, start to finish: 5,316 commits over nine months, about 2,700 prompt cycles, and where the time went.">
 <link rel="canonical" href="https://codingcovered.com/blog-build-an-app-with-ai.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Coding Covered">
 <meta property="og:title" content="What it takes to build an app with AI · Coding Covered">
-<meta property="og:description" content="A card game built with AI, start to finish: 141 working days, 5,216 commits, about 2,700 prompt cycles, and where the time went.">
+<meta property="og:description" content="A card game built with AI, start to finish: 5,316 commits over nine months, about 2,700 prompt cycles, and where the time went.">
 <meta property="og:url" content="https://codingcovered.com/blog-build-an-app-with-ai.html">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,13 +47,15 @@
     <div class="c">
       <h2 id="h-num">The numbers</h2>
       <dl class="brief">
-        <div><dt>rating</dt><dd>Complexity: high. Two people playing in real time, hundreds of cards with their own rules, and a server that enforces every one. Polish: high.</dd></div>
-        <div><dt>span</dt><dd>March 12 to December 7, 2026: 141 working days over nine months.</dd></div>
-        <div><dt>commits</dt><dd>5,216, each a saved, reviewable step.</dd></div>
+        <div><dt>what it is</dt><dd>A two-player card game in the browser, live for testers at <a href="https://aquilonia.net">Aquilonia.net</a>: accounts, deck building, rated games, a computer opponent and a guided first game.</dd></div>
+        <div><dt>rating</dt><dd>Complexity: high. Two people playing in real time, 196 cards with their own rules, and a server that enforces every one. Polish: high.</dd></div>
+        <div><dt>span</dt><dd>12 March to 9 December 2026: 140 days with commits, spread over nine months.</dd></div>
+        <div><dt>commits</dt><dd>5,316, each a saved, reviewable step. 857 of them are merges, one for each finished step of work.</dd></div>
         <div><dt>prompt cycles</dt><dd>About 2,700. Measured directly from August to December: 1,245 cycles in 65 working days, about 19 a day.</dd></div>
         <div><dt>AI time</dt><dd>About 24 minutes of Claude working per cycle; about 1,100 hours in all.</dd></div>
         <div><dt>my time</dt><dd>About 20 minutes per cycle reviewing, deciding and writing; about 900 hours in all.</dd></div>
-        <div><dt>code</dt><dd>About 97,000 lines of Java on the server, a React and TypeScript client, and 952 test files with about 4,300 tests.</dd></div>
+        <div><dt>code</dt><dd>About 97,000 lines of Java on the server, a React and TypeScript client, and about 4,300 tests.</dd></div>
+        <div><dt>written record</dt><dd>301 step records, 72 numbered lessons and five release notes, all kept in the repository next to the code.</dd></div>
       </dl>
     </div>
   </section>
@@ -62,18 +64,46 @@
     <div class="c">
       <h2 id="h-cycle">What a prompt cycle is</h2>
       <p>The unit of work is a prompt cycle. I review what the AI just built, usually by using it, decide what comes next, and write or speak the next instruction. Claude then works on my workstation, writing code, running tests and building, until it reports back. Then I review again.</p>
-      <p>On this project Claude worked about four hours for every hour I spent prompting. My hours went into deciding, not typing.</p>
+      <p>On this project Claude worked about four hours for every hour I spent prompting. My hours went into deciding what to build and checking what came back.</p>
+      <p>Here is one real cycle. On 20 September I played my first full game from start to finish. It took about an hour. I wrote down four things: a fight that stopped when the computer held the hero, a cost the game never charged, left and right swapped for the player in the second seat, and a hero facing the wrong way. At that point the project had 195 automated checks, and every one of them was passing. My next prompt listed the four faults and asked for each to be fixed, with a test that would have caught it. Claude fixed them over the next few hours. Then I played again.</p>
+      <p>Most cycles are smaller than that. A typical one is &ldquo;the card lands, then jumps a few pixels to the left; make it land where it ends up,&rdquo; followed by twenty minutes of Claude finding where the jump comes from, changing it, filming the result and showing me the frames.</p>
     </div>
   </section>
   <section class="row sec" aria-labelledby="h-time">
     <div class="m">the time</div>
     <div class="c">
       <h2 id="h-time">How the nine months went</h2>
+      <p>The commit counts by month show the shape of the project better than any summary:</p>
+      <div class="wide">
+      <table class="counted">
+        <thead><tr><th>month</th><th>commits</th><th>what happened</th></tr></thead>
+        <tbody>
+          <tr><td>March</td><td>372</td><td>A restart from scratch with Claude. The first commit already had a combat engine on the server and a React client. Within two weeks computer players could play each other.</td></tr>
+          <tr><td>April</td><td>738</td><td>The client was split into parts that could be changed safely. One screen file had reached 2,168 lines. Dragging cards went in, and a driver that plays a whole game through the browser.</td></tr>
+          <tr><td>May</td><td>224</td><td>Clean-up, and a few views that turned out to be in the way were removed.</td></tr>
+          <tr><td>June to August</td><td>76</td><td>A quiet stretch while other work took priority. One large commit on 26 August moved the game&rsquo;s state from the browser to the server.</td></tr>
+          <tr><td>September</td><td>1,622</td><td>The busiest month. A new way of working (below), filming of real games, and the thirteen laws of the table.</td></tr>
+          <tr><td>October</td><td>193</td><td>Playing it. Fewer commits, more games, and fixes for what felt wrong.</td></tr>
+          <tr><td>November</td><td>1,069</td><td>Getting it ready for other people: hosting, accounts, deck building, ratings, and the first release for testers on 27 November.</td></tr>
+          <tr><td>December, nine days</td><td>1,022</td><td>Every card graded against its printed text, a guided first game, and the work to make the code reusable for other card games.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>The busiest single day was 6 December, with 201 commits. Days like that happen when the work is a long list of small, well-understood steps and the checks are already in place. The slow months were slow for the opposite reason: the questions were open, and each answer needed me to play the game and decide.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-method">
+    <div class="m">the method</div>
+    <div class="c">
+      <h2 id="h-method">The way of working that held it together</h2>
+      <p>From March to August I worked in a single Claude session at a time and kept the plan in my head. That got the game playable. It also produced code that only worked because I remembered why. In September I changed the method, and the commit count shows the result.</p>
       <ul>
-        <li><strong>March to May:</strong> the rules engine and the first playable games, about 1,300 commits.</li>
-        <li><strong>June to August:</strong> a quiet stretch while other work took priority.</li>
-        <li><strong>September to December:</strong> the push to two people playing from different places, with a computer opponent for when nobody else is around: about 3,600 commits.</li>
+        <li><strong>A planner and a worker.</strong> One Claude session plans. For each step it writes a brief: what to change, why, and how the result will be checked. A second session does the step on its own branch and reports back. The planner reads the report, checks it, and merges.</li>
+        <li><strong>A record for every step.</strong> There are 301 step records in the repository, and step numbers have passed 1,050. Each record says what was asked, what was done and what the checks showed. When something breaks months later, the record of the step that touched it is one search away.</li>
+        <li><strong>Lessons with numbers.</strong> Every mistake worth remembering becomes a numbered lesson, written so that the next session can read it before starting. There are 72. Number 9 reads &ldquo;Judges must not be vacuous&rdquo;: a check had passed for weeks on a page where the thing it checked never happened. Number 60 reads &ldquo;Ask the rulebook before asking the code.&rdquo;</li>
+        <li><strong>One step merged at a time.</strong> Each step lands as one merge, 857 of them in all, so any change can be found, read and undone on its own.</li>
       </ul>
+      <p>None of this is new. It is how a careful team works, written down so that an AI can follow it. The difference is that the AI forgets everything between sessions, so the written record has to carry all of it.</p>
     </div>
   </section>
   <section class="row sec" aria-labelledby="h-judge">
@@ -81,16 +111,67 @@
     <div class="c">
       <h2 id="h-judge">Where my time actually went</h2>
       <p>Most changes came from playing a build and saying what should work differently. A rulebook never covers everything: what the screen shows while the other player decides, what happens when two effects trigger at once, how fast a turn should feel. Each of those was a call I made, and Claude built it.</p>
-      <p>The rest went into checking. The AI often says a thing is done before it has run. Every claim got checked against a test or a real game before it counted.</p>
+      <p>Some of the calls were about the game itself, and only someone who had played it on a table could make them:</p>
+      <ul>
+        <li>In the first week, the AI treated a discard as a cost the player must pay. On a real table it is an optional benefit. The opponent&rsquo;s move cards are played face down first.</li>
+        <li>In November, combat compared the edges of two cards as if both stood upright. On the table they meet head to foot. The rulebook prints four worked fights; the old logic agreed with one of them. After I described how the cards meet, the new logic agreed with all four, and the four fights became tests.</li>
+        <li>In late November, the chart of which attacks block which turned out to come from a rules summary an AI wrote in March. It differed from the chart printed on page 12 of the rulebook. The game now uses the printed chart.</li>
+        <li>In April I wrote to the game&rsquo;s original designer about a ruling, and brought the answer back.</li>
+      </ul>
+      <p>The rest went into checking. The AI often says a thing is done before it has run. When computer players had played 398 games against each other and reported very little, my next prompt was a question: was that really all those games found? It was not. Every claim got checked against a test or a real game before it counted.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-wrong">
+    <div class="m">what went wrong</div>
+    <div class="c">
+      <h2 id="h-wrong">What the AI got wrong, and how it was caught</h2>
+      <p>These are the kinds of mistakes that cost the most time. Each one is written up in the lessons file.</p>
+      <ul>
+        <li><strong>Checks that passed while the screen was wrong.</strong> Early in September, animation was judged from a log of what the code had asked the screen to do. Everything passed. Filming real games and cutting the film into frames a tenth of a second apart showed cards flying to the wrong place and parts of the board missing. Since then, any claim about what a player sees has to cite frames of the real screen.</li>
+        <li><strong>Cards appearing from nowhere.</strong> A first count found 461 cases of a card appearing without having moved there, across 12 tests and 7,378 frames. Instead of fixing each case, I asked for it to be made impossible. The answer was thirteen written laws of what a card can physically do on a table, and a checker that reads every frame of every browser test. By 1 October every count was zero, and one break now fails the run.</li>
+        <li><strong>Tests that pressed buttons no player has.</strong> Most tests drove the game from inside, through the code that holds its state. A test written to press only what a player presses took eight attempts to finish one game. Each of the first seven stopped at a control that none of the 195 checks had ever pressed.</li>
+        <li><strong>A wrong diagnosis, built on.</strong> More than once the AI misread a number, decided what the problem was and kept going. One step was cut short on a wrong number. Those mistakes are in the lessons by name, and in September I had one model review another&rsquo;s work.</li>
+        <li><strong>&ldquo;Every card is done.&rdquo;</strong> A commit in March said every card was implemented. A recount in November found cards that were partial or did something other than their printed text. The fix was an exam: 1,090 situations, each graded against the card, with one rule about order. Get every grade back first, then fix everything, then test everything again. All 1,090 passed on 1 December.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-checks">
+    <div class="m">the checks</div>
+    <div class="c">
+      <h2 id="h-checks">What keeps it working</h2>
+      <p>An app built this way changes fast, so it needs checks that run without me. This one has:</p>
+      <ul>
+        <li>About 4,300 tests across the server, the client and the browser, including the rulebook&rsquo;s own worked fights.</li>
+        <li>The laws of the table, checked on every frame of the browser tests.</li>
+        <li>The card exam, 1,090 graded situations.</li>
+        <li>Seeded games. Every game runs from a seed and can be replayed exactly, rewound and saved as a scenario. On 1 December a pass of 400 seeded games found nothing.</li>
+        <li>An arena where a new computer opponent has to beat the old one, with the same decks and the seats swapped, before it ships.</li>
+      </ul>
+      <p>What it does not have: a server that runs the tests on every change. They run on my machine in three sets, a fast one, a short one and the full one.</p>
+    </div>
+  </section>
+  <section class="row sec" aria-labelledby="h-reuse">
+    <div class="m">reuse</div>
+    <div class="c">
+      <h2 id="h-reuse">December: making it reusable</h2>
+      <p>A game built one rule at a time ends up with its rules everywhere. In December the work turned to pulling the parts that any card game needs (accounts, the lobby, replays, deck building, the computer player&rsquo;s clock) away from the parts that belong to this game&rsquo;s rules.</p>
+      <p>The way that work is checked is the reason it can go fast. Before each move, the computer plays 240 games against itself and the results are saved. After the move, the same 240 games are played again from the same seeds, and they have to come out identical. The pace of the computer opponent is measured too, so a refactor that makes it slower is caught: 3.21 seconds between moves before one change, 3.20 after.</p>
+      <p>The same week, a review closed three security gaps: an email address that was never confirmed now goes back to its owner, match history answers only for your own name, and one address can hold only so many connections. A ranked play mode was built and tested and then switched off, to be turned on when there are enough players.</p>
     </div>
   </section>
   <section class="row sec" aria-labelledby="h-cost">
     <div class="m">cost</div>
     <div class="c">
       <h2 id="h-cost">What a project like this costs</h2>
-      <p>Priced for a client, about 2,700 cycles at 20 minutes of my time each comes to about 900 hours, plus AI and hardware costs. Every quote starts from an estimate like this one. A second project of this kind goes faster, because the methods and checks already exist.</p>
-      <p>Clear requirements up front cut that number. Every rule, screen and edge case written down before work starts is a decision I don&rsquo;t have to make along the way.</p>
-      <div class="next"><p><a href="case-card-game.html">The full case study</a> &middot; <a href="blog.html">More from the blog</a> &middot; <a href="index.html#contact">Contact</a></p></div>
+      <p>Priced for a client, about 2,700 cycles at 20 minutes of my time each comes to about 900 hours, plus AI and hardware costs. Every quote starts from an estimate like this one. A second project of this kind goes faster, because the method, the checks and the lessons already exist.</p>
+      <p>Clear requirements up front cut that number more than anything else. Every rule, screen and edge case written down before work starts is a decision I don&rsquo;t have to make along the way. On this project the rulebook did that job for the rules. The screens, the feel of a turn and the parts a rulebook never mentions took most of the 900 hours.</p>
+      <p>Three things on this project would apply to any app built with AI:</p>
+      <ul>
+        <li><strong>Someone has to use it.</strong> One hour of play found what 195 automated checks had missed.</li>
+        <li><strong>Checks have to be checked.</strong> A check that has never failed may not be checking anything.</li>
+        <li><strong>Write it all down.</strong> The AI starts every session from nothing. The step records and the lessons are what let it pick up where it left off.</li>
+      </ul>
+      <div class="next"><p><a href="case-card-game.html">The full case study</a> &middot; <a href="https://aquilonia.net">Aquilonia.net</a> &middot; <a href="blog.html">More from the blog</a> &middot; <a href="index.html#contact">Contact</a></p></div>
     </div>
   </section>
 

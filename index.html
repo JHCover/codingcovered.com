@@ -363,6 +363,10 @@ mark.todo {
 .qa .short { color: var(--ink); font-weight: 700; }
 .qa .note { margin-top: 20px; }
 .qa mark.todo { display: block; max-width: 60ch; margin-top: 14px; }
+.shipped { margin: 6px 0 0; padding: 0; list-style: none; max-width: 70ch; }
+.shipped li { padding: 12px 0; border-top: 1px solid var(--rule); font-size: 18px; }
+.shipped li:last-child { border-bottom: 1px solid var(--rule); }
+.shipped strong { display: block; }
 .nolist { margin: 4px 0 0; padding: 0; list-style: none; }
 .nolist li { padding: 9px 0 9px 26px; position: relative; border-bottom: 1px solid var(--rule); font-size: 18px; }
 .nolist li:first-child { border-top: 1px solid var(--rule); }
@@ -623,6 +627,22 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     </div>
   </section>
 
+  <!-- what Jared has shipped with AI -->
+  <section class="row sec" id="shipped" aria-labelledby="h-shipped">
+    <div class="m">shipped</div>
+    <div class="c">
+      <h2 id="h-shipped">What Jared has shipped with AI</h2>
+      <p class="intro">Jared isn't a specialist in every language and framework. Jared's skill is directing Claude: setting the checks it must pass, judging what it hands back, and keeping up as its models and features change every few weeks. This is what that has produced.</p>
+      <ul class="shipped">
+        <li><strong>A finished backend migration on a live platform.</strong> PRINTgenie's backend moved from PHP to Java endpoint by endpoint while paying customers kept using it. Claude agents did the translating; every release passed the company's QA team, and the old PHP server was switched off in December 2026. <a href="#work">More</a></li>
+        <li><strong>A complete online card game, live.</strong> <a href="https://aquilonia.net">Aquilonia.net</a> plays every card and rule of a 2006 card game in the browser, with a Java server that enforces the rules and a computer opponent, backed by about 4,300 tests.</li>
+        <li><strong>Tools that make AI coding trustworthy.</strong> <a href="#prove-it">Prove It</a>, a public Claude Code plugin that won't let the AI call work done until it has run it, and an AI dev-team engine with about 11,000 automated tests.</li>
+        <li><strong>A year of daily practice.</strong> More than 14,000 instructions given to Claude Code since December 2025, on client work and Jared's own projects.</li>
+        <li><strong>A private course that keeps Jared current.</strong> Jared keeps an ever-growing set of lessons, written with Claude and checked against the original sources, on each new Claude Code feature and model, so client work uses the current way of working, not last year's.</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- terms at a glance -->
   <section class="row terms-row" aria-label="Price, time and how to start">
     <div class="m">terms</div>
@@ -699,7 +719,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       <p class="intro">One client platform since 2021, and more than 20 of Jared's own projects in the past year. Here are five, in short.</p>
       <div class="cards">
         <article class="card feature" aria-labelledby="w-cards">
-          <p class="meta">2026 &middot; in testing</p>
+          <p class="meta">2026 &middot; live</p>
           <h3 id="w-cards"><a href="https://aquilonia.net">Aquilonia.net</a></h3>
           <video src="img/card-game-play.mp4" width="1280" height="614" autoplay muted loop playsinline preload="metadata" aria-label="Aquilonia.net in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
           <p>An online revival of a collectible card game printed in 2006, played in the browser: animated two-player games, a Java server that enforces every rule, a computer opponent and rated matches.</p>
@@ -717,7 +737,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         <article class="card" aria-labelledby="w-pg">
           <p class="meta">2021 to now &middot; in daily use</p>
           <h3 id="w-pg">PRINTgenie</h3>
-          <p>A direct-mail marketing platform for real-estate professionals. Jared started on its mobile app in 2021, took on the web app next, then the backend, and is now leading a rewrite of that backend from PHP to Java while customers keep using it.</p>
+          <p>A direct-mail marketing platform for real-estate professionals. Jared started on its mobile app in 2021, took on the web app next, then the backend, and then led its move from PHP to Java while customers kept using it. The move was finished, and the old PHP server switched off, in December 2026.</p>
           <ul class="facts"><li><b>664</b> browser tests on the real frontend</li></ul>
           <p class="go"><a href="work.html#w-pg">More about this work</a></p>
         </article>

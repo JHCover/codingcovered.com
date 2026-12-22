@@ -72,7 +72,7 @@
     <div class="c">
       <h3 id="w-pg">PRINTgenie</h3>
       <p>A direct-mail marketing platform for real-estate professionals. Jared started on its Expo mobile app in 2021 and led it from then on, with about three-quarters of its commits: releases, crash monitoring with Sentry, and SDK upgrades through Expo 57 and React Native 0.86. The React web app came next, then the Laravel (PHP) and Java APIs on AWS.</p>
-      <figure class="shot"><video src="img/printgenie-checkout.mp4" width="1280" height="582" autoplay muted loop playsinline controls preload="metadata" aria-label="PRINTgenie: editing a profile, ordering a mailer from a template, and ordering a multi-touch campaign, each up to the proof review"></video><figcaption>Screens Jared built: profile editing, ordering a mailer from a template, and ordering a campaign, up to the proof review. The profile shows sample data, and contact details on the proofs are blurred.</figcaption></figure>
+      <figure class="shot"><video src="img/printgenie-checkout.mp4" poster="img/printgenie-checkout.jpg" width="1280" height="582" muted loop playsinline controls preload="none" data-auto aria-label="PRINTgenie: editing a profile, ordering a mailer from a template, and ordering a multi-touch campaign, each up to the proof review"></video><figcaption>Screens Jared built: profile editing, ordering a mailer from a template, and ordering a campaign, up to the proof review. The profile shows sample data, and contact details on the proofs are blurred.</figcaption></figure>
       <p>Once AI coding tools arrived, Jared led a rewrite of the backend from PHP to Java, endpoint by endpoint, while customers kept using it. It was finished in December 2026, when the old PHP server was switched off. Jared built the platform that ran the move. Claude agents translated each PHP endpoint into a Java plugin. A parity harness ran the old and new stacks side by side on separate databases and compared each endpoint's responses and the rows it wrote, auth failures and validation errors included. The QA team signed off each release.</p>
       <figure class="shot"><img src="img/migration-review-dashboard.jpg" width="1400" height="680" loading="lazy" alt="The migration review dashboard: 124 of 150 endpoints verified, three workers running, and the PHP and Java responses to the same request shown side by side and matching"><figcaption>The review dashboard Jared built for the move: each endpoint&rsquo;s status, three workers running, and the old and new responses side by side. Endpoint names and data are blurred.</figcaption></figure>
       <ul class="facts">
@@ -128,7 +128,7 @@
       <h3 id="w-cards"><a href="https://aquilonia.net">Aquilonia.net</a>: a real-time multiplayer card game</h3>
       <p>A two-player digital version of a collectible card game printed in 2006. A browser client with animated play, a Java server that enforces every rule, a computer opponent and rated matches. Play it at <a href="https://aquilonia.net">Aquilonia.net</a>.</p>
       <figure class="shot">
-        <video src="img/card-game-play.mp4" width="1280" height="614" autoplay muted loop playsinline controls preload="metadata" aria-label="The card game in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
+        <video src="img/card-game-play.mp4" poster="img/card-game-play.jpg" width="1280" height="614" muted loop playsinline controls preload="none" data-auto aria-label="The card game in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
         <figcaption>A game against the computer, in the browser.</figcaption>
       </figure>
       <ul class="facts"><li>about <b>4,300</b> tests</li><li><b>6,274</b> commits since March</li></ul>
@@ -266,5 +266,33 @@
     <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>
+<script>
+// As on the home page: a video loads and plays when the reader reaches it, stops when it is out of sight, and stays still for readers who asked for less motion.
+(function () {
+  var vids = document.querySelectorAll('video[data-auto]');
+  if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { return; }
+  var io = new IntersectionObserver(function (seen) {
+    seen.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) {
+        if (!v.stoppedByReader) { var p = v.play(); if (p && p.catch) { p.catch(function () {}); } }
+      } else if (!v.paused) { v.byPage = true; v.pause(); }
+    });
+  }, { rootMargin: '200px 0px' });
+  vids.forEach(function (v) {
+    // a small button of our own in place of the browser's bar, which covers the bottom of the picture
+    var box = document.createElement('div'), b = document.createElement('button');
+    var label = function () { b.textContent = v.paused ? 'Play' : 'Pause'; b.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' the video'); };
+    box.className = 'vid'; v.parentNode.insertBefore(box, v); box.appendChild(v);
+    b.type = 'button'; b.className = 'vid-btn'; box.appendChild(b);
+    v.controls = false;
+    b.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
+    v.addEventListener('pause', function () { if (v.byPage) { v.byPage = false; } else { v.stoppedByReader = true; } label(); });
+    v.addEventListener('play', function () { v.stoppedByReader = false; label(); });
+    label();
+    io.observe(v);
+  });
+})();
+</script>
 </body>
 </html>

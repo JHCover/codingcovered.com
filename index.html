@@ -517,6 +517,10 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 }
 .card.feature { grid-column: 1 / -1; }
 .card > img, .card video { display: block; width: 100%; height: auto; margin: 6px 0 12px; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
+.vid { position: relative; margin: 6px 0 12px; }
+.card .vid video { margin: 0; }
+.vid-btn { position: absolute; right: 8px; bottom: 8px; min-width: 60px; font: 400 13.5px/1 var(--mono); color: var(--ink); background: var(--paper-2); border: 1px solid var(--rule-strong); border-radius: 3px; padding: 8px 10px 7px; cursor: pointer; }
+.vid-btn:hover { border-color: var(--ink-3); }
 </style>
 <script type="application/ld+json">
 {
@@ -985,8 +989,16 @@ document.querySelectorAll('.copy').forEach(function (b) {
     });
   }, { rootMargin: '200px 0px' });
   vids.forEach(function (v) {
-    v.addEventListener('pause', function () { if (v.byPage) { v.byPage = false; } else { v.stoppedByReader = true; } });
-    v.addEventListener('play', function () { v.stoppedByReader = false; });
+    // a small button of our own in place of the browser's bar, which covers a small video
+    var box = document.createElement('div'), b = document.createElement('button');
+    var label = function () { b.textContent = v.paused ? 'Play' : 'Pause'; b.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' the video'); };
+    box.className = 'vid'; v.parentNode.insertBefore(box, v); box.appendChild(v);
+    b.type = 'button'; b.className = 'vid-btn'; box.appendChild(b);
+    v.controls = false;
+    b.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
+    v.addEventListener('pause', function () { if (v.byPage) { v.byPage = false; } else { v.stoppedByReader = true; } label(); });
+    v.addEventListener('play', function () { v.stoppedByReader = false; label(); });
+    label();
     io.observe(v);
   });
 })();

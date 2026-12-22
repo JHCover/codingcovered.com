@@ -228,6 +228,17 @@ h1 {
 .who-id b { display: block; font-size: 22px; font-weight: 800; line-height: 1.2; color: var(--ink); margin-bottom: 3px; }
 .who .proof { grid-template-columns: minmax(0, 1fr); gap: 11px; margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--rule-strong); }
 .who-more { margin: 14px 0 0; font: 400 15px/1.4 var(--mono); }
+/* a piece of the sample report, beside the review job */
+.jobs td.beside-jobs { width: 374px; padding-left: 44px; }
+.jobs td.beside-jobs .slip { margin-top: 2px; }
+.report .verdict { margin: 0; font-size: 17px; line-height: 1.4; color: var(--ink-2); }
+.report .verdict b { color: var(--ink); }
+.report .found { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--rule); }
+.report .found li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 2px 10px; padding: 10px 0 9px; border-bottom: 1px solid var(--rule); font-size: 16.5px; line-height: 1.35; color: var(--ink); }
+.jobs .report span { display: inline; max-width: none; font-size: inherit; color: inherit; }
+.jobs .report .sev { display: inline-block; align-self: start; margin-top: 2px; text-align: center; font: 700 13px/1.3 var(--mono); padding: 2px 0 1px; border-radius: 3px; color: var(--btn-ink); background: var(--red); }
+.jobs .report .takes { grid-column: 2; font: 400 14px/1.4 var(--mono); color: var(--ink-3); }
+.report .rest { margin: 12px 0 0; font-size: 16.5px; line-height: 1.4; color: var(--ink-2); }
 
 /* the three-part entry */
 .trio { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px 16px; margin: 0; max-width: 70ch; }
@@ -465,6 +476,9 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   :root { --margin-w: 150px; --gap: 36px; --side: 28px; }
   h1 { font-size: 58px; }
   .hero-body, .beside { grid-template-columns: 1fr; gap: 30px; }
+  .jobs.paired, .jobs.paired tbody, .jobs.paired tr, .jobs.paired td { display: block; }
+  .jobs.paired td.has-beside { border-bottom: 0; padding-bottom: 0; }
+  .jobs.paired td.beside-jobs { width: auto; padding-left: 0; }
   .slip { max-width: 460px; }
 }
 @media (max-width: 760px) {
@@ -671,19 +685,32 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="c">
       <h2 id="h-jobs">Four ways to start</h2>
       <p class="intro">For an app that's stuck, or an idea that isn't built yet, whether an AI tool built it or a person did. You don't have to know which of the four is yours, or where your app's code is kept: describe what you see going wrong, and Jared's reply asks for what's needed and says which one fits. What will be done, how it will be checked and the price are agreed in writing before work begins.</p>
-      <table class="jobs">
+      <table class="jobs paired">
         <tbody>
           <tr id="p-fix">
-            <td class="job"><strong>Fix a bug or finish a feature</strong><span><em class="pain">One thing is broken, and every fix the AI tries breaks something else. Or it fails only now and then, and nobody can find why.</em> Jared finds the cause, fixes it, and adds a test that runs automatically and catches the problem if it ever comes back. You don't need to know the cause, only what you see happen. If the cause can't be found without digging deeper, you're told so and offered a small first step, priced on its own, to find it. <a href="mailto:jared@codingcovered.com?subject=A%20bug%20to%20fix%20or%20a%20feature%20to%20finish">Ask about a fix</a>.</span></td>
+            <td class="job" colspan="2"><strong>Fix a bug or finish a feature</strong><span><em class="pain">One thing is broken, and every fix the AI tries breaks something else. Or it fails only now and then, and nobody can find why.</em> Jared finds the cause, fixes it, and adds a test that runs automatically and catches the problem if it ever comes back. You don't need to know the cause, only what you see happen. If the cause can't be found without digging deeper, you're told so and offered a small first step, priced on its own, to find it. <a href="mailto:jared@codingcovered.com?subject=A%20bug%20to%20fix%20or%20a%20feature%20to%20finish">Ask about a fix</a>.</span></td>
           </tr>
           <tr id="p-review">
-            <td class="job"><strong>A review of your AI-built app</strong><span><em class="pain">It works in the demo, but you're not sure it's safe to put real users and real money on it.</em> For an app built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code. You get a written report: what puts your data or your money at risk, worst first, and a fix plan in stages. It is a review of the common risks, and it is not a certified security audit. <a href="sample-review.html">See a sample report</a>, or <a href="mailto:jared@codingcovered.com?subject=A%20review%20of%20my%20AI-built%20app">ask about a review</a>.</span></td>
+            <td class="job has-beside"><strong>A review of your AI-built app</strong><span><em class="pain">It works in the demo, but you're not sure it's safe to put real users and real money on it.</em> For an app built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code. You get a written report: what puts your data or your money at risk, worst first, and a fix plan in stages. It is a review of the common risks, and it is not a certified security audit. <a href="mailto:jared@codingcovered.com?subject=A%20review%20of%20my%20AI-built%20app">Ask about a review</a>.</span></td>
+            <td class="beside-jobs" rowspan="2">
+              <aside class="slip report" aria-label="From the sample report">
+                <p class="slip-head">from the sample report, written for an invented salon booking app</p>
+                <p class="verdict"><b>Verdict: repair it.</b> A rebuild isn't needed.</p>
+                <ol class="found" aria-label="The three findings marked high">
+                  <li><span class="sev">high</span><span>Any customer can read every customer's bookings and phone numbers</span><span class="takes">fix takes half a day</span></li>
+                  <li><span class="sev">high</span><span>The secret payment key is sent to every visitor's browser</span><span class="takes">fix takes 1 day</span></li>
+                  <li><span class="sev">high</span><span>A booking can be marked paid without a payment</span><span class="takes">fix takes 1 day</span></li>
+                </ol>
+                <p class="rest">Then 5 medium and 2 low findings, 4 things found in good order, and a fix plan in three stages.</p>
+                <p class="who-more"><a href="sample-review.html">Read the whole sample report</a></p>
+              </aside>
+            </td>
           </tr>
           <tr id="p-finish">
             <td class="job"><strong>Fix and finish an app</strong><span><em class="pain">The AI tool got you 80% of the way and stalled. Or the person building it left before it was done.</em> It starts with a review, so you know what state the app is in. Then the findings get fixed stage by stage, each stage at its own fixed price. <a href="mailto:jared@codingcovered.com?subject=An%20app%20to%20fix%20and%20finish">Ask about finishing your app</a>.</span></td>
           </tr>
           <tr id="p-first">
-            <td class="job"><strong>The first working version of an idea</strong><span><em class="pain">You know what you want built, and you want it in front of users soon.</em> Jared helps you decide what the first version needs and what can wait, then builds it, tests it, and gets it in front of real users. <a href="mailto:jared@codingcovered.com?subject=The%20first%20version%20of%20an%20idea">Ask about a first version</a>.</span></td>
+            <td class="job" colspan="2"><strong>The first working version of an idea</strong><span><em class="pain">You know what you want built, and you want it in front of users soon.</em> Jared helps you decide what the first version needs and what can wait, then builds it, tests it, and gets it in front of real users. <a href="mailto:jared@codingcovered.com?subject=The%20first%20version%20of%20an%20idea">Ask about a first version</a>.</span></td>
           </tr>
         </tbody>
       </table>

@@ -923,6 +923,41 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="c">
       <h2 id="h-q">Fair questions</h2>
       <div class="folds">
+        <details class="fold" id="q-rebuild">
+          <summary>Will my app have to be rebuilt?</summary>
+          <div class="fold-body">
+            <p class="short">The review answers that first.</p>
+            <p>A report opens with a verdict, repair or rebuild, and the reason for it. It also lists what was checked and found in good order, so you don't pay to fix what works. In the <a href="sample-review.html">sample report</a> the verdict is repair.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-access">
+          <summary>What do you need from me to look at my app?</summary>
+          <div class="fold-body">
+            <p class="short">For a review: read-only access to the code and one test account to sign in with.</p>
+            <p>Jared doesn't ask for passwords, live payment keys or your customers' data. You don't have to know where the code is kept: say which tool or person built the app, and Jared's reply asks for what's needed.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-owns">
+          <summary>Who owns the code?</summary>
+          <div class="fold-body">
+            <p class="short">You do, once the balance is paid.</p>
+            <p>The work happens in your repository, so the code and its tests are there as the work goes.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-wrong">
+          <summary>What if it isn't right?</summary>
+          <div class="fold-body">
+            <p class="short">What &ldquo;right&rdquo; means is agreed before work starts, and you hear early if the plan won't work.</p>
+            <p>Before work starts, what it must do and how it will be checked are agreed in writing. If part of the plan turns out not to be possible as written, you hear as soon as it's found, and you and Jared decide together: change the scope, adjust the price, or stop and settle up for the work done so far. The balance is due on delivery, and the deposit can go through escrow with Contra or Escrow.com if you'd rather not pay directly.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-after">
+          <summary>Can I keep changing the app with my AI tool afterwards?</summary>
+          <div class="fold-body">
+            <p class="short">Yes. The app stays in your accounts.</p>
+            <p>If you plan to keep changing it, tests can be set up for the paths that earn money, such as sign-up, booking and payment. They run on every change, yours or the AI tool's, and fail when a change breaks one of those paths. The last stage of the fix plan in the <a href="sample-review.html#plan">sample report</a> is that.</p>
+          </div>
+        </details>
         <details class="fold" id="q-myself">
           <summary>Why not do it myself with Claude?</summary>
           <div class="fold-body">
@@ -942,6 +977,13 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
             <p>Writing the code is now the cheap part. What's left is the judgment around it: agreeing what &ldquo;done&rdquo; means before work starts, making the AI prove it, bringing in what it can't know, and owning the result. <a href="method.html">How Jared directs the AI</a> lists each gap seen so far and what Coding Covered does about it. <a href="why.html#person">The long answer</a> gives the gaps as of December 2026, each with something that happened.</p>
           </div>
         </details>
+        <details class="fold" id="q-lines">
+          <summary>Do you read every line the AI writes?</summary>
+          <div class="fold-body">
+            <p class="short">No. Jared doesn't read every line, and doesn't claim to understand everything the AI does.</p>
+            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, a check gets built that catches it. <a href="#prove-it">Prove It</a> came from exactly that.</p>
+          </div>
+        </details>
         <details class="fold" id="q-itself">
           <summary>Why not let AI direct the AI?</summary>
           <div class="fold-body">
@@ -954,27 +996,6 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <div class="fold-body">
             <p class="short">It may get there. Three things hold in the meantime.</p>
             <p>Waiting has a cost: whatever the software would have earned or saved while you waited. Each improvement in AI so far has made an hour of Jared's time deliver more. And one gap is about responsibility more than skill: a better model still can't sign an agreement with you or answer for the result. <a href="why.html#person">The gaps as of December 2026</a>.</p>
-          </div>
-        </details>
-        <details class="fold" id="q-lines">
-          <summary>Do you read every line the AI writes?</summary>
-          <div class="fold-body">
-            <p class="short">No. Jared doesn't read every line, and doesn't claim to understand everything the AI does.</p>
-            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, a check gets built that catches it. <a href="#prove-it">Prove It</a> came from exactly that.</p>
-          </div>
-        </details>
-        <details class="fold" id="q-owns">
-          <summary>Who owns the code?</summary>
-          <div class="fold-body">
-            <p class="short">You do, once the balance is paid.</p>
-            <p>The work happens in your repository, so the code and its tests are there as the work goes.</p>
-          </div>
-        </details>
-        <details class="fold" id="q-wrong">
-          <summary>What if it isn't right?</summary>
-          <div class="fold-body">
-            <p class="short">What &ldquo;right&rdquo; means is agreed before work starts, and you hear early if the plan won't work.</p>
-            <p>Before work starts, what it must do and how it will be checked are agreed in writing. If part of the plan turns out not to be possible as written, you hear as soon as it's found, and you and Jared decide together: change the scope, adjust the price, or stop and settle up for the work done so far. The balance is due on delivery, and the deposit can go through escrow with Contra or Escrow.com if you'd rather not pay directly.</p>
           </div>
         </details>
       </div>

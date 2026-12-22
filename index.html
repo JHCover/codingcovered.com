@@ -368,6 +368,8 @@ mark.todo {
 .jobs td.job strong { display: block; font-size: 20.5px; font-weight: 800; line-height: 1.25; margin-bottom: 3px; }
 .jobs td.job span { color: var(--ink-2); font-size: 17.5px; display: block; max-width: 62ch; }
 .jobs tr { scroll-margin-top: 16px; }
+.jobs .done { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 26px; font-size: 17.5px; }
+.jobs .done a { display: inline-block; padding: 4px 0; line-height: 24px; }
 .jobs tr:target td { background: color-mix(in srgb, var(--red) 9%, transparent); }
 
 /* ---------- pricing ---------- */
@@ -878,20 +880,16 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <tr id="p-contract">
             <td class="job"><strong>Contract development by the hour</strong><span>For teams that want features shipped and checked. Jared directs AI agents in your repository and your process, tests what they deliver before calling it done, and sends short written updates on where the time went. <a href="record.html">The record on one page</a>.</span></td>
           </tr>
-          <tr id="p-expo">
-            <td class="job"><strong>Upgrade an Expo app</strong><span>A move to the current Expo SDK, dead libraries replaced, and the iOS and Android builds tested. <a href="work.html#p-expo">Done before</a>.</span></td>
-          </tr>
-          <tr id="p-e2e">
-            <td class="job"><strong>End-to-end tests for a web app</strong><span>Playwright tests for sign-up, login, checkout and your other key flows, run on every push. <a href="work.html#p-e2e">Done before</a>.</span></td>
-          </tr>
-          <tr id="p-mcp">
-            <td class="job"><strong>Connect Claude to your product</strong><span>An MCP server that gives Claude safe, specific tools over your API or database. <a href="work.html#p-mcp">Done before</a>.</span></td>
-          </tr>
-          <tr id="p-migration">
-            <td class="job"><strong>Plan a legacy migration</strong><span>For a move such as PHP to Java: every live endpoint mapped, dead routes flagged, and a phased plan with a price for each phase. <a href="work.html#p-migration">Done before</a>.</span></td>
-          </tr>
-          <tr id="p-trust">
-            <td class="job"><strong>Make your team's AI coding trustworthy</strong><span>Written instructions for the AI, tests it must pass, Prove It in every session, a review gate and CI checks, plus a session showing your team how to work with it. <a href="work.html#p-trust">Done before</a>.</span></td>
+          <tr id="p-specific">
+            <td class="job"><strong>Five specific jobs, each done before</strong>
+              <ul class="done">
+                <li><a href="work.html#p-expo">Upgrade an Expo app</a></li>
+                <li><a href="work.html#p-e2e">End-to-end tests for a web app</a></li>
+                <li><a href="work.html#p-mcp">Connect Claude to your product</a></li>
+                <li><a href="work.html#p-migration">Plan a legacy migration</a></li>
+                <li><a href="work.html#p-trust">Make your team's AI coding trustworthy</a></li>
+              </ul>
+            </td>
           </tr>
         </tbody>
       </table>

@@ -355,6 +355,7 @@ mark.todo {
   padding-top: 3px;
 }
 .steps strong { font-weight: 800; }
+.after-steps { margin-top: 24px; }
 
 /* ---------- questions (with fit folded in) ---------- */
 .qa { margin: 26px 0 0; max-width: 68ch; }

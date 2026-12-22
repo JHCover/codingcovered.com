@@ -109,10 +109,16 @@ a:hover { color: var(--red-ink); }
 .brand { font-weight: 800; font-size: 20px; text-decoration: none; letter-spacing: .005em; }
 .brand span { font-weight: 500; color: var(--ink-2); }
 .nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; font: 400 15.5px/1.4 var(--mono); }
-.nav a { text-decoration-color: transparent; }
+.nav a { text-decoration-color: transparent; padding: 5px 0; }
 .nav a:hover { text-decoration-color: var(--red); color: var(--ink); }
 .nav .mail { text-decoration-color: var(--red); }
 .page-rule { border: 0; height: 4px; margin: 0; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
+/* on a wide screen the menu stays in reach down the whole page */
+.bar { background: var(--paper); }
+@media (min-width: 761px) {
+  .bar { position: sticky; top: 0; z-index: 5; }
+  html { scroll-padding-top: 88px; }
+}
 
 /* ---------- the sheet: margin column, red margin rule, content ---------- */
 .sheet {
@@ -465,7 +471,8 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   body { font-size: 18px; }
   .top { padding-top: 16px; padding-bottom: 14px; }
   .brand { font-size: 19px; }
-  .nav { gap: 4px 18px; font-size: 15px; }
+  .nav { gap: 0 18px; font-size: 15px; }
+  .nav a { padding: 4px 0; }
   .sheet::before { left: var(--side); }
   .row { grid-template-columns: minmax(0, 1fr); padding-left: 16px; }
   .m { text-align: left; padding-top: 0; margin-bottom: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
@@ -606,6 +613,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 
+<div class="bar">
 <header class="top">
   <a class="brand" href="#main">Coding Covered <span>· Jared Cover</span></a>
   <nav class="nav" aria-label="Sections">
@@ -618,6 +626,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   </nav>
 </header>
 <hr class="page-rule">
+</div>
 
 <main id="main" class="sheet">
 

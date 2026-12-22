@@ -58,8 +58,9 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 
 ## Jobs Coding Covered takes on
 
-- A review of an AI-built app (built with Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It is a review of the common risks, and it is not a certified security audit.
-- Fix and finish an app, or build the first working version of an idea.
+- Fix a bug or finish a feature in an existing app, whether an AI tool built it or a person did: the cause found and fixed in the app's code, with an automatic test that fails if the problem comes back.
+- A review of an AI-built app (built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It is a review of the common risks, and it is not a certified security audit.
+- Fix and finish an app (it starts with a review, then the findings are fixed stage by stage, each at its own fixed price), or build the first working version of an idea.
 - Looking after a live app by the hour, for as long as needed: upgrades, store releases, crash fixes and small features. Jared looked after one client's platform from 2021 to 2026.
 - Contract development by the hour: Jared directs AI agents in the team's repository and process, tests the result, and answers for it.
 - Specific jobs done before: Expo app upgrades, end-to-end tests for a web app, connecting Claude to a product with an MCP server, legacy migration plans, and setting up a team's AI coding so it can be trusted.
@@ -73,7 +74,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 
 ## Pages
 
-- [Home](https://codingcovered.com/): what Coding Covered does, the four ways to start (a review, a fix, fix and finish, a first version), Jared's record, seven more jobs for teams and running products, five past projects, how a job works, common questions.
+- [Home](https://codingcovered.com/): what Coding Covered does, the four ways to start (a fix, a review, fix and finish, a first version), Jared's record, seven more jobs for teams and running products, five past projects, how a job works, common questions.
 - [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, written for anyone hiring a contract developer. Printable.
 - [Past projects](https://codingcovered.com/work.html): every project, with numbers, and the specific jobs done before.
 - [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.

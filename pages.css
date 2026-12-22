@@ -277,6 +277,8 @@ s { text-decoration-color: var(--red); text-decoration-thickness: 2px; color: va
 .totals th, .totals td { text-align: left; vertical-align: top; padding: 7px 0; border-top: 1px dashed var(--rule-strong); }
 .totals th { font-weight: 400; color: var(--ink-3); padding-right: 28px; white-space: nowrap; }
 .totals td { color: var(--ink); }
+/* with the page zoomed on a phone the row labels may wrap, so the table never pushes the page sideways */
+@media (max-width: 340px) { .totals th { white-space: normal; padding-right: 14px; } }
 .m .chip + .chip { margin-left: 6px; }
 
 /* ---------- work ---------- */

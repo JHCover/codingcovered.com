@@ -585,12 +585,20 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       "@id": "https://codingcovered.com/#business",
       "name": "Coding Covered",
       "url": "https://codingcovered.com/",
-      "description": "Coding Covered builds, fixes and finishes mobile apps and web apps. AI writes most of the code; one developer, Jared Cover, directs it, checks it and answers for the result. Every job gets a written quote first, with a price, a timeline and the checks it has to pass. Fixed-price projects or hourly contract work, done remotely from the US.",
+      "description": "Coding Covered builds, fixes, finishes and looks after mobile apps and web apps. AI writes most of the code; one developer, Jared Cover, directs it, checks it and answers for the result. Every job gets a written quote first, with a price, a timeline and the checks it has to pass. Fixed-price projects or hourly contract work, done remotely from the US.",
       "email": "jared@codingcovered.com",
       "founder": {
         "@id": "https://codingcovered.com/#jared"
       },
       "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Fix a bug or finish a feature",
+            "description": "For an app an AI tool or a person built: the cause found and fixed, with a test that runs automatically and catches the problem if it comes back."
+          }
+        },
         {
           "@type": "Offer",
           "itemOffered": {
@@ -603,8 +611,24 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Fix and finish an app, or build the first working version",
-            "description": "Findings fixed stage by stage at a fixed price each, or the first version of an idea built, tested and put in front of real users."
+            "name": "Fix and finish an app",
+            "description": "It starts with a review. Then the findings are fixed stage by stage, each stage at its own fixed price."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "The first working version of an idea",
+            "description": "Jared helps decide what the first version needs and what can wait, then builds it, tests it and gets it in front of real users."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Look after an app that's already live",
+            "description": "Jared keeps an app or website up to date, fixes crashes, adds small features and, for a mobile app, handles the app store releases, by the hour."
           }
         },
         {

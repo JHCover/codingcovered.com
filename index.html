@@ -577,6 +577,13 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 .card .vid video { margin: 0; }
 .vid-btn { position: absolute; right: 8px; bottom: 8px; min-width: 60px; font: 400 13.5px/1 var(--mono); color: var(--ink); background: var(--paper-2); border: 1px solid var(--rule-strong); border-radius: 3px; padding: 8px 10px 7px; cursor: pointer; }
 .vid-btn:hover { border-color: var(--ink-3); }
+/* on paper: no menu, no buttons that only work on a screen, and the button as an outline (browsers print no backgrounds) */
+@media print {
+  .bar { position: static; }
+  .bar .nav, .skip, .copy, .vid-btn, .actions .plain, footer.foot { display: none; }
+  .btn { background: none; color: #000; border: 1px solid #000; }
+  .fold summary::after { content: none; }
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1085,6 +1092,13 @@ document.querySelectorAll('.copy').forEach(function (b) {
     io.observe(v);
   });
 })();
+// a folded answer can't be opened on paper: open them all for printing, and fold them again afterwards
+window.addEventListener('beforeprint', function () {
+  document.querySelectorAll('details:not([open])').forEach(function (d) { d.open = true; d.setAttribute('data-print', ''); });
+});
+window.addEventListener('afterprint', function () {
+  document.querySelectorAll('details[data-print]').forEach(function (d) { d.open = false; d.removeAttribute('data-print'); });
+});
 </script>
 </body>
 </html>

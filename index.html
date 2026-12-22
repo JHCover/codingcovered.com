@@ -582,7 +582,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .bar { position: static; }
   .bar .nav, .skip, .copy, .vid-btn, .actions .plain, footer.foot { display: none; }
   .btn { background: none; color: #000; border: 1px solid #000; }
-  .fold summary::after { content: none; }
+  .fold summary::after, .fold[open] summary::after { content: none; }
 }
 </style>
 <script type="application/ld+json">

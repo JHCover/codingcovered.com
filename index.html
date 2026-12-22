@@ -187,7 +187,7 @@ h3 { font-size: 24px; line-height: 1.2; font-weight: 800; margin-bottom: 10px; }
 .intro { color: var(--ink-2); font-size: 20px; }
 
 /* ---------- hero ---------- */
-.hero { border-top: 0; padding-top: 64px; padding-bottom: 76px; }
+.hero { border-top: 0; padding-top: 48px; padding-bottom: 76px; }
 .hero .m { padding-top: 18px; }
 .hero .m .when { font-weight: 400; color: var(--ink-3); }
 .hero .m .chip { margin-top: 10px; }
@@ -218,7 +218,9 @@ h1 {
 }
 .btn:hover { background: var(--red); color: var(--btn-ink); }
 .actions .plain { font-weight: 500; }
-.actions + .after { margin-top: 22px; color: var(--ink-2); }
+/* the button stands right under the offer, so that it shows on the first screen of a phone and a small laptop */
+.actions + .how { margin-top: 26px; }
+.how + .after { color: var(--ink-2); }
 
 .slip {
   background: var(--paper-2);
@@ -507,8 +509,9 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .sec { padding-top: 48px; padding-bottom: 30px; }
   .sec .m { padding-top: 0; }
   .sub { padding-top: 24px; padding-bottom: 28px; }
-  .hero { padding-top: 34px; padding-bottom: 52px; }
-  .hero .m { padding-top: 0; margin-bottom: 22px; }
+  .hero { padding-top: 20px; padding-bottom: 52px; }
+  .hero .m { padding-top: 0; margin-bottom: 14px; }
+  .actions { margin-top: 22px; column-gap: 16px; }
   h1 { font-size: 42px; line-height: 1.04; margin-bottom: 24px; }
   h2 { font-size: 32px; }
   h3 { font-size: 22px; }
@@ -665,11 +668,12 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       <h1 id="h-hero"><span>AI writes the code.</span> <span>A developer answers for it.</span></h1>
       <div class="hero-body">
         <div>
-          <p class="lede">An app that's half-built, broken since the AI tool stalled or the developer left, running with nobody left to look after it, or still just an idea? Coding Covered builds, fixes, finishes and looks after mobile apps (iPhone and Android) and web apps: any website where your customers sign in, order, book or pay. An AI called Claude writes most of the code; Jared Cover, a developer since 2017, directs it, checks it and answers for the result.</p>
+          <p class="lede">An app that's half-built, broken since the AI tool stalled or the developer left, running with nobody left to look after it, or still just an idea? Coding Covered builds, fixes, finishes and looks after mobile apps (iPhone and Android) and web apps: any website where your customers sign in, order, book or pay.</p>
           <div class="actions">
             <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
             <a class="plain" href="#work">See the work</a>
           </div>
+          <p class="how">An AI called Claude writes most of the code; Jared Cover, a developer since 2017, directs it, checks it and answers for the result.</p>
           <p class="after">Every job gets a written quote first, with a price, a timeline and the checks it has to pass. <a href="#more-jobs">Looking after a live app, and work for a team</a>, can be by the hour. Done remotely from the US.</p>
         </div>
         <aside class="slip who" aria-label="The developer">

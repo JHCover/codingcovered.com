@@ -511,9 +511,6 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .brand { font-size: 19px; }
   .nav { gap: 0 18px; font-size: 15px; }
   .nav a { padding: 4px 0; }
-  /* on a phone the name and Contact share the first row, and the other links fit in the second */
-  .bar .top { position: relative; }
-  .bar .nav .mail { position: absolute; right: var(--side); top: 16px; }
   .sheet::before { left: var(--side); }
   .row { grid-template-columns: minmax(0, 1fr); padding-left: 16px; }
   .m { text-align: left; padding-top: 0; margin-bottom: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
@@ -560,6 +557,12 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .card { padding: 14px 16px 16px; }
   .fold summary { font-size: 19.5px; }
   .foot-in { flex-direction: column; }
+}
+/* on a phone the name and Contact share the first row, and the other links fit in the second. Only at the widths where
+   the other links wrap under the name: wider, Contact would lie across them, and narrower, across the name. */
+@media (min-width: 312px) and (max-width: 560px) {
+  .bar .top { position: relative; }
+  .bar .nav .mail { position: absolute; right: var(--side); top: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

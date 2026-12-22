@@ -465,6 +465,9 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 .card p { font-size: 17.5px; line-height: 1.5; color: var(--ink-2); max-width: none; }
 .card .facts { margin-top: 2px; }
 .card p.cap { font: 400 13.5px/1.45 var(--mono); color: var(--ink-3); margin: -4px 0 10px; }
+.card .own { margin: 0; padding: 0; list-style: none; }
+.card .own li { padding: 10px 0; border-top: 1px solid var(--rule); font-size: 17.5px; line-height: 26px; color: var(--ink-2); }
+.card .own a { display: block; font-weight: 700; color: var(--ink); }
 .card .go { margin-top: auto; padding-top: 14px; font-weight: 700; color: var(--ink); }
 /* a link that stands alone is at least 24 pixels tall to tap; the margin takes the padding back, so nothing moves */
 .who-more a, .more a, .card .go a, .card h3 a { display: inline-block; padding: 6px 0; margin: -6px 0; }
@@ -770,7 +773,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="m">work</div>
     <div class="c">
       <h2 id="h-work">Past projects</h2>
-      <p class="intro">One client's platform from 2021 to 2026, and more than 20 of Jared's own projects in the past year. Here are five, in short.</p>
+      <p class="intro">One client's platform from 2021 to 2026, and more than 20 of Jared's own projects in the past year. Two are shown here.</p>
       <div class="cards">
         <article class="card feature" aria-labelledby="w-pg">
           <p class="meta">2021 to 2026 &middot; client work</p>
@@ -789,27 +792,14 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
           <p class="go"><a href="https://aquilonia.net">Aquilonia.net</a> &middot; <a href="case-card-game.html">The full story</a></p>
         </article>
-        <article class="card" aria-labelledby="w-gbd">
-          <p class="meta">2026 &middot; paused</p>
-          <h3 id="w-gbd"><a href="https://greatbooksdaily.substack.com">Great Books Daily</a></h3>
-          <img src="img/great-books-daily-postcard.jpg" width="1200" height="858" loading="lazy" alt="The Great Books Daily postcard: the title in gold on maroon over a collage of author portraits, with a QR code.">
-          <p>Mortimer Adler's ten-year reading plan from the <i>Great Books of the Western World</i>, as a daily email. With Claude, Jared mapped 180 assignments to public-domain texts and split about 11 million words into daily readings.</p>
-          <ul class="facts"><li>about <b>3,600</b> daily readings</li></ul>
-          <p class="go"><a href="work.html#w-gbd">How it was made</a></p>
-        </article>
-        <article class="card" id="prove-it" aria-labelledby="w-pi">
-          <p class="meta">2026 &middot; public</p>
-          <h3 id="w-pi">Prove It</h3>
-          <p>A public Claude Code plugin. After the AI changes code, it has to run something before it can call the work done, or say plainly that the work isn't verified.</p>
-          <ul class="facts"><li>told to skip the check: <b>8 of 16</b> without it, <b>0 of 16</b> with it</li><li>every other task in the test: a tie</li><li>a small test, run by Jared</li></ul>
-          <p class="go"><a href="work.html#prove-it">How it was tested</a> &middot; <a href="https://github.com/JHCover/prove-it">On GitHub</a></p>
-        </article>
-        <article class="card" aria-labelledby="w-engine">
-          <p class="meta">2026 &middot; private, paused</p>
-          <h3 id="w-engine">An AI dev-team engine</h3>
-          <p>It hands each ticket to a Claude worker and lets work through only by gates written in code: a test gate, an independent review, and a check that the reviewed commit is the one that merges.</p>
-          <ul class="facts"><li>about <b>11,000</b> automated tests</li></ul>
-          <p class="go"><a href="case-dev-team-engine.html">The full story: built, rebuilt, paused</a></p>
+        <article class="card" aria-labelledby="w-own">
+          <p class="meta">2026 &middot; Jared's own</p>
+          <h3 id="w-own">Three more, by name</h3>
+          <ul class="own">
+            <li><a href="work.html#w-gbd">Great Books Daily</a> A ten-year reading plan as a daily email: about 11 million words split into daily readings. Paused.</li>
+            <li><a href="work.html#prove-it">Prove It</a> A public tool for Claude Code. After the AI changes code, it has to run something before it can call the work done.</li>
+            <li><a href="case-dev-team-engine.html">An AI dev-team engine</a> It hands each task to an AI worker and lets the work through only when its tests and an independent review pass. Private, paused.</li>
+          </ul>
         </article>
       </div>
       <p class="more"><a href="work.html">All past projects, with the numbers</a></p>
@@ -832,7 +822,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
             <dt>actually</dt>
             <dd>It had not run the code at all.</dd>
             <dt class="fix">changed</dt>
-            <dd class="fix"><a href="#prove-it">Prove It</a>, a tool Jared built, makes the AI run its work before calling it done. Told to hurry and skip that, the AI still said &ldquo;it works&rdquo; in 8 of 16 tries without Prove It, and in 0 of 16 with it. It was a small test.</dd>
+            <dd class="fix"><a href="work.html#prove-it">Prove It</a>, a tool Jared built, makes the AI run its work before calling it done. Told to hurry and skip that, the AI still said &ldquo;it works&rdquo; in 8 of 16 tries without Prove It, and in 0 of 16 with it. It was a small test.</dd>
           </dl>
         </aside>
       </div>
@@ -1001,7 +991,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <summary>Do you read every line the AI writes?</summary>
           <div class="fold-body">
             <p class="short">No. Jared doesn't read every line, and doesn't claim to understand everything the AI does.</p>
-            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, a check gets built that catches it. <a href="#prove-it">Prove It</a> came from exactly that.</p>
+            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, a check gets built that catches it. <a href="work.html#prove-it">Prove It</a> came from exactly that.</p>
           </div>
         </details>
       </div>

@@ -523,6 +523,9 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 .toc { margin: 22px 0 0; padding: 0; list-style: none; font: 400 15.5px/1.5 var(--mono); display: flex; flex-wrap: wrap; gap: 0 22px; max-width: 780px; }
 /* each jump is tall enough to tap */
 .toc a { display: inline-block; padding: 4px 0; }
+.toc + p { margin-top: 20px; }
+/* a paragraph or list that a jump lands on keeps a little room above it */
+p:target, dl:target { scroll-margin-top: 14px; }
 
 .c > ul:not([class]), .c > ol:not([class]) { max-width: 64ch; padding-left: 1.15em; margin: 0 0 .8em; }
 .c > ul:not([class]) li, .c > ol:not([class]) li { margin-bottom: .35em; }

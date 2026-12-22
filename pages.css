@@ -292,6 +292,8 @@ s { text-decoration-color: var(--red); text-decoration-thickness: 2px; color: va
 .vid-btn { position: absolute; right: 8px; bottom: 8px; min-width: 60px; font: 400 13.5px/1 var(--mono); color: var(--ink); background: var(--paper-2); border: 1px solid var(--rule-strong); border-radius: 3px; padding: 8px 10px 7px; cursor: pointer; }
 .vid-btn:hover { border-color: var(--ink-3); }
 .shot figcaption { font: 400 14px/1.45 var(--mono); color: var(--ink-3); margin-top: 9px; }
+/* a paragraph after a picture keeps its distance from the caption */
+.shot + p { margin-top: 20px; }
 mark.todo {
   display: inline-block;
   margin-top: 10px;

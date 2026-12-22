@@ -509,7 +509,9 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 .brief dt { font: 400 14.5px/1.75 var(--mono); color: var(--ink-3); }
 .brief dd { margin: 0; font-size: 18px; line-height: 1.5; }
 
-.toc { margin: 26px 0 0; padding: 0; list-style: none; font: 400 15.5px/1.5 var(--mono); display: flex; flex-wrap: wrap; gap: 6px 22px; max-width: 780px; }
+.toc { margin: 22px 0 0; padding: 0; list-style: none; font: 400 15.5px/1.5 var(--mono); display: flex; flex-wrap: wrap; gap: 0 22px; max-width: 780px; }
+/* each jump is tall enough to tap */
+.toc a { display: inline-block; padding: 4px 0; }
 
 .c > ul:not([class]), .c > ol:not([class]) { max-width: 64ch; padding-left: 1.15em; margin: 0 0 .8em; }
 .c > ul:not([class]) li, .c > ol:not([class]) li { margin-bottom: .35em; }

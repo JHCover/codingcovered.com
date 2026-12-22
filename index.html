@@ -219,7 +219,9 @@ h1 {
 .btn:hover { background: var(--red); color: var(--btn-ink); }
 .actions .plain { font-weight: 500; }
 /* the button stands right under the offer, so that it shows on the first screen of a phone and a small laptop */
-.actions + .how { margin-top: 26px; }
+/* the address as text under the button, for a visitor whose email link opens nothing, and for paper */
+.write-to { margin: 10px 0 0; font: 400 15px/1.4 var(--mono); color: var(--ink-2); }
+.write-to + .how { margin-top: 20px; }
 .how + .after { color: var(--ink-2); }
 
 .slip {
@@ -715,6 +717,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
             <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
             <a class="plain" href="#work">See the work</a>
           </div>
+          <p class="write-to">jared@codingcovered.com</p>
           <p class="how">An AI called Claude writes most of the code; Jared Cover, a developer since 2017, directs it, checks it and answers for the result.</p>
           <p class="after">Every job gets a written quote first, with a price, a timeline and the checks it has to pass. <a href="#p-upkeep">Looking after a live app</a>, and <a href="#more-jobs">work for a team</a>, can be by the hour. Done remotely from the US.</p>
         </div>

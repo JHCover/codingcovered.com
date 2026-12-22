@@ -541,6 +541,9 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 
 .next { margin-top: 30px; padding-top: 18px; border-top: 1px dashed var(--rule-strong); max-width: 66ch; }
 .next p { margin-bottom: 8px; }
+/* the way to write to Jared, at the end of every page */
+.next-mail, .next .next-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 18px; }
+.next-mail span { color: var(--ink-2); font-size: 17px; line-height: 1.4; }
 
 @media (max-width: 1080px) {
   .page-hero h1 { font-size: 46px; }

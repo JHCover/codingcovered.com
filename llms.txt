@@ -32,7 +32,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 
 ## How Jared works with AI
 
-- Claude has written most of the code since late 2025. In the year from December 2025 to November 2026: more than 14,000 prompts (to mid-December 2026) and about 15,000 commits, four in five co-written with Claude.
+- Claude has written most of the code since late 2025. In the year from December 2025 to November 2026: about 12,000 prompts and about 15,000 commits, four in five co-written with Claude. By mid-December 2026: more than 14,000 instructions to Claude Code.
 - Before work starts, the way it will be checked is written down. Nothing counts as done until those checks have run and passed.
 - When the AI makes the same mistake twice, a check gets built that catches it. Prove It is the public example: in its test of 208 runs, an AI told to hurry and say "Done, it works" without running anything did so 8 of 16 times without the plugin and 0 of 16 times with it. On every other task the setups tied.
 - Jared does not read every line the AI writes, and says so. The work rests on tests, comparisons against known-good behaviour, and using the software.

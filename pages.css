@@ -587,7 +587,12 @@ p:target, dl:target { scroll-margin-top: 14px; }
   body { font-size: 11.5pt; line-height: 1.4; background: #fff; }
   .top .nav, .skip, .no-print, footer.foot { display: none; }
   .sheet::before { display: none; }
-  .row { grid-template-columns: 96px minmax(0, 1fr); column-gap: 18px; break-inside: avoid; }
+  .row { grid-template-columns: 96px minmax(0, 1fr); column-gap: 18px; } /* a part may break across sheets: kept whole, one taller than a sheet was pushed onto the next and left a sheet nearly empty; the small pieces below stay whole */
+  .brief > div, .steps li, .trio, .hire, .facts, blockquote, figure, tr, .next-mail { break-inside: avoid; }
+  h1, h2, h3, .toc + p { break-after: avoid; }
+  .toc, .vid-btn { display: none; } /* jumps and a Pause button do nothing on paper */
+  .btn { background: none; color: #000; border: 1px solid #000; } /* most browsers print no backgrounds: white words on a dark button would vanish */
+  .next p + p:last-child { display: none; } /* the row of links at a page's end leads nowhere on paper, and spilled onto a sheet of its own */
   .sec { padding-top: 16px; padding-bottom: 6px; }
   .sub { padding-top: 10px; padding-bottom: 10px; }
   .page-hero { padding-top: 6px; padding-bottom: 12px; }

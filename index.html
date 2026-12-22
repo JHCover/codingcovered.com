@@ -708,7 +708,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         <article class="card feature" aria-labelledby="w-cards">
           <p class="meta">2026 &middot; live</p>
           <h3 id="w-cards"><a href="https://aquilonia.net">Aquilonia.net</a></h3>
-          <video src="img/card-game-play.mp4" width="1280" height="614" autoplay muted loop playsinline preload="metadata" aria-label="Aquilonia.net in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
+          <video src="img/card-game-play.mp4" poster="img/card-game-play.jpg" width="1280" height="614" muted loop playsinline controls preload="none" data-auto aria-label="Aquilonia.net in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
           <p>An online revival of a collectible card game printed in 2006, played in the browser: animated two-player games, a Java server that enforces every rule, a computer opponent and rated matches.</p>
           <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
           <p class="go"><a href="https://aquilonia.net">Aquilonia.net</a> &middot; <a href="case-card-game.html">The full story</a></p>
@@ -969,6 +969,24 @@ document.querySelectorAll('.copy').forEach(function (b) {
     else { b.textContent = t; }
   });
 });
+// The videos load and play when the reader reaches them, stop when they are out of sight, and stay still for readers who asked for less motion.
+(function () {
+  var vids = document.querySelectorAll('video[data-auto]');
+  if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { return; }
+  var io = new IntersectionObserver(function (seen) {
+    seen.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) {
+        if (!v.stoppedByReader) { var p = v.play(); if (p && p.catch) { p.catch(function () {}); } }
+      } else if (!v.paused) { v.byPage = true; v.pause(); }
+    });
+  }, { rootMargin: '200px 0px' });
+  vids.forEach(function (v) {
+    v.addEventListener('pause', function () { if (v.byPage) { v.byPage = false; } else { v.stoppedByReader = true; } });
+    v.addEventListener('play', function () { v.stoppedByReader = false; });
+    io.observe(v);
+  });
+})();
 </script>
 </body>
 </html>

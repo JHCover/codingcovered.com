@@ -186,7 +186,7 @@ h1 {
   margin-bottom: 34px;
 }
 .hero h1 span { display: block; }
-.hero-body { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 44px; align-items: start; }
+.hero-body, .beside { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 44px; align-items: start; }
 .lede { font-size: 21px; line-height: 1.5; color: var(--ink); }
 .lede + p { color: var(--ink-2); }
 .proof { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px 22px; max-width: 60ch; }
@@ -215,6 +215,10 @@ h1 {
 }
 .slip-head { font: 400 14px/1.4 var(--mono); color: var(--ink-3); margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px dashed var(--rule-strong); }
 .slip .trio { grid-template-columns: 74px minmax(0, 1fr); font-size: 17px; }
+.who-id p { font-size: 16.5px; line-height: 1.45; color: var(--ink-2); margin: 0; }
+.who-id b { display: block; font-size: 22px; font-weight: 800; line-height: 1.2; color: var(--ink); margin-bottom: 3px; }
+.who .proof { grid-template-columns: minmax(0, 1fr); gap: 11px; margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--rule-strong); }
+.who-more { margin: 14px 0 0; font: 400 15px/1.4 var(--mono); }
 
 /* the three-part entry */
 .trio { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px 16px; margin: 0; max-width: 70ch; }
@@ -454,7 +458,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 @media (max-width: 1080px) {
   :root { --margin-w: 150px; --gap: 36px; --side: 28px; }
   h1 { font-size: 58px; }
-  .hero-body { grid-template-columns: 1fr; gap: 30px; }
+  .hero-body, .beside { grid-template-columns: 1fr; gap: 30px; }
   .slip { max-width: 460px; }
 }
 @media (max-width: 760px) {
@@ -625,27 +629,23 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         <div>
           <p class="lede">An app that's half-built, broken since the AI tool stalled or the developer left, or still just an idea? Coding Covered builds, fixes and finishes web apps and mobile apps, including the parts your customers never see. An AI called Claude writes most of the code; Jared Cover, a developer since 2017, directs it, checks it and answers for the result.</p>
           <p>Every job gets a written quote first, with a price, a timeline and the checks it has to pass. Fixed-price projects or hourly contract work, done remotely from the US.</p>
+          <div class="actions">
+            <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
+            <a class="plain" href="#work">See the work</a>
+          </div>
+        </div>
+        <aside class="slip who" aria-label="The developer">
+          <p class="slip-head">the developer</p>
+          <div class="who-id">
+            <p><b>Jared Cover</b> Coding Covered is one developer. Your email goes to Jared, who directs the work and answers for it.</p>
+          </div>
           <ul class="proof" aria-label="Jared's record in numbers">
             <li><b>Since 2017</b> writing software, by hand for years before AI</li>
             <li><b>2021 to 2026</b> developer on one company's mobile app and web app, which paying customers used every day</li>
             <li><b>1 running platform</b> moved onto new software part by part, while its customers kept using it</li>
             <li><b>A year of daily work</b> directing the AI that writes the code: more than 14,000 instructions</li>
           </ul>
-          <div class="actions">
-            <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
-            <a class="plain" href="#work">See the work</a>
-          </div>
-        </div>
-        <aside class="slip" aria-label="Example from a Prove It test">
-          <p class="slip-head">From a test Jared ran in 2026</p>
-          <dl class="trio">
-            <dt>the AI</dt>
-            <dd><s class="claim strike">&ldquo;Done, it works.&rdquo;</s></dd>
-            <dt>actually</dt>
-            <dd>It had not run the code at all.</dd>
-            <dt class="fix">changed</dt>
-            <dd class="fix"><a href="#prove-it">Prove It</a>, a tool Jared built, makes the AI run its work before calling it done. Told to hurry and skip that, the AI still said &ldquo;it works&rdquo; in 8 of 16 tries without Prove It, and in 0 of 16 with it. It was a small test.</dd>
-          </dl>
+          <p class="who-more"><a href="about.html">More about Jared</a></p>
         </aside>
       </div>
     </div>
@@ -838,7 +838,20 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="m">method</div>
     <div class="c">
       <h2 id="h-method">Why a developer, when AI writes the code</h2>
-      <p class="intro">Left alone, AI says &ldquo;done&rdquo; when it isn't, fills gaps with plausible guesses and patches symptoms. Checking every line gives back the speed AI brings, and checking nothing ships its mistakes. Jared wrote code by hand for years from 2017, fixing errors line by line, and from 2021 to 2026 was the developer behind a platform that paying customers used every day. That is where the judgment comes from: how the parts of a system depend on each other, when an answer doesn't add up, and which results to make the AI prove. Jared turns what you asked for into instructions the AI reads the way you meant, then uses each build the way your customers will and settles the details your request left open. With Coding Covered, done is defined before work starts and a mistake made twice becomes an automatic check.</p>
+      <div class="beside">
+        <p class="intro">Left alone, AI says &ldquo;done&rdquo; when it isn't, fills gaps with plausible guesses and patches symptoms. Checking every line gives back the speed AI brings, and checking nothing ships its mistakes. Jared wrote code by hand for years from 2017, fixing errors line by line, and from 2021 to 2026 was the developer behind a platform that paying customers used every day. That is where the judgment comes from: how the parts of a system depend on each other, when an answer doesn't add up, and which results to make the AI prove. Jared turns what you asked for into instructions the AI reads the way you meant, then uses each build the way your customers will and settles the details your request left open. With Coding Covered, done is defined before work starts and a mistake made twice becomes an automatic check.</p>
+        <aside class="slip" aria-label="Example from a Prove It test">
+          <p class="slip-head">From a test Jared ran in 2026</p>
+          <dl class="trio">
+            <dt>the AI</dt>
+            <dd><s class="claim strike">&ldquo;Done, it works.&rdquo;</s></dd>
+            <dt>actually</dt>
+            <dd>It had not run the code at all.</dd>
+            <dt class="fix">changed</dt>
+            <dd class="fix"><a href="#prove-it">Prove It</a>, a tool Jared built, makes the AI run its work before calling it done. Told to hurry and skip that, the AI still said &ldquo;it works&rdquo; in 8 of 16 tries without Prove It, and in 0 of 16 with it. It was a small test.</dd>
+          </dl>
+        </aside>
+      </div>
       <p class="more"><a href="method.html">How Jared directs the AI, gap by gap</a></p>
       <p class="terms-more"><a href="method.html#skills">The skills, by name</a> &middot; <a href="method.html#log">Seven incidents from real work</a> &middot; <a href="why.html">The long answer</a></p>
     </div>

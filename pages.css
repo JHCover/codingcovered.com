@@ -97,9 +97,9 @@ a:hover { color: var(--red-ink); }
 .nav a:hover { text-decoration-color: var(--red); color: var(--ink); }
 .nav .mail { text-decoration-color: var(--red); }
 .page-rule { border: 0; height: 4px; margin: 0; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
-/* on a wide screen the menu stays in reach down the whole page, as on the home page */
+/* on a wide screen the menu stays in reach down the whole page, as on the home page; not in a low window (a phone on its side) */
 .bar { background: var(--paper); }
-@media (min-width: 761px) {
+@media (min-width: 761px) and (min-height: 500px) {
   .bar { position: sticky; top: 0; z-index: 5; }
   html { scroll-padding-top: 88px; }
 }

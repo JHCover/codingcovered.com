@@ -387,10 +387,6 @@ mark.todo {
 .timeline strong { display: block; }
 #before-ai .more { margin-top: 14px; }
 @media (max-width: 640px) { .timeline li { grid-template-columns: 1fr; gap: 2px; } }
-.shipped { margin: 6px 0 0; padding: 0; list-style: none; max-width: 70ch; }
-.shipped li { padding: 12px 0; border-top: 1px solid var(--rule); font-size: 18px; }
-.shipped li:last-child { border-bottom: 1px solid var(--rule); }
-.shipped strong { display: block; }
 .nolist { margin: 4px 0 0; padding: 0; list-style: none; }
 .nolist li { padding: 9px 0 9px 26px; position: relative; border-bottom: 1px solid var(--rule); font-size: 18px; }
 .nolist li:first-child { border-top: 1px solid var(--rule); }
@@ -728,7 +724,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         <article class="card" aria-labelledby="w-pg">
           <p class="meta">2021 to 2026 &middot; client work</p>
           <h3 id="w-pg">PRINTgenie</h3>
-          <p>A direct-mail marketing platform for real-estate professionals. Jared started on its mobile app in 2021, took on the web app next, then the backend, and then led its move from PHP to Java while customers kept using it. The move was finished, and the old PHP server switched off, in December 2026.</p>
+          <p>A direct-mail marketing platform for real-estate professionals. Jared started on its mobile app in 2021, took on the web app next, then the backend, and then led its move from PHP to Java while customers kept using it. Claude agents did the translating, and every release passed the company's QA team. The move was finished, and the old PHP server switched off, in December 2026.</p>
           <ul class="facts"><li><b>664</b> browser tests on the real frontend</li></ul>
           <p class="go"><a href="work.html#w-pg">More about this work</a></p>
         </article>
@@ -752,22 +748,6 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     </div>
   </section>
 
-  <!-- what Jared has shipped with AI -->
-  <section class="row sec" id="shipped" aria-labelledby="h-shipped">
-    <div class="m">shipped</div>
-    <div class="c">
-      <h2 id="h-shipped">What Jared has shipped with AI</h2>
-      <p class="intro">Jared isn't a specialist in every language and framework. Jared's skill is directing Claude: setting the checks it must pass, judging what it hands back, and keeping up as its models and features change every few weeks. This is what that has produced.</p>
-      <ul class="shipped">
-        <li><strong>A finished backend migration on a live platform.</strong> PRINTgenie's backend moved from PHP to Java endpoint by endpoint while paying customers kept using it. Claude agents did the translating; every release passed the company's QA team, and the old PHP server was switched off in December 2026. <a href="#work">More</a></li>
-        <li><strong>A complete online card game, live.</strong> <a href="https://aquilonia.net">Aquilonia.net</a> plays every card and rule of a 2006 card game in the browser, with a Java server that enforces the rules and a computer opponent, backed by about 4,300 tests.</li>
-        <li><strong>Tools that make AI coding trustworthy.</strong> <a href="#prove-it">Prove It</a>, a public Claude Code plugin that won't let the AI call work done until it has run it, and an AI dev-team engine with about 11,000 automated tests.</li>
-        <li><strong>A year of daily practice.</strong> More than 14,000 instructions given to Claude Code since December 2025, on client work and Jared's own projects.</li>
-        <li><strong>A private course that keeps Jared current.</strong> Jared keeps an ever-growing set of lessons, written with Claude and checked against the original sources, on each new Claude Code feature and model, so client work uses the current way of working, not last year's.</li>
-      </ul>
-    </div>
-  </section>
-
   <!-- before AI -->
   <section class="row sec" id="before-ai" aria-labelledby="h-before-ai">
     <div class="m">before AI</div>
@@ -779,7 +759,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         <li><span class="when">2018&ndash;2019</span><span><strong>First programming job, at Deluxe.</strong> Java and HP BASIC on VMS systems. Online courses alongside it, including Java unit testing with JUnit and Mockito (Udemy certificate, February 2019) and Hibernate and JPA with Spring Boot.</span></li>
         <li><span class="when">2020&ndash;2021</span><span><strong>Nerd Station, sole developer.</strong> A web app for game nights and tournaments, with live displays and Stripe subscriptions, on MongoDB, Express, React and Node.js. 914 commits, all written by hand.</span></li>
         <li><span class="when">2021&ndash;2026</span><span><strong>PRINTgenie, a platform that paying customers used every day.</strong> The mobile app first, then the web app, then the backend. About 1,260 of Jared's 5,364 commits there came before chat AI tools existed.</span></li>
-        <li><span class="when">now</span><span><strong>Directing AI on real work.</strong> The same platform's backend moved to Java with Claude agents, plus the projects above. The judgment from the years before is what makes the AI's work safe to ship.</span></li>
+        <li><span class="when">now</span><span><strong>Directing AI on real work.</strong> The same platform's backend moved to Java with Claude agents, plus the projects above. The judgment from the years before is what makes the AI's work safe to ship. Jared also keeps a private set of lessons on each new Claude Code feature and model, written with Claude and checked against the original sources, so client work uses the current way of working.</span></li>
       </ol>
       <p class="more"><a href="record.html">Jared's full record, with numbers</a></p>
     </div>

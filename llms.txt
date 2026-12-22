@@ -61,7 +61,7 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - Fix a bug or finish a feature in an existing app, whether an AI tool built it or a person did: the cause found and fixed, with an automatic test that catches the problem if it comes back.
 - A review of an AI-built app (built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It is a review of the common risks, and it is not a certified security audit. It needs read-only access to the code and one test account; Jared doesn't ask for passwords, live payment keys or customers' data. The report opens with a verdict, repair or rebuild.
 - Fix and finish an app (it starts with a review, then the findings are fixed stage by stage, each at its own fixed price), or build the first working version of an idea.
-- Looking after a live app by the hour, for as long as needed: upgrades, store releases, crash fixes and small features. Jared looked after one client's platform from 2021 to 2026.
+- Looking after a live app by the hour, for as long as needed, whoever built it: upgrades, store releases, crash fixes and small features. Jared looks at the app first and quotes the hourly rate; a bigger change gets its own fixed price. Jared looked after one client's platform from 2021 to 2026.
 - Contract development by the hour: Jared directs AI agents in the team's repository and process, tests the result, and answers for it.
 - Specific jobs done before: Expo app upgrades, end-to-end tests for a web app, connecting Claude to a product with an MCP server, legacy migration plans, and setting up a team's AI coding so it can be trusted.
 

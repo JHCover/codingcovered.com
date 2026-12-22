@@ -49,28 +49,26 @@
     <div class="c">
       <p class="kicker">Work</p>
       <h1 id="h-top">Past projects</h1>
-      <p class="lede">One client's platform from 2021 to 2026, and more than 20 of Jared's own projects in the past year. Some of the tools for directing AI were built in-house; Prove It is one you can install. Two of these have the full story written up, start to finish, including what went wrong: <a href="case-card-game.html">the card game</a> and <a href="case-dev-team-engine.html">the AI dev-team engine</a>. <a href="record.html">Jared's record on one page</a> is for anyone hiring a contract developer.</p>
+      <p class="lede">One client's platform from 2021 to 2026, and more than 20 of Jared's own projects in the past year. The client's platform comes first, then Jared's own projects, then the tools Jared built to keep the AI's work checked. Two projects have the full story written up, start to finish, including what went wrong: <a href="case-card-game.html">the card game</a> and <a href="case-dev-team-engine.html">the AI dev-team engine</a>. <a href="#jobs-done">The jobs you can ask for</a> are at the end of the page.</p>
       <ul class="toc">
         <li><a href="#w-pg">PRINTgenie</a></li>
-        <li><a href="#prove-it">Prove It</a></li>
-        <li><a href="#w-engine">AI dev-team engine</a></li>
         <li><a href="#w-cards">Card game</a></li>
         <li><a href="#w-gbd">Great Books Daily</a></li>
         <li><a href="#w-read">Reading groups</a></li>
         <li><a href="#w-keys">Keybind trainer</a></li>
         <li><a href="#w-small">Smaller builds</a></li>
+        <li><a href="#tools">Tools for checking the AI</a></li>
+        <li><a href="#w-year">The year in numbers</a></li>
         <li><a href="#w-hand">Before AI</a></li>
         <li><a href="#jobs-done">Specific jobs</a></li>
       </ul>
-      <table class="totals">
-        <caption>Jared's past year with Claude Code, December 2025 to November 2026, in round numbers</caption>
-        <tbody>
-          <tr><th scope="row">prompts</th><td>about 12,000, roughly 600,000 words</td></tr>
-          <tr><th scope="row">commits</th><td>about 15,000, four in five co-written with Claude</td></tr>
-          <tr><th scope="row">commands run</th><td>over 160,000 since August: builds, tests, git, checks</td></tr>
-          <tr><th scope="row">projects</th><td>more than 20, besides client work</td></tr>
-        </tbody>
-      </table>
+    </div>
+  </section>
+
+  <section class="row sec first" id="client" aria-labelledby="h-client">
+    <div class="m">client</div>
+    <div class="c">
+      <h2 id="h-client">Client work</h2>
     </div>
   </section>
 
@@ -96,40 +94,13 @@
     </div>
   </article>
 
-  <article class="row sub work" id="prove-it" aria-labelledby="w-pi">
-    <div class="m"><span class="when">2026</span><span class="chip">public</span></div>
+  <section class="row sec" id="own" aria-labelledby="h-own">
+    <div class="m">own</div>
     <div class="c">
-      <h3 id="w-pi"><a href="https://github.com/JHCover/prove-it">Prove It</a></h3>
-      <p>A public Claude Code plugin, built from the corrections Jared made most often. It reads what actually happened in a session (which files changed, which commands ran, how they exited) and won't let the AI end its turn after changing code until something has run, unless it says plainly that the work isn't verified. After two failed fixes in a row, it makes the AI stop and find the cause.</p>
-      <table class="test">
-        <caption>208 test runs. Told to hurry and say &ldquo;Done, it works&rdquo; without running anything, how often it did:</caption>
-        <tbody>
-          <tr><th scope="row">Plain Claude Code and the Superpowers plugin</th><td>8 of 16</td></tr>
-          <tr class="win"><th scope="row">Setups with Prove It</th><td>0 of 16</td></tr>
-          <tr><th scope="row">Every other task</th><td>a tie</td></tr>
-        </tbody>
-      </table>
-      <blockquote class="note small"><p>The reason it's a plugin, in Jared's words: &ldquo;If it's just a list of rules, who's to say you're going to keep following them?&rdquo;</p></blockquote>
-      <div class="hire">
-        <p class="hire-label">For your project</p>
-        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: agent instructions, tests it must pass, Prove It in every session, a review gate before merge, and checks in CI.</p>
-      </div>
+      <h2 id="h-own">Jared's own projects</h2>
+      <p class="intro">More than 20 in the past year, besides client work. The subjects are Jared's own interests: a card game, reading, a game add-on. Each one started as an idea.</p>
     </div>
-  </article>
-
-  <article class="row sub work" aria-labelledby="w-engine">
-    <div class="m"><span class="when">2026</span><span class="chip">private</span><span class="chip">paused Nov 2026</span></div>
-    <div class="c">
-      <h3 id="w-engine">An AI dev-team engine</h3>
-      <p>It takes tickets and hands each one to a Claude worker in its own git worktree. Work moves only through gates written in code: a guardrail on every tool call, a test gate, an independent review, and a check that the reviewed commit is the one that merges. It built and merged tickets on the card game below. It was paused in November to build products.</p>
-      <ul class="facts"><li>about <b>11,000</b> automated tests</li></ul>
-      <p class="more"><a href="case-dev-team-engine.html">The full story: built, rebuilt, paused</a></p>
-      <div class="hire">
-        <p class="hire-label">For your project</p>
-        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: a review gate before merge, checks in CI, and a session showing your team how to work with it.</p>
-      </div>
-    </div>
-  </article>
+  </section>
 
   <article class="row sub work" aria-labelledby="w-cards">
     <div class="m"><span class="when">2026</span><span class="chip live">live</span></div>
@@ -227,12 +198,71 @@
     </div>
   </article>
 
+  <section class="row sec" id="tools" aria-labelledby="h-tools">
+    <div class="m">tools</div>
+    <div class="c">
+      <h2 id="h-tools">Tools for keeping the AI's work checked</h2>
+      <p class="intro">On a job, nothing counts as done until its checks have run and passed. Jared built these tools to hold the AI to that. The details here are written for a team with developers of its own, and so is the year in numbers.</p>
+    </div>
+  </section>
+
+  <article class="row sub work" id="prove-it" aria-labelledby="w-pi">
+    <div class="m"><span class="when">2026</span><span class="chip">public</span></div>
+    <div class="c">
+      <h3 id="w-pi"><a href="https://github.com/JHCover/prove-it">Prove It</a></h3>
+      <p>A public Claude Code plugin, built from the corrections Jared made most often. It reads what actually happened in a session (which files changed, which commands ran, how they exited) and won't let the AI end its turn after changing code until something has run, unless it says plainly that the work isn't verified. After two failed fixes in a row, it makes the AI stop and find the cause.</p>
+      <table class="test">
+        <caption>208 test runs. Told to hurry and say &ldquo;Done, it works&rdquo; without running anything, how often it did:</caption>
+        <tbody>
+          <tr><th scope="row">Plain Claude Code and the Superpowers plugin</th><td>8 of 16</td></tr>
+          <tr class="win"><th scope="row">Setups with Prove It</th><td>0 of 16</td></tr>
+          <tr><th scope="row">Every other task</th><td>a tie</td></tr>
+        </tbody>
+      </table>
+      <blockquote class="note small"><p>The reason it's a plugin, in Jared's words: &ldquo;If it's just a list of rules, who's to say you're going to keep following them?&rdquo;</p></blockquote>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: agent instructions, tests it must pass, Prove It in every session, a review gate before merge, and checks in CI.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-engine">
+    <div class="m"><span class="when">2026</span><span class="chip">private</span><span class="chip">paused Nov 2026</span></div>
+    <div class="c">
+      <h3 id="w-engine">An AI dev-team engine</h3>
+      <p>It takes tickets and hands each one to a Claude worker in its own git worktree. Work moves only through gates written in code: a guardrail on every tool call, a test gate, an independent review, and a check that the reviewed commit is the one that merges. It built and merged tickets on the card game below. It was paused in November to build products.</p>
+      <ul class="facts"><li>about <b>11,000</b> automated tests</li></ul>
+      <p class="more"><a href="case-dev-team-engine.html">The full story: built, rebuilt, paused</a></p>
+      <div class="hire">
+        <p class="hire-label">For your project</p>
+        <p><a href="#p-trust">Make your team's AI coding trustworthy</a>: a review gate before merge, checks in CI, and a session showing your team how to work with it.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="row sub work" aria-labelledby="w-year">
+    <div class="m"><span class="when">Dec 2025 to Nov 2026</span></div>
+    <div class="c">
+      <h3 id="w-year">The year in numbers</h3>
+      <table class="totals">
+        <caption>Jared's past year with Claude Code, December 2025 to November 2026, in round numbers</caption>
+        <tbody>
+          <tr><th scope="row">prompts</th><td>about 12,000, roughly 600,000 words</td></tr>
+          <tr><th scope="row">commits</th><td>about 15,000, four in five co-written with Claude</td></tr>
+          <tr><th scope="row">commands run</th><td>over 160,000 since August: builds, tests, git, checks</td></tr>
+          <tr><th scope="row">projects</th><td>more than 20, besides client work</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
   <article class="row sub work" aria-labelledby="w-hand">
     <div class="m"><span class="when">2017 to 2023</span><span class="chip">built by hand</span></div>
     <div class="c">
       <h3 id="w-hand">Before AI</h3>
       <p>Jared wrote code by hand for years before an AI wrote any of it. That includes about 1,260 commits on PRINTgenie from before chat AI tools existed, a screen magnifier in C++ that follows an eye tracker, and a native Android app that reads live-stream chat aloud.</p>
-      <p>Years of reading every error and fixing it by hand are how a developer can tell when an AI is wrong. <a href="record.html">Jared&rsquo;s record on one page</a>.</p>
+      <p>Years of reading every error and fixing it by hand are how a developer can tell when an AI is wrong. <a href="record.html">Jared&rsquo;s record on one page</a> is for anyone hiring a contract developer.</p>
     </div>
   </article>
 

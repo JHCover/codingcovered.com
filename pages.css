@@ -318,6 +318,11 @@ mark.todo {
 .hire .hire-label { font: 400 14px/1.4 var(--mono); color: var(--red-ink); margin-bottom: 4px; }
 .hire a { color: var(--ink); font-weight: 700; }
 .small-builds .hire { margin-top: 10px; padding-top: 8px; }
+/* the developer's account of an entry opens on a click, so that an owner passes one line */
+.hire.dev { padding-top: 4px; }
+.hire.dev summary { cursor: pointer; padding: 8px 0; margin: 0; width: fit-content; }
+.hire.dev summary:hover { color: var(--ink); }
+.hire.dev[open] summary { margin-bottom: 2px; }
 
 /* ---------- jobs ---------- */
 .jobs { width: 100%; border-collapse: collapse; margin-top: 26px; }

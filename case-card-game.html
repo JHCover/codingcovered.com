@@ -45,7 +45,7 @@
         <div><dt>what it is</dt><dd>A two-player online card game in the browser: accounts, deck building, eight starter decks, rated matches, a computer opponent and a guided first game.</dd></div>
         <div><dt>my part</dt><dd>Sole developer. I supplied the rules as they play on a real table, decided what to build, and judged the result by playing it.</dd></div>
         <div><dt>where it stands</dt><dd>Play it at <a href="https://aquilonia.net">Aquilonia.net</a>.</dd></div>
-        <div><dt>size</dt><dd>4,565 commits, 4,232 of them co-written with Claude. About 4,300 tests. 196 cards in the set.</dd></div>
+        <div><dt>size</dt><dd>6,274 commits, 5,762 of them co-written with Claude. About 4,300 tests. 196 cards in the set.</dd></div>
         <div><dt>the hard part</dt><dd>Getting an AI that has never seen the game played to follow rules that live in a rulebook, a designer's FAQ and my memory of the table.</dd></div>
       </dl>
       <ul class="toc">
@@ -250,9 +250,9 @@
     <div class="c">
       <h2 id="h-checks">What checks the game today</h2>
       <ul>
-        <li><strong>Server tests:</strong> 1,226, including the rulebook's own worked fights.</li>
-        <li><strong>Client tests:</strong> 2,522 test definitions.</li>
-        <li><strong>Browser tests:</strong> 599, driving the real game through Playwright.</li>
+        <li><strong>Server tests:</strong> 1,857, including the rulebook's own worked fights.</li>
+        <li><strong>Client tests:</strong> 1,928 test definitions.</li>
+        <li><strong>Browser tests:</strong> 486, driving the real game through Playwright.</li>
         <li><strong>The laws of the table,</strong> checked on every frame of those browser tests.</li>
         <li><strong>The card exam:</strong> 1,090 situations graded against the printed cards.</li>
         <li><strong>Seeded games</strong> that can be replayed exactly.</li>
@@ -308,11 +308,11 @@
       <table class="counted">
         <thead><tr><th>number</th><th>what it is</th><th>how it was counted</th></tr></thead>
         <tbody>
-          <tr><td>4,565</td><td>commits, 12 March to 3 December 2026</td><td>git rev-list --count HEAD</td></tr>
-          <tr><td>4,232</td><td>of those carry Claude's co-author line</td><td>git log, searching commit messages</td></tr>
-          <tr><td>1,226</td><td>server tests</td><td>test markers in the server's test files</td></tr>
-          <tr><td>2,522</td><td>client test definitions</td><td>test definitions in the client's source. A table of cases counts once</td></tr>
-          <tr><td>599</td><td>browser test definitions</td><td>test definitions in the browser-test files</td></tr>
+          <tr><td>6,274</td><td>commits, 12 March to 20 December 2026</td><td>git rev-list --count HEAD</td></tr>
+          <tr><td>5,762</td><td>of those carry Claude's co-author line</td><td>git log, searching commit messages</td></tr>
+          <tr><td>1,857</td><td>server tests</td><td>test markers in the server's test files, 20 December 2026</td></tr>
+          <tr><td>1,928</td><td>client test definitions</td><td>test definitions in the client's source, the same day. A table of cases counts once</td></tr>
+          <tr><td>486</td><td>browser test definitions</td><td>test definitions in the browser-test files, the same day. In December, tests of screens that had been redesigned were retired, and rules once checked through the browser moved to server tests</td></tr>
           <tr><td>1,090</td><td>card situations graded, all passing</td><td>the exam's own record, 1 December 2026</td></tr>
           <tr><td>461 to 0</td><td>cards appearing from nowhere, 28 September to 1 October</td><td>the law checker's counts over the browser tests</td></tr>
           <tr><td>72</td><td>numbered lessons</td><td>headings in the lessons file</td></tr>

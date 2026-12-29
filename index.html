@@ -566,10 +566,26 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
    the other links wrap under the name: wider, Contact would lie across them, and narrower, across the name. */
 @media (min-width: 312px) and (max-width: 560px) {
   .bar .top { position: relative; }
-  .bar .nav .mail { position: absolute; right: var(--side); top: 16px; }
+  .bar .nav .mail { position: absolute; right: var(--side); top: 16px; font-size: 15px; }
+  .bar .nav { gap: 0 11px; font-size: 13.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+/* ---------- how we work: the seven steps, and the departments ---------- */
+.path { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); counter-reset: path; border-top: 3px solid var(--red); max-width: 900px; }
+.path li { counter-increment: path; padding: 12px 10px 0 0; font-size: 16.5px; line-height: 1.35; color: var(--ink-2); }
+.path li::before { content: counter(path); display: block; font: 700 22px/1.2 var(--mono); color: var(--red-ink); }
+.path a { display: inline-block; padding: 3px 0; font-weight: 800; font-size: 18px; color: var(--ink); }
+.path.said a { display: block; }
+@media (max-width: 1080px) {
+  .path { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 12px; }
+}
+@media (max-width: 760px) {
+  .path { grid-template-columns: minmax(0, 1fr); row-gap: 0; border-top-width: 2px; }
+  .path li { display: grid; grid-template-columns: 30px minmax(0, 1fr); padding: 9px 0; border-bottom: 1px solid var(--rule); }
+  .path li::before { grid-row: 1 / span 2; }
+  .path a { padding: 0; }
 }
 .card.feature { grid-column: 1 / -1; }
 .card > img, .card video { display: block; width: 100%; height: auto; margin: 6px 0 12px; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
@@ -699,6 +715,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   <nav class="nav" aria-label="Sections">
     <a href="#jobs">Jobs</a>
     <a href="#work">Work</a>
+    <a href="how-we-work.html">How we work</a>
     <a href="#pricing">Pricing</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
@@ -732,7 +749,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <p class="slip-head">the developer</p>
           <div class="who-id">
             <img src="jared-cover.jpg" width="84" height="98" alt="Jared Cover">
-            <p><b>Jared Cover</b> Coding Covered is one developer. Your email goes to Jared.</p>
+            <p><b>Jared Cover</b> Coding Covered is one developer, with AI departments doing the hands-on work. Your email goes to Jared.</p>
           </div>
           <ul class="proof" aria-label="Jared's record in numbers">
             <li><b>Since 2017</b> writing software, by hand for years before AI</li>
@@ -849,6 +866,25 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     </div>
   </section>
 
+  <!-- how we work, in short: the long version is how-we-work.html; change both together -->
+  <section class="row sec" id="how" aria-labelledby="h-how">
+    <div class="m">how we work</div>
+    <div class="c">
+      <h2 id="h-how">What happens to your software here</h2>
+      <p class="intro">Coding Covered is set up like a small software firm. Jared runs it, and AI departments with written jobs and rules do the hands-on work. These are the steps a job goes through.</p>
+      <ol class="path said" aria-label="The seven steps">
+        <li><a href="how-we-work.html#planned">Planned</a> We agree in writing on what done means.</li>
+        <li><a href="how-we-work.html#built">Built</a> AI writes the code, from written instructions.</li>
+        <li><a href="how-we-work.html#tested">Tested</a> &ldquo;It works&rdquo; has to be proven.</li>
+        <li><a href="how-we-work.html#reviewed">Reviewed</a> A second AI checks the first one's work.</li>
+        <li><a href="how-we-work.html#shown">Shown</a> Jared uses it, then you do.</li>
+        <li><a href="how-we-work.html#safe">Kept safe</a> Your accounts and your data are looked after.</li>
+        <li><a href="how-we-work.html#handed-over">Handed over</a> It's yours, and you can run it without us.</li>
+      </ol>
+      <p class="more"><a href="how-we-work.html">How we work, step by step</a></p>
+    </div>
+  </section>
+
   <!-- method, in short -->
   <section class="row sec" id="method" aria-labelledby="h-method">
     <div class="m">method</div>
@@ -900,7 +936,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           </div>
         </details>
       </div>
-      <p class="more"><a href="method.html">How Jared directs the AI, gap by gap</a></p>
+      <p class="more"><a href="method.html">What AI gets wrong, and what we do about it</a></p>
       <p class="terms-more"><a href="method.html#skills">The skills, by name</a> &middot; <a href="method.html#log">Seven incidents from real work</a> &middot; <a href="why.html">The long answer</a></p>
     </div>
   </section>

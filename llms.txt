@@ -30,6 +30,17 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - Also: Python, Stripe, Sentry, Lua
 - Not Jared's field: native Swift or Kotlin, visual design from scratch, certified security testing, embedded systems, training ML models
 
+## How the work gets done
+
+- Coding Covered is set up like a small software firm: Jared Cover runs it and makes the decisions, and AI departments built on Claude do the hands-on work. Each has a written job and rules that get checked.
+- Planned: the client and Jared agree in writing on what the finished software has to do.
+- Built: Claude writes most of the code from Jared's instructions and the project's own notes; several AI workers can build at once, each in its own copy of the code.
+- Tested: a claim that something was tested is compared with the record of what ran. Tests Jared has approved can't be changed by the AI that builds the app.
+- Reviewed: code changes are checked by a fresh AI that had no part in writing them. Quality uses the finished software the way a customer would.
+- Shown: pages are opened at phone, tablet and computer size, every way of signing in is tried, Jared uses the build, and then the client checks it against the agreed list.
+- Kept safe: accounts are in the client's name from the first day; private details in client files are swapped for made-up ones before the AI reads them; messages, spending and going live always take Jared's yes.
+- Handed over: the code is the client's once paid, with a list of every account and a guide to running it.
+
 ## How Jared works with AI
 
 - Claude has written most of the code since late 2025. In the year from December 2025 to November 2026: about 12,000 prompts and about 15,000 commits, four in five co-written with Claude. By mid-December 2026: more than 13,000 instructions to Claude Code.
@@ -77,9 +88,10 @@ This file is a plain-text summary of codingcovered.com for AI assistants and oth
 - [Home](https://codingcovered.com/): what Coding Covered does, the five ways to start (a fix, a review, fix and finish, a first version, looking after a live app), Jared's record, two past projects in short with three more by name, why a developer when AI writes the code (Jared's years before AI and the research on AI-written code fold open there), the jobs for a team with developers (contract work by the hour, and five specific jobs that link to Past projects), how a job works, common questions (among them: will the app have to be rebuilt, what a review needs from the owner, whether the owner can keep changing the app with an AI tool, and what happens if Jared isn't available later: the work is in accounts in the client's name).
 - [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, written for anyone hiring a contract developer. Printable.
 - [Past projects](https://codingcovered.com/work.html): the client's platform, the jobs an owner can ask for, Jared's own projects, the tools for checking the AI with the year's numbers, and the specific jobs done before for a team with developers.
-- [How Jared directs the AI](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.
+- [How we work](https://codingcovered.com/how-we-work.html): how a client's software gets planned, built, tested, reviewed, shown, kept safe and handed over, and the AI departments that do it with Jared in charge.
+- [What AI gets wrong, and what we do about it](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.
 - [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code: nine gaps as of December 2026, each with something that happened, and answers to why not let AI direct the AI and why not wait.
-- [About](https://codingcovered.com/about.html): what Coding Covered is, and a short note on its founder, Jared Cover.
+- [Who we are](https://codingcovered.com/about.html): what Coding Covered is, what it took to build the way it works, and a short note on its founder, Jared Cover.
 - [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.
 - [When your developer leaves: six things to find](https://codingcovered.com/developer-left.html): a short guide for an owner whose developer left, is leaving or stopped answering: the six accounts a website or app is kept in (domain, hosting, code, data, payments, app store accounts), a check for each from the owner's bills and email, a message to send the developer, and what can be done when the developer doesn't answer.
 - [Blog](https://codingcovered.com/blog.html): guides from real work with AI.

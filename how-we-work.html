@@ -21,10 +21,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
 </head>
-<body>
+<body class="pg">
 <!--
   Every part below stands alone, between "part" and "/part". To update one, change the words between its two marks,
   then the date in the last part. The codes (P1, B2 ...) are the lines in the list of claims that show each sentence is true.
@@ -33,12 +33,12 @@
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="index.html">Coding Covered</a>
   <nav class="nav" aria-label="Site">
     <a href="what-we-build.html">Offers</a>
     <a href="work.html">Work</a>
     <a href="how-we-work.html" aria-current="page">How we work</a>
-    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#offers">Prices</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
     <a class="mail" href="index.html#contact">Contact</a>
@@ -51,11 +51,10 @@
 
   <!-- part: opening | claims O1 O2 -->
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m"><a class="back" href="index.html">&larr; home</a></div>
-    <div class="c">
-      <h1 id="h-top">How we work</h1>
-      <p class="lede">Coding Covered is set up like a small software firm. Jared Cover runs it and makes the decisions. The departments are AI workers built on Claude, each with a written job and rules that get checked. Here's what happens to your software on its way through.</p>
-      <ol class="path" aria-label="The seven steps">
+    <div class="in say"><div><h1 id="h-top">How we work</h1></div>
+      <div><p class="lede">Coding Covered is set up like a small software firm. Jared Cover runs it and makes the decisions. The departments are AI workers built on Claude, each with a written job and rules that get checked. Here's what happens to your software on its way through.</p></div></div>
+    <div class="wall"><div class="in">
+<ol class="path" aria-label="The seven steps">
         <li><a href="#planned">Planned</a></li>
         <li><a href="#built">Built</a></li>
         <li><a href="#tested">Tested</a></li>
@@ -64,7 +63,7 @@
         <li><a href="#safe">Kept safe</a></li>
         <li><a href="#handed-over">Handed over</a></li>
       </ol>
-    </div>
+    </div></div>
   </section>
   <!-- /part -->
 
@@ -73,8 +72,8 @@
     <div class="m"><span class="when">1 planned</span><span class="ctx">you, Jared</span></div>
     <div class="c">
       <h2 id="s-planned">We agree on what done means</h2>
-      <p>You tell us what's going wrong, or what you want built. Jared asks questions until it's clear, then sends a written quote with the price, the timeline and a list of what the finished software has to do.</p>
-      <p>We build to that list. At the end, you check the work against it.</p>
+      <p>We work in writing. You tell us what's going wrong, or what you want built. Jared asks questions until it's clear, then sends a written quote with the price, the timeline and a list of what the finished software has to do.</p>
+      <p>We build to that list. At the end, you check the work against it. Every answer, price and change along the way is written down where you can look it up. When a job is big, we offer a call before the price.</p>
     </div>
   </article>
   <!-- /part -->
@@ -108,6 +107,7 @@
       <h2 id="s-reviewed">A second AI checks the first one's work</h2>
       <p>Code changes go to a fresh AI that had no part in writing them. It compares the change with what was asked for, and the job can't be closed until it passes. Only tiny wording fixes skip this.</p>
       <p>Quality has a different job. It uses the finished software the way a customer would, and writes down whatever breaks or confuses it.</p>
+      <figure class="shot"><span class="flat"><img src="img/migration-review-dashboard.jpg" width="1400" height="680" alt="The migration review dashboard: 124 of 150 endpoints verified, three workers running, and the PHP and Java responses to the same request shown side by side and matching"></span><figcaption class="cap">The review screen Jared built for the move: the state of each part, and the old and the new system&rsquo;s answers to the same request side by side. Names and data are blurred.</figcaption></figure>
     </div>
   </article>
   <!-- /part -->
@@ -147,14 +147,13 @@
     <div class="c">
       <h2 id="s-handed">It's yours, and you can run it without us</h2>
       <p>Once the balance is paid, the code is yours. It's already in your accounts, with its tests. You also get a list of every account it uses and a guide to running it. Then our access comes out and the keys we worked with are replaced.</p>
-      <p>If you'd like us to stay on, we also <a href="index.html#p-upkeep">look after live apps</a> by the hour.</p>
+      <p>If you'd like us to stay on, we also <a href="index.html#p-upkeep">look after live apps</a> by the month.</p>
     </div>
   </article>
   <!-- /part -->
 
   <!-- part: departments | claims D1 D2 D3 D4 -->
   <section class="row sec" id="departments" aria-labelledby="h-dept">
-    <div class="m">who does it</div>
     <div class="c">
       <h2 id="h-dept">The departments on your job</h2>
       <p class="intro">The departments are all AI. Each one's job is written down, along with where it stops and what it has to bring to Jared.</p>
@@ -182,16 +181,20 @@
 
   <!-- part: kept current | claims C1 C2 | change the date here each time the page is checked -->
   <section class="row sec" id="current" aria-labelledby="h-current">
-    <div class="m">up to date</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-current">How this stays current</h2>
+      <div class="body">
       <p>AI changes every few months, so the way we work does too. When the same mistake shows up twice, it becomes an automatic check. When a new tool or model comes out, what we learn about it goes into our own set of lessons, checked against the original sources.</p>
       <p class="count">This page was last checked against the way we really work on <time datetime="2026-12-29">December 29, 2026</time>.</p>
-      <div class="next">
-        <p class="next-mail"><a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a><span>A paragraph about the app or the idea is enough to start. Send it to jared@codingcovered.com.</span></p><p><a href="method.html">What AI gets wrong, and what we do about it</a> &middot; <a href="about.html">Who we are</a> &middot; <a href="what-we-build.html">What we build, and what it starts at</a></p>
       </div>
     </div>
   </section>
+
+  <section class="row sec contact" aria-label="Contact"><div class="c">
+      <div class="next">
+        <p class="next-mail"><a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a><span>A paragraph about the app or the idea is enough to start. Send it to jared@codingcovered.com.</span></p><p><a href="method.html">What AI gets wrong, and what we do about it</a> &middot; <a href="about.html">Who we are</a> &middot; <a href="what-we-build.html">What we build, and what it costs</a></p>
+      </div>
+  </div></section>
   <!-- /part -->
 
 </main>
@@ -199,7 +202,7 @@
 <footer class="foot">
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
-    <span>Fixed-price or hourly contract work.</span>
+    <span>One price in writing before work starts.</span>
     <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>

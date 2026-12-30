@@ -21,337 +21,38 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --paper: #f2f4f7;
-  --paper-2: #e6eaf0;
-  --ink: #0f1729;
-  --text: #1e283b;
-  --muted: #566074;
-  --rule: #cbd2dd;
-  --rule-strong: #8e98ab;
-  --pencil: #2346c4;
-  --pencil-wash: #d2dff8;
-  --todo-bg: #ffe14d;
-  --todo-ink: #241d00;
-  --todo-line: #8a7300;
-  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --sans: "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
-  --measure: 37rem;
-  --note-gap: 2.75rem;
-  --note-w: 13rem;
-  --toc-w: 11.5rem;
-  --toc-gap: 3.5rem;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0d121c;
-    --paper-2: #161d2a;
-    --ink: #f0f3f8;
-    --text: #d2d9e5;
-    --muted: #98a2b5;
-    --rule: #283143;
-    --rule-strong: #4c576d;
-    --pencil: #93b0ff;
-    --pencil-wash: #223260;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --paper: #0d121c;
-  --paper-2: #161d2a;
-  --ink: #f0f3f8;
-  --text: #d2d9e5;
-  --muted: #98a2b5;
-  --rule: #283143;
-  --rule-strong: #4c576d;
-  --pencil: #93b0ff;
-  --pencil-wash: #223260;
-  color-scheme: dark;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--text);
-  font-family: var(--serif);
-  font-size: 1.0625rem;
-  line-height: 1.62;
-  font-optical-sizing: auto;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-}
-@media (min-width: 600px) { body { font-size: 1.1875rem; } }
-img { max-width: 100%; height: auto; display: block; }
-p { margin: 0 0 1.05em; }
-a { color: var(--pencil); text-decoration-thickness: 1px; text-underline-offset: .2em; }
-a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid var(--pencil); outline-offset: 3px; border-radius: 2px; }
-strong { font-weight: 620; color: var(--ink); }
-
-.skip {
-  position: absolute; left: 16px; top: -120px; z-index: 10;
-  background: var(--ink); color: var(--paper); padding: .55rem .9rem;
-  font-family: var(--sans); font-size: .9rem; text-decoration: none;
-}
-.skip:focus { top: 12px; }
-
-/* ---------- frame ---------- */
-.wrap { margin: 0 auto; padding: 0 16px; max-width: calc(var(--measure) + 32px); }
-@media (min-width: 600px) { .wrap { padding: 0 2.5rem; max-width: calc(var(--measure) + 5rem); } }
-@media (min-width: 960px) { .wrap { max-width: calc(var(--measure) + var(--note-gap) + var(--note-w) + 5rem); } }
-@media (min-width: 1200px) { .wrap { max-width: calc(var(--toc-w) + var(--toc-gap) + var(--measure) + var(--note-gap) + var(--note-w) + 5rem); } }
-
-.masthead {
-  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
-  gap: .4rem 1.5rem; padding: 1.3rem 0 1.1rem; border-bottom: 1px solid var(--rule);
-  font-family: var(--sans);
-}
-.brand {
-  color: var(--ink); text-decoration: none; font-weight: 650;
-  font-size: .76rem; letter-spacing: .14em; text-transform: uppercase;
-}
-.brand span { color: var(--pencil); padding: 0 .3em; }
-.topnav { display: flex; flex-wrap: wrap; gap: .2rem 1.05rem; font-size: .85rem; }
-.topnav a { color: var(--muted); text-decoration: none; padding: .35rem 0; margin: -.35rem 0; }
-.topnav a:hover { color: var(--pencil); text-decoration: underline; }
-
-/* ---------- hero ---------- */
-.hero { padding: 2.75rem 0 2.25rem; border-bottom: 1px solid var(--rule); }
-@media (min-width: 960px) { .hero { padding: 5rem 0 3.25rem; } }
-.kicker {
-  font-family: var(--sans); font-size: .74rem; font-weight: 650;
-  letter-spacing: .16em; text-transform: uppercase; color: var(--pencil); margin: 0 0 1.1rem;
-}
-h1 {
-  font-family: var(--serif); font-weight: 320;
-  font-size: clamp(2.6rem, 1.25rem + 5.4vw, 5.75rem);
-  line-height: .99; letter-spacing: -.03em; color: var(--ink);
-  margin: 0; max-width: 15ch; text-wrap: balance;
-}
-h1 em { font-style: italic; font-weight: 300; letter-spacing: -.035em; }
-.dek {
-  font-size: clamp(1.2rem, 1.02rem + .7vw, 1.5rem); line-height: 1.45; color: var(--text);
-  max-width: 34em; margin: 1.6rem 0 0;
-}
-@media (min-width: 960px) { .dek { margin-top: 2.25rem; } }
-.byline {
-  display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; margin: 1.75rem 0 0;
-  font-family: var(--sans); font-size: .84rem; line-height: 1.45; color: var(--muted);
-}
-.byline b { color: var(--ink); font-weight: 600; }
-
-/* ---------- body layout ---------- */
-@media (min-width: 1200px) {
-  .layout { display: grid; grid-template-columns: var(--toc-w) minmax(0, 1fr); column-gap: var(--toc-gap); }
-}
-
-/* contents */
-.toc { font-family: var(--sans); font-size: .9rem; line-height: 1.35; }
-.toc-label {
-  font-size: .7rem; font-weight: 650; letter-spacing: .16em; text-transform: uppercase;
-  color: var(--muted); margin: 0 0 .5rem;
-}
-.toc ol { list-style: none; margin: 0; padding: 0; }
-.toc a { display: block; padding: .38rem 0; color: var(--muted); text-decoration: none; }
-.toc a:hover { color: var(--ink); text-decoration: underline; }
-.toc a[aria-current] { color: var(--pencil); font-weight: 600; }
-.toc .sub { display: none; }
-.toc-mail { margin: 1.25rem 0 0; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .8rem; color: var(--muted); }
-.toc-mail a { display: inline; padding: 0; color: var(--pencil); text-decoration: underline; overflow-wrap: anywhere; }
-@media (max-width: 1199.98px) {
-  .toc { padding: 1.4rem 0 .4rem; border-bottom: 1px solid var(--rule); }
-  .toc ol { columns: 2 12rem; column-gap: 2rem; }
-  .toc li { break-inside: avoid; }
-  .toc-mail { display: none; }
-}
-@media (min-width: 1200px) {
-  .toc { padding-top: 4.4rem; }
-  .toc-inner {
-    position: sticky; top: 2rem;
-    max-height: calc(100vh - 3rem); overflow-y: auto;
-  }
-  .toc .sub { display: block; margin: .1rem 0 .35rem; }
-  .toc .sub a { padding: .2rem 0 .2rem .85rem; font-size: .8rem; border-left: 1px solid var(--rule); }
-  .toc .sub a[aria-current] { border-left-color: var(--pencil); }
-}
-
-/* article + margin notes */
-.article { max-width: var(--measure); }
-section { display: flow-root; margin-top: 3.75rem; padding-top: 1.6rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
-section:first-child { border-top: 0; padding-top: 0; margin-top: 2.5rem; }
-@media (min-width: 960px) {
-  .article { max-width: none; }
-  section { padding-right: calc(var(--note-gap) + var(--note-w)); margin-top: 4.5rem; }
-  section:first-child { margin-top: 4.4rem; }
-  .note { float: right; clear: right; width: var(--note-w); margin: .3rem calc(-1 * (var(--note-gap) + var(--note-w))) 1.25rem 0; }
-  section .wide { clear: both; margin-right: calc(-1 * (var(--note-gap) + var(--note-w))); }
-}
-
-h2 {
-  font-family: var(--serif); font-weight: 360;
-  font-size: clamp(1.9rem, 1.35rem + 1.8vw, 2.7rem);
-  line-height: 1.08; letter-spacing: -.02em; color: var(--ink); margin: 0 0 1.4rem;
-  text-wrap: balance;
-}
-h3 { font-family: var(--serif); color: var(--ink); }
-
-.lede::first-letter {
-  float: left; font-size: 3.75em; line-height: .8; font-weight: 300;
-  color: var(--pencil); margin: .07em .05em 0 -.02em;
-}
-.hl {
-  background: linear-gradient(transparent 56%, var(--pencil-wash) 56%, var(--pencil-wash) 94%, transparent 94%);
-  -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .06em;
-}
-
-/* small sans notes (ledgers) */
-.note { font-family: var(--sans); font-size: .82rem; line-height: 1.42; color: var(--muted); }
-.note-label { font-size: .68rem; font-weight: 650; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; line-height: 1.4; }
-.ledger dl { margin: 0; }
-.ledger dl div { padding: .5rem 0; border-top: 1px solid var(--rule); }
-.ledger dt { font-family: var(--serif); font-size: 1.55rem; font-weight: 340; line-height: 1.05; color: var(--pencil); letter-spacing: -.01em; font-variant-numeric: lining-nums; }
-.ledger dd { margin: .15rem 0 0; }
-.note-foot { margin: .5rem 0 0; padding-top: .5rem; border-top: 1px solid var(--rule); }
-@media (max-width: 959.98px) {
-  .note { margin: 1.5rem 0; padding: 1rem 0 .25rem; border-top: 1px solid var(--rule-strong); }
-  .ledger dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); column-gap: 1.25rem; }
-  .project { display: flex; flex-direction: column; }
-  .project > .note { order: 2; margin-top: .25rem; }
-}
-
-/* the slips */
-.intro-seven { margin-bottom: .5rem; }
-.slip { margin-top: 3.1rem; scroll-margin-top: 1rem; }
-.slip h3 {
-  font-style: italic; font-weight: 420;
-  font-size: clamp(1.45rem, 1.2rem + .8vw, 1.8rem); line-height: 1.18;
-  letter-spacing: -.012em; margin: 0 0 .65rem; text-wrap: balance;
-}
-.case { margin-top: 1.25rem; padding-top: .95rem; border-top: 1px solid var(--rule); }
-.case > p:not(.note) { font-size: .96em; margin: 0; }
-.runin {
-  font-family: var(--sans); font-size: .68rem; font-weight: 650; letter-spacing: .15em;
-  text-transform: uppercase; color: var(--pencil); margin-right: .55em; white-space: nowrap;
-}
-.exhibit { font-family: var(--sans); }
-.exhibit .fig {
-  display: block; font-family: var(--serif); font-weight: 300; font-size: 2.7rem;
-  line-height: .95; letter-spacing: -.025em; color: var(--pencil); font-variant-numeric: lining-nums;
-  white-space: nowrap;
-}
-.exhibit .cap { display: block; font-size: .8rem; line-height: 1.4; color: var(--muted); margin-top: .45rem; }
-@media (min-width: 960px) {
-  .case { margin-right: calc(-1 * (var(--note-gap) + var(--note-w))); padding-right: calc(var(--note-gap) + var(--note-w)); }
-  .exhibit { margin-top: -.15rem; }
-}
-@media (max-width: 959.98px) {
-  .exhibit { float: none; margin: 0 0 .7rem; padding: 0; border: 0; display: grid; grid-template-columns: auto 1fr; gap: .9rem; align-items: center; }
-  .exhibit .fig { font-size: 2.15rem; }
-  .exhibit .cap { margin: 0; }
-}
-
-/* pull quotes: his words */
-.pull { margin: 3.4rem 0 3.1rem; padding: 0; }
-.pull blockquote { margin: 0; max-width: 44rem; }
-.pull p {
-  font-family: var(--serif); font-style: italic; font-weight: 330;
-  font-size: clamp(1.6rem, 1.1rem + 1.7vw, 2.4rem); line-height: 1.2;
-  letter-spacing: -.014em; color: var(--ink); margin: 0; text-indent: -.42em;
-  text-wrap: pretty;
-}
-.pull p::before { content: "\201C"; color: var(--pencil); }
-.pull p::after { content: "\201D"; color: var(--pencil); }
-.pull figcaption {
-  font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .16em;
-  text-transform: uppercase; color: var(--muted); margin-top: 1rem;
-}
-.pull figcaption::before {
-  content: ""; display: inline-block; width: 2.2rem; height: 1px; background: var(--rule-strong);
-  vertical-align: middle; margin-right: .7rem;
-}
-@media (max-width: 599.98px) { .pull blockquote { padding-left: .45em; } }
-
-/* questions */
-.q { font-size: clamp(1.35rem, 1.15rem + .6vw, 1.6rem); font-weight: 450; line-height: 1.2; letter-spacing: -.01em; margin: 2.4rem 0 .7rem; }
-.q:first-of-type { margin-top: .5rem; }
-
-/* proof */
-.work { font-size: clamp(1.25rem, 1.1rem + .4vw, 1.4rem); font-weight: 540; line-height: 1.25; margin: 2.4rem 0 .55rem; letter-spacing: -.005em; }
-.work .tag { font-family: var(--sans); font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-left: .5rem; white-space: nowrap; vertical-align: .2em; }
-figure { margin: 2.4rem 0; }
-.shot img { border: 1px solid var(--rule); background: var(--paper-2); }
-.cap-text { font-family: var(--sans); font-size: .82rem; line-height: 1.5; color: var(--muted); margin-top: .7rem; max-width: 40rem; }
-.cap-text strong { color: var(--ink); font-weight: 650; }
-mark.todo {
-  display: inline-block; margin-top: .55rem; padding: .3rem .55rem;
-  background: var(--todo-bg); color: var(--todo-ink); border: 1px dashed var(--todo-line);
-  font-family: var(--sans); font-size: .82rem; font-weight: 600; line-height: 1.35;
-}
-
-.onward { font-family: var(--sans); font-weight: 600; font-size: .95rem; margin-top: 1.4rem; }
-
-/* contact */
-.mail-line { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin: 2rem 0 1.5rem; }
-.email {
-  font-family: var(--serif); font-weight: 360; font-size: clamp(1.55rem, .95rem + 2.6vw, 3rem);
-  letter-spacing: -.02em; line-height: 1.1; color: var(--ink);
-  text-decoration-color: var(--pencil); text-decoration-thickness: 2px; text-underline-offset: .14em;
-  overflow-wrap: anywhere;
-}
-.email:hover { color: var(--pencil); text-decoration-thickness: 3px; }
-.copy {
-  font-family: var(--sans); font-size: .74rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase;
-  background: transparent; color: var(--pencil); border: 1px solid currentColor; border-radius: 0;
-  padding: .6rem .95rem; cursor: pointer;
-}
-.copy:hover { background: var(--pencil-wash); }
-.sign { font-family: var(--sans); font-size: .86rem; color: var(--muted); }
-
-.footer {
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
-  margin-top: 5rem; padding: 1.4rem 0 2.6rem; border-top: 1px solid var(--rule);
-  font-family: var(--sans); font-size: .8rem; color: var(--muted);
-}
-.footer a { color: var(--muted); }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
 </head>
-<body id="top">
+<body id="top" class="pg">
 <a class="skip" href="#answer">Skip to the answer</a>
 
-<div class="wrap">
-  <header class="masthead">
-    <a class="brand" href="index.html">Coding Covered<span>·</span>Jared Cover</a>
-    <nav class="topnav" aria-label="Site">
+<div class="bar">
+<header class="top">
+  <a class="brand" href="index.html">Coding Covered</a>
+  <nav class="nav" aria-label="Site">
       <a href="what-we-build.html">Offers</a>
       <a href="work.html">Work</a>
       <a href="how-we-work.html">How we work</a>
-      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#offers">Prices</a>
       <a href="blog.html">Blog</a>
       <a href="about.html">About</a>
-      <a href="#contact">Contact</a>
+      <a class="mail" href="#contact">Contact</a>
     </nav>
-  </header>
+</header>
+</div>
 
-  <header class="hero">
-    <p class="kicker">A fair question</p>
-    <h1>Why hire a developer when <em>AI writes the code?</em></h1>
-    <p class="dek">I’m Jared Cover, and I build software for a living. These days Claude writes most of my code, so I’ve had to answer this one for myself. Here is what a year of building with AI showed me still needs a person.</p>
-    <p class="byline">
+
+<section class="row page-hero">
+<div class="in say"><div><h1>Why hire a developer when <em>AI writes the code?</em></h1><p class="byline">A fair question</p></div><div><p class="lede">I’m Jared Cover, and I build software for a living. These days Claude writes most of my code, so I’ve had to answer this one for myself. Here is what two years of building with AI showed me still needs a person.</p></div></div>
+<div class="wall"><div class="in"><p class="facts-line">
       <span><b>Jared Cover</b> · Coding Covered</span>
       <span>Solo software developer, remote, US</span>
-      <span>Fixed-price or contract work</span>
+      <span>Fixed prices, agreed in writing</span>
       <span>About 8 minutes to read, or skip to <a href="index.html#pricing">pricing</a> and <a href="#contact">contact</a></span>
-    </p>
-  </header>
+    </p></div></div></section>
 
-  <div class="layout">
+  <div class="why-body">
     <nav class="toc" aria-label="Contents">
       <div class="toc-inner">
         <p class="toc-label">Contents</p>
@@ -519,19 +220,20 @@ mark.todo {
         <p>It may get there, and I won’t tell you it can’t. Three things hold in the meantime. Waiting has a cost: whatever the software would have earned or saved while you waited. Each improvement so far has made an hour of my time deliver more, so a budget goes further now than it did a year ago. And the last gap on the list is about responsibility more than skill: a better model still can’t sign an agreement with you or answer for the result.</p>
 
         <h3 class="q">Why not hire the cheapest bid?</h3>
-        <p>There are good developers at every price and in every country. With AI, the hours of typing shrink for all of us, and what’s left to pay for is judgment, communication and accountability. That’s why every job starts with the checks the work has to pass, agreed in writing, whether it’s a fixed price or hourly contract work. You pay for a result you can check against what we agreed.</p>
+        <p>There are good developers at every price and in every country. With AI, the hours of typing shrink for all of us, and what’s left to pay for is judgment, communication and accountability. That’s why every job starts with the checks the work has to pass, agreed in writing. You pay for a result you can check against what we agreed.</p>
       </section>
 
       <section id="built" aria-labelledby="built-h">
         <h2 id="built-h">What I’ve built</h2>
         <p>From 2021 to 2026 I was the developer behind PRINTgenie, a direct-mail marketing platform for real-estate professionals that paying customers used every day. I led its iOS and Android app, and I moved its backend from PHP to Java while customers kept using it. The move was finished in December 2026.</p>
         <p>In the past year I’ve also built more than 20 projects of my own with Claude. One is <a href="https://github.com/JHCover/prove-it">Prove It</a>, a public Claude Code plugin built from my own most frequent corrections: after the AI changes code, it can’t end its turn until something has run. Where I needed a tool that didn’t exist, I built my own.</p>
+        <div class="pair"><figure><a class="frame" href="work.html#w-pg"><img src="img/pg-templates.jpg" width="1264" height="575" alt="PRINTgenie: a gallery of direct mail templates"></a><figcaption>PRINTgenie. Screens Jared built. Sample data; contact details are blurred.</figcaption></figure><figure><a class="frame" href="https://aquilonia.net"><img src="img/card-table.jpg" width="1280" height="614" alt="Aquilonia.net: a card game being played in the browser"></a><figcaption>Aquilonia.net. Jared's own &middot; live</figcaption></figure></div>
         <p class="onward"><a href="work.html">See the work, with numbers and screenshots</a></p>
       </section>
 
       <section id="contact" aria-labelledby="contact-h">
         <h2 id="contact-h">Pricing, and how to start</h2>
-        <p>Projects are a fixed price, agreed in writing before I start; contract work is by the hour at a rate agreed up front. <a href="index.html#pricing">How I price a job</a> is on the home page, along with the <a href="index.html#jobs">jobs I take on</a>.</p>
+        <p>Projects are a fixed price, agreed in writing before I start. <a href="index.html#pricing">How I price a job</a> is on the home page, along with the <a href="index.html#jobs">jobs I take on</a>.</p>
         <p>Email is best. Tell me about the work in a paragraph; that’s enough to start. I’ll ask what I need to know, then reply with a price, a timeline and the checks the work has to pass, all in writing.</p>
         <div class="mail-line">
           <a class="email" href="mailto:jared@codingcovered.com">jared@codingcovered.com</a>
@@ -543,43 +245,11 @@ mark.todo {
     </main>
   </div>
 
-  <footer class="footer">
+<footer class="foot"><div class="foot-in">
     <span>© 2026 Coding Covered · Jared Cover</span>
     <a href="#top">Back to top</a>
-  </footer>
-</div>
+  </div></footer>
 
-<script>
-(function () {
-  var b = document.querySelector('[data-copy]');
-  if (b && navigator.clipboard) {
-    b.hidden = false;
-    b.addEventListener('click', function () {
-      navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
-        b.textContent = 'Copied';
-        setTimeout(function () { b.textContent = 'Copy address'; }, 2000);
-      }, function () {});
-    });
-  }
-  if (!('IntersectionObserver' in window)) return;
-  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
-  var last = links[links.length - 1].getAttribute('href').slice(1);
-  function atBottom() { return innerHeight + scrollY >= document.documentElement.scrollHeight - 4; }
-  function mark(id) {
-    links.forEach(function (l) {
-      if (l.getAttribute('href') === '#' + id) l.setAttribute('aria-current', 'location');
-      else l.removeAttribute('aria-current');
-    });
-  }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) { if (e.isIntersecting) mark(atBottom() ? last : e.target.id); });
-  }, { rootMargin: '-15% 0px -75% 0px' });
-  links.forEach(function (l) {
-    var el = document.getElementById(l.getAttribute('href').slice(1));
-    if (el) io.observe(el);
-  });
-  window.addEventListener('scroll', function () { if (atBottom()) mark(last); }, { passive: true });
-})();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>

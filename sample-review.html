@@ -21,21 +21,21 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
 </head>
-<body>
+<body class="pg">
 <a class="skip" href="#main">Skip to the page</a>
 <p class="sample-flag">Sample report, written for an invented app. No real client or app is described. <span>It shows what you get when Jared Cover reviews an app built with an AI tool. <a href="mailto:jared@codingcovered.com?subject=App%20review">Ask for a review of your app</a></span></p>
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="index.html">Coding Covered</a>
   <nav class="nav" aria-label="Site">
     <a href="what-we-build.html">Offers</a>
     <a href="work.html">Work</a>
     <a href="how-we-work.html">How we work</a>
-    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#offers">Prices</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
     <a class="mail" href="index.html#contact">Contact</a>
@@ -47,30 +47,26 @@
 <main id="main" class="sheet">
 
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m"><a class="back" href="index.html#p-review">&larr; the review offer</a></div>
-    <div class="c">
-      <p class="kicker">App review &middot; sample report</p>
-      <h1 id="h-top">Review of a salon booking app</h1>
-      <p class="lede">The app in this sample: a booking site for a small salon, built by its owner with Lovable on a Supabase database. Customers sign up, pick a time and pay a deposit through Stripe. About 300 customers so far.</p>
-      <dl class="brief">
+    <div class="in say"><a class="back" href="index.html#p-review">&larr; the review offer</a><div><h1 id="h-top">Review of a salon booking app</h1><p class="byline">App review &middot; sample report</p></div>
+      <div><p class="lede">The app in this sample: a booking site for a small salon, built by its owner with Lovable on a Supabase database. Customers sign up, pick a time and pay a deposit through Stripe. About 300 customers so far.</p></div></div>
+    <div class="wall"><div class="in">
+<div class="tally" aria-hidden="true"><i class="h"></i><i class="h"></i><i class="h"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="l"></i><i class="l"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div><dl class="brief">
         <div><dt>verdict</dt><dd><strong>Repair it.</strong> The data is laid out sensibly, so a rebuild isn't needed.</dd></div>
         <div><dt>fix first</dt><dd>Three problems put customer data or money at risk today. Fix those before taking another booking: about two and a half days of work.</dd></div>
         <div><dt>found</dt><dd>3 high, 5 medium, 2 low. 4 things checked and found in good order.</dd></div>
         <div><dt>looked at</dt><dd>All of the code, the database rules, the payment flow, sign-in, and how the app is deployed.</dd></div>
         <div><dt>needed from you</dt><dd>Read-only access to the code and one test account. No passwords and no live keys.</dd></div>
-      </dl>
-      <ul class="toc">
+      </dl><ul class="toc">
         <li><a href="#findings">Findings</a></li>
         <li><a href="#fine">In good order</a></li>
         <li><a href="#plan">Fix plan</a></li>
         <li><a href="#limits">What this review is not</a></li>
         <li><a href="#how">How I do it</a></li>
       </ul>
-    </div>
+    </div></div>
   </section>
 
   <section class="row sec" id="findings" aria-labelledby="h-find">
-    <div class="m">findings</div>
     <div class="c">
       <h2 id="h-find">What I found, worst first</h2>
       <p class="intro">Each finding says what is wrong in plain words, what it could cost, how I checked it, and what the fix is.</p>
@@ -215,37 +211,37 @@
   </article>
 
   <section class="row sec" id="fine" aria-labelledby="h-fine">
-    <div class="m">in good order</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-fine">Checked and found in good order</h2>
+      <div class="body">
       <p class="intro">A review also tells you what you don't need to pay to fix.</p>
       <ul>
         <li><span class="sev ok">ok</span> Card numbers never touch the app. Customers type them on Stripe's own page.</li>
         <li><span class="sev ok">ok</span> Passwords are handled by the sign-in provider. The app never stores one.</li>
         <li><span class="sev ok">ok</span> Every page is served over an encrypted connection.</li>
         <li><span class="sev ok">ok</span> The tables for customers, stylists, services and bookings are laid out sensibly. This is why the verdict is repair.</li>
-      </ul>
+      </ul></div>
     </div>
   </section>
 
   <section class="row sec" id="plan" aria-labelledby="h-plan">
-    <div class="m">fix plan</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-plan">The fix plan</h2>
+      <div class="body">
       <p class="intro">Three stages. Each comes with a fixed price in the real report, and you can stop after any of them.</p>
       <ol class="steps">
         <li><div><strong>Before the next booking: findings 1, 2 and 3.</strong> About two and a half days. Ends with tests that prove a customer can't read another customer's data and can't get a paid booking without paying.</div></li>
         <li><div><strong>Within the month: findings 4 to 8.</strong> About two and a half days. Ends with a practice restore from backup and a test error arriving in your inbox.</div></li>
         <li><div><strong>When you plan to keep changing the app: findings 9 and 10.</strong> About two days. Ends with the five tests running on every change.</div></li>
       </ol>
-      <p>The report is yours to keep and use, whether or not you hire me for the fixes.</p>
+      <p>The report is yours to keep and use, whether or not you hire me for the fixes.</p></div>
     </div>
   </section>
 
   <section class="row sec" id="limits" aria-labelledby="h-limits">
-    <div class="m">limits</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-limits">What this review is not</h2>
+      <div class="body">
       <p>It is one developer's review of the risks that most often hurt small apps built with AI tools. Every real report says so in these words:</p>
       <ul class="nolist">
         <li>A penetration test or a certified security audit.</li>
@@ -253,27 +249,31 @@
         <li>A promise that nothing else is wrong. I report what I looked at and what I found.</li>
         <li>A line-by-line reading of all the code by me. Claude reads all of it against my checklist, and I confirm each finding myself.</li>
         <li>Legal advice about your privacy policy or terms.</li>
-      </ul>
+      </ul></div>
     </div>
   </section>
 
   <section class="row sec" id="how" aria-labelledby="h-how">
-    <div class="m">method</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-how">How I do a review</h2>
+      <div class="body">
       <ol class="steps">
         <li><div><strong>You give read-only access</strong> to the code and one test account. I don't ask for passwords, live payment keys or your customers' data.</div></li>
         <li><div><strong>Claude reads the whole codebase</strong> against my checklist: who can read and change what, where secrets live, how money is confirmed, what happens when two things happen at once, backups, errors and deployment.</div></li>
         <li><div><strong>I check each suspected problem myself.</strong> A finding goes in the report only when I've reproduced it on a test setup or can point to the exact place in the code. Each one says which.</div></li>
         <li><div><strong>You get the written report,</strong> ranked by risk, with a fix plan in stages and a fixed price for each stage.</div></li>
-        <li><div><strong>We go through it together</strong> on a short call, in plain words.</div></li>
+        <li><div><strong>You ask about anything in it,</strong> and I answer in writing, in plain words.</div></li>
       </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="row sec contact" aria-label="Contact"><div class="c">
       <div class="next">
         <p><strong>Want this for your app?</strong> Send a paragraph about it to <a href="mailto:jared@codingcovered.com?subject=App%20review">jared@codingcovered.com</a>.</p>
         <p><a href="index.html#p-review">The review offer</a> &middot; <a href="work.html">Past projects</a></p>
       </div>
-    </div>
-  </section>
+  </div></section>
 
 </main>
 

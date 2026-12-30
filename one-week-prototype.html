@@ -21,42 +21,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
-<style>
-/* only this page */
-.page-hero .hero-body { margin-top: 4px; }
-.page-hero h1 { max-width: 17ch; }
-.agreed { list-style: none; margin: 0; padding: 0; }
-.agreed li { position: relative; padding: 9px 0 9px 30px; border-top: 1px dashed var(--rule-strong); font-size: 17.5px; line-height: 1.4; }
-.agreed li:first-child { border-top: 0; padding-top: 0; }
-.agreed li:first-child::before { top: 4px; }
-.agreed li::before { content: ""; position: absolute; left: 4px; top: 13px; width: 7px; height: 13px; border: solid var(--ok); border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
-.slip-foot { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--rule-strong); font: 400 14px/1.4 var(--mono); color: var(--ink-3); }
-.week { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: 1.1fr 2fr 1fr 1fr 1fr; background: var(--paper-2); border: 1px solid var(--rule); box-shadow: var(--shadow); }
-.week li { padding: 14px 16px 18px; font-size: 17px; line-height: 1.4; color: var(--ink-2); }
-.week li + li { border-left: 1px dashed var(--rule-strong); }
-.week .d { display: block; font: 400 14px/1.4 var(--mono); color: var(--ink-3); }
-.week strong { display: block; margin: 3px 0 5px; font-size: 20px; line-height: 1.2; color: var(--ink); }
-.week .you { background: color-mix(in srgb, var(--red) 9%, transparent); }
-.week .you .d { color: var(--red-ink); }
-.sec { padding-top: 56px; }
-@media (max-width: 900px) {
-  .week { grid-template-columns: minmax(0, 1fr); }
-  .week li { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 0 12px; padding: 12px 16px; }
-  .week li + li { border-left: 0; border-top: 1px dashed var(--rule-strong); }
-  .week .d { grid-row: span 2; padding-top: 3px; }
-  .week strong { margin: 0 0 2px; }
-}
-@media (max-width: 760px) { .sec { padding-top: 42px; } .copy { min-height: 44px; } }
-</style>
 </head>
-<body>
+<body class="pg">
 <a class="skip" href="#main">Skip to the page</a>
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="index.html">Coding Covered</a>
   <nav class="nav" aria-label="On this page">
     <a href="#get">What you get</a>
     <a href="#week">The week</a>
@@ -70,20 +43,13 @@
 <main id="main" class="sheet">
 
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m">for founders</div>
-    <div class="c">
-      <p class="kicker">The one-week prototype</p>
-      <h1 id="h-top">Your web app idea, working in one week</h1>
-      <div class="hero-body">
-        <div>
-          <p class="lede">You've pushed your no-code tool as far as it goes. Show me what you've got, and I'll build a working prototype that your first test users can sign in to and use.</p>
-          <p>I'm Jared Cover, a software developer near Austin, Texas. I build with Claude, Anthropic's AI, and I check the work myself.</p>
-          <div class="actions">
+    <div class="in say"><div><h1 id="h-top">Your web app idea, working in one week</h1><p class="byline">For founders</p></div>
+      <div><p class="lede">You've pushed your no-code tool as far as it goes. Show me what you've got, and I'll build a working prototype that your first test users can sign in to and use.</p><p>I'm Jared Cover, a software developer near Austin, Texas. I build with Claude, Anthropic's AI, and I check the work myself.</p><div class="actions">
             <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20one-week%20prototype">Email me about your app</a>
             <a class="plain" href="#get">See what you get</a>
-          </div>
-        </div>
-        <aside class="slip" aria-label="Example of an agreed list">
+          </div></div></div>
+    <div class="wall"><div class="in two even">
+<aside class="slip" aria-label="Example of an agreed list">
           <p class="slip-head">example list, for an invented music lesson app</p>
           <ul class="agreed">
             <li>A parent signs up with an email address</li>
@@ -92,26 +58,22 @@
             <li>They come back later and move or cancel it</li>
           </ul>
           <p class="slip-foot">We agree on a list like this first.</p>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <section class="row terms-row" aria-label="The price, the time and how you pay">
-    <div class="m">the short version</div>
-    <div class="c">
+        </aside><svg class="draw" viewBox="0 0 240 160" aria-hidden="true" focusable="false"><rect x="38" y="24" width="62" height="114" rx="9" fill="none" stroke="var(--k)" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M48 44h42M48 56h30M48 74h42v26H48ZM48 116h42" fill="none" stroke="var(--k)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 5"/><path d="M110 80h18m-7-8 8 8-8 8" fill="none" stroke="var(--b)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="20" width="66" height="120" rx="11" fill="var(--k)"/><rect x="147" y="28" width="56" height="104" rx="5" fill="var(--p)"/><rect x="147" y="28" width="56" height="22" rx="4" fill="var(--a)"/><rect x="154" y="58" width="42" height="26" rx="3" fill="var(--c)"/><rect x="154" y="91" width="42" height="5" rx="2.5" fill="var(--k)" opacity=".5"/><rect x="154" y="101" width="28" height="5" rx="2.5" fill="var(--k)" opacity=".5"/><rect x="154" y="113" width="42" height="12" rx="6" fill="var(--b)"/></svg><div style="grid-column:1/-1">
       <dl class="terms">
         <div class="term"><dt>price</dt><dd><span class="v">$2,000</span> One fixed price for the whole list.</dd></div>
         <div class="term"><dt>time</dt><dd><span class="v">One week</span> Five working days, from a date we agree on.</dd></div>
         <div class="term"><dt>paying</dt><dd><span class="v">Half and half</span> $1,000 books your week, directly or through escrow with Contra or Escrow.com. The rest is due on delivery.</dd></div>
       </dl>
     </div>
+    </div></div>
   </section>
 
+
+
   <section class="row sec" id="get" aria-labelledby="h-get">
-    <div class="m">what you get</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-get">The one job your app is for, start to finish</h2>
+      <div class="body">
       <ul>
         <li>One kind of user, doing one main job, on up to five screens</li>
         <li>Sign-in by email, and data that's saved between visits</li>
@@ -119,12 +81,11 @@
         <li>One round of changes in the middle of the week</li>
         <li>Two weeks of fixes for anything on the list that breaks</li>
         <li>The code and hosting in accounts in your name, and the code is yours once the second half is paid</li>
-      </ul>
+      </ul></div>
     </div>
   </section>
 
   <section class="row sec" id="week" aria-labelledby="h-week">
-    <div class="m">the week</div>
     <div class="c">
       <h2 id="h-week">You're using it by day 3</h2>
       <ol class="week">
@@ -137,27 +98,28 @@
       <h3 style="margin-top:34px">What I need from you</h3>
       <ul>
         <li>A look at what you've built so far, even if it's a sketch</li>
-        <li>About an hour before we start, to settle the list</li>
+        <li>About an hour of your time before we start, to answer questions in writing and settle the list</li>
         <li>Your changes the same day on day 3</li>
       </ul>
     </div>
   </section>
 
   <section class="row sec" id="next" aria-labelledby="h-next">
-    <div class="m">after the week</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-next">Show it to people, then decide</h2>
-      <p>Put it in front of a few test users and see what they do. If it's worth going on, I can build the full first version on top of it, with payments, more kinds of users, your other tools connected and all your data moved over. Those start at $4,000, and you get the price in writing before you decide.</p>
+      <div class="body">
+      <p>Put it in front of a few test users and see what they do. If it's worth going on, I can build the full first version on top of it, with payments, more kinds of users, your other tools connected and all your data moved over. A small one costs $4,000 to $8,000, and you get the price in writing before you decide.</p>
       <p>My own biggest project is <a href="https://aquilonia.net">Aquilonia.net</a>, a full online card game you can play right now. I also spent more than five years on PRINTgenie, a direct-mail platform for real estate agents. <a href="work.html">See the work</a>.</p>
+      <div class="pair"><figure><a class="frame" href="https://aquilonia.net"><img src="img/card-table.jpg" width="1280" height="614" alt="Aquilonia.net: a card game being played in the browser"></a><figcaption>Aquilonia.net. Jared's own &middot; live</figcaption></figure><figure><a class="frame" href="work.html#w-pg"><img src="img/pg-templates.jpg" width="1264" height="575" alt="PRINTgenie: a gallery of direct mail templates"></a><figcaption>PRINTgenie. Screens Jared built. Sample data; contact details are blurred.</figcaption></figure></div></div>
     </div>
   </section>
 
   <section class="row sec contact" id="contact" aria-labelledby="h-contact">
-    <div class="m">contact</div>
+    
     <div class="c">
       <h2 id="h-contact">Send me a paragraph</h2>
       <p class="intro">Tell me what your business does, what the app is for, and where it got stuck. I'll write back and say if it fits in a week. If it's bigger than that, I'll price it on its own.</p>
-      <div class="address"><a href="mailto:jared@codingcovered.com?subject=A%20one-week%20prototype">jared@codingcovered.com</a><button class="copy" type="button" id="copy">Copy address</button></div>
+      <div class="address"><a href="mailto:jared@codingcovered.com?subject=A%20one-week%20prototype">jared@codingcovered.com</a><button class="copy" type="button" data-copy="jared@codingcovered.com">Copy address</button></div>
     </div>
   </section>
 
@@ -169,15 +131,7 @@
     <span><a href="index.html">Coding Covered home</a></span>
   </div>
 </footer>
-<script>
-{
-  const b = document.getElementById('copy');
-  b.addEventListener('click', () => {
-    navigator.clipboard.writeText('jared@codingcovered.com')
-      .then(() => { b.textContent = 'Copied'; })
-      .catch(() => { b.textContent = 'Select it and copy'; });
-  });
-}
-</script>
+
+<script src="site.js" defer></script>
 </body>
 </html>

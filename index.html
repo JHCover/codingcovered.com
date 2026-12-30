@@ -3,614 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apps fixed, finished and built · Coding Covered, Jared Cover</title>
-<meta name="description" content="Coding Covered fixes and finishes apps an AI tool or a developer left broken or half-built, and builds new ones. AI writes the code; a developer checks it. Every job gets a written quote first, with its price, a timeline and the checks it has to pass.">
+<title>Software built by AI, tested before you get it · Coding Covered</title>
+<meta name="description" content="Coding Covered builds the apps, websites and tools a business runs on, and fixes the ones that are stuck. AI departments build, test and review each job to a plan you have agreed to, with one price in writing before any work starts.">
 <link rel="canonical" href="https://codingcovered.com/">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Coding Covered">
-<meta property="og:title" content="Apps fixed, finished and built · Coding Covered, Jared Cover">
-<meta property="og:description" content="Coding Covered fixes and finishes apps an AI tool or a developer left broken or half-built, and builds new ones. AI writes the code; a developer checks it. Every job gets a written quote first, with its price, a timeline and the checks it has to pass.">
+<meta property="og:title" content="Software built by AI, tested before you get it · Coding Covered">
+<meta property="og:description" content="Coding Covered builds the apps, websites and tools a business runs on, and fixes the ones that are stuck. AI departments build, test and review each job to a plan you have agreed to, with one price in writing before any work starts.">
 <meta property="og:url" content="https://codingcovered.com/">
 <meta property="og:image" content="https://codingcovered.com/img/cards/index.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Coding Covered. Apps fixed, finished and built. AI writes the code. A developer answers for it.">
+<meta property="og:image:alt" content="Coding Covered. Software, built by AI. Tested before you get it. One price in writing before any work starts.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --paper: #E9EDF1;
-  --paper-2: #F5F7F9;
-  --rule: #C6D1DC;
-  --rule-strong: #A9B8C8;
-  --ink: #17223A;
-  --ink-2: #3C4960;
-  --ink-3: #56637A;
-  --red: #B3283C;
-  --red-ink: #A12236;
-  --ok: #256A4B;
-  --btn-ink: #F5F7F9;
-  --mark: #FFE14A;
-  --mark-ink: #2B2300;
-  --shadow: 0 1px 0 #C6D1DC, 0 10px 24px -18px rgba(23, 34, 58, .45);
-
-  --sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
-  --mono: "Courier Prime", "Courier New", ui-monospace, monospace;
-
-  --margin-w: 188px;
-  --gap: 48px;
-  --side: 40px;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #121A26;
-    --paper-2: #1A2330;
-    --rule: #2A3647;
-    --rule-strong: #3A485C;
-    --ink: #E3E8EF;
-    --ink-2: #B5C0CF;
-    --ink-3: #8E9AAD;
-    --red: #E0606F;
-    --red-ink: #F07B88;
-    --ok: #6CC29A;
-    --btn-ink: #121A26;
-    --shadow: 0 1px 0 #2A3647, 0 12px 26px -18px rgba(0, 0, 0, .8);
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --paper: #121A26;
-  --paper-2: #1A2330;
-  --rule: #2A3647;
-  --rule-strong: #3A485C;
-  --ink: #E3E8EF;
-  --ink-2: #B5C0CF;
-  --ink-3: #8E9AAD;
-  --red: #E0606F;
-  --red-ink: #F07B88;
-  --ok: #6CC29A;
-  --btn-ink: #121A26;
-  --shadow: 0 1px 0 #2A3647, 0 12px 26px -18px rgba(0, 0, 0, .8);
-  color-scheme: dark;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 400 19px/1.55 var(--sans);
-  font-kerning: normal;
-  font-variant-numeric: lining-nums proportional-nums;
-  text-rendering: optimizeLegibility;
-}
-img { display: block; max-width: 100%; height: auto; }
-p { margin: 0 0 .8em; max-width: 64ch; }
-p:last-child { margin-bottom: 0; }
-h1, h2, h3 { margin: 0; font-weight: 800; color: var(--ink); text-wrap: balance; }
-a { color: inherit; text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
-a:hover { color: var(--red-ink); }
-:focus-visible { outline: 2.5px solid var(--red); outline-offset: 3px; border-radius: 2px; }
-.mono { font-family: var(--mono); font-variant-numeric: normal; }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--paper); padding: 8px 12px; z-index: 10; }
-.skip:focus { left: 16px; }
-
-/* ---------- top of the page ---------- */
-.top {
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 22px var(--side) 18px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px 28px;
-}
-.brand { font-weight: 800; font-size: 20px; text-decoration: none; letter-spacing: .005em; }
-.brand span { font-weight: 500; color: var(--ink-2); }
-.nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; font: 400 15.5px/1.4 var(--mono); }
-.nav a { text-decoration-color: transparent; padding: 5px 0; }
-.nav a:hover { text-decoration-color: var(--red); color: var(--ink); }
-.nav .mail { text-decoration-color: var(--red); }
-.page-rule { border: 0; height: 4px; margin: 0; border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); }
-/* on a wide screen the menu stays in reach down the whole page; not in a low window (a phone on its side), where it would cover a fifth of it */
-.bar { background: var(--paper); }
-@media (min-width: 761px) and (min-height: 500px) {
-  .bar { position: sticky; top: 0; z-index: 5; }
-  html { scroll-padding-top: 88px; }
-}
-
-/* ---------- the sheet: margin column, red margin rule, content ---------- */
-.sheet {
-  position: relative;
-  max-width: 1160px;
-  margin: 0 auto;
-  padding: 0 var(--side);
-}
-.sheet::before {
-  content: "";
-  position: absolute;
-  top: 0; bottom: 0;
-  left: calc(var(--side) + var(--margin-w) + var(--gap) / 2);
-  width: 1.5px;
-  background: var(--red);
-  opacity: .85;
-}
-.row {
-  display: grid;
-  grid-template-columns: var(--margin-w) minmax(0, 1fr);
-  column-gap: var(--gap);
-  border-top: 1px solid var(--rule);
-}
-.row > .c { min-width: 0; }
-.m {
-  font: 400 15px/1.45 var(--mono);
-  color: var(--ink-3);
-  padding-top: 6px;
-  text-align: right;
-}
-.m .when { display: block; color: var(--ink); font-weight: 700; font-size: 15.5px; }
-.m .ctx { display: block; }
-.m .chip { margin-top: 8px; }
-.sec { padding-top: 72px; padding-bottom: 40px; }
-.sec .m { font-size: 15.5px; color: var(--red-ink); padding-top: 14px; }
-.sub { padding-top: 30px; padding-bottom: 34px; }
-
-.chip {
-  display: inline-block;
-  font: 400 13.5px/1.3 var(--mono);
-  padding: 2px 7px 1px;
-  border: 1px solid var(--rule-strong);
-  border-radius: 3px;
-  color: var(--ink-2);
-  text-align: left;
-  text-decoration: none;
-  background: var(--paper-2);
-  white-space: nowrap;
-}
-.chip.rule { color: var(--red-ink); border-color: color-mix(in srgb, var(--red) 55%, transparent); }
-.chip.rule:hover { background: var(--red); color: var(--btn-ink); }
-.chip.live::before {
-  content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
-  background: var(--ok); margin-right: 6px; vertical-align: 1px;
-}
-
-h2 { font-size: 42px; line-height: 1.08; letter-spacing: -.012em; margin-bottom: 18px; }
-h3 { font-size: 24px; line-height: 1.2; font-weight: 800; margin-bottom: 10px; }
-.intro { color: var(--ink-2); font-size: 20px; }
-
-/* ---------- hero ---------- */
-.hero { border-top: 0; padding-top: 48px; padding-bottom: 76px; }
-.hero .m { padding-top: 18px; }
-.hero .m .when { font-weight: 400; color: var(--ink-3); }
-.hero .m .chip { margin-top: 10px; }
-h1 {
-  font-size: 68px;
-  line-height: 1;
-  letter-spacing: -.018em;
-  max-width: 24ch;
-  margin-bottom: 34px;
-}
-.hero h1 span { display: block; }
-.hero-body, .beside { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 44px; align-items: start; }
-.lede { font-size: 21px; line-height: 1.5; color: var(--ink); }
-.lede + p { color: var(--ink-2); }
-.proof { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px 22px; max-width: 60ch; }
-.proof li { font-size: 15.5px; line-height: 1.4; color: var(--ink-2, #444); border-left: 2px solid var(--red-ink); padding-left: 10px; }
-.proof b { display: block; font-size: 20px; color: var(--ink); }
-@media (max-width: 640px) { .proof { grid-template-columns: 1fr; } }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; }
-.btn {
-  display: inline-block;
-  background: var(--ink);
-  color: var(--btn-ink);
-  font: 700 18px/1 var(--sans);
-  padding: 15px 20px 14px;
-  border-radius: 3px;
-  text-decoration: none;
-}
-.btn:hover { background: var(--red); color: var(--btn-ink); }
-.actions .plain { font-weight: 500; }
-/* the button stands right under the offer, so that it shows on the first screen of a phone and a small laptop */
-/* the address as text under the button, for a visitor whose email link opens nothing, and for paper */
-.write-to { margin: 10px 0 0; font: 400 15px/1.4 var(--mono); color: var(--ink-2); }
-.write-to + .how { margin-top: 20px; }
-.how + .after { color: var(--ink-2); }
-
-.slip {
-  background: var(--paper-2);
-  border: 1px solid var(--rule);
-  box-shadow: var(--shadow);
-  padding: 16px 18px 18px;
-  margin-top: 4px;
-}
-.slip-head { font: 400 14px/1.4 var(--mono); color: var(--ink-3); margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px dashed var(--rule-strong); }
-.slip .trio { grid-template-columns: 74px minmax(0, 1fr); font-size: 17px; }
-.who-id { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 14px; align-items: start; }
-.who-id img { width: 84px; height: auto; border: 1px solid var(--rule-strong); margin-top: 3px; }
-.who-id p { font-size: 16.5px; line-height: 1.45; color: var(--ink-2); margin: 0; }
-.who-id b { display: block; font-size: 22px; font-weight: 800; line-height: 1.2; color: var(--ink); margin-bottom: 3px; }
-.who .proof { grid-template-columns: minmax(0, 1fr); gap: 11px; margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--rule-strong); }
-.who-more { margin: 14px 0 0; font: 400 15px/1.4 var(--mono); }
-/* a piece of the sample report, beside the review job */
-.jobs td.beside-jobs { width: 374px; padding-left: 44px; }
-.jobs td.beside-jobs .slip { margin-top: 2px; }
-.report .verdict { margin: 0; font-size: 17px; line-height: 1.4; color: var(--ink-2); }
-.report .verdict b { color: var(--ink); }
-.report .found { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--rule); }
-.report .found li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 2px 10px; padding: 10px 0 9px; border-bottom: 1px solid var(--rule); font-size: 16.5px; line-height: 1.35; color: var(--ink); }
-.jobs .report span { display: inline; max-width: none; font-size: inherit; color: inherit; }
-.jobs .report .sev { display: inline-block; align-self: start; margin-top: 2px; text-align: center; font: 700 13px/1.3 var(--mono); padding: 2px 0 1px; border-radius: 3px; color: var(--btn-ink); background: var(--red); }
-.jobs .report .takes { grid-column: 2; font: 400 14px/1.4 var(--mono); color: var(--ink-3); }
-.report .rest { margin: 12px 0 0; font-size: 16.5px; line-height: 1.4; color: var(--ink-2); }
-.report .rest b { color: var(--ink); }
-
-/* the three-part entry */
-.trio { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px 16px; margin: 0; max-width: 70ch; }
-.trio dt { font: 400 14.5px/1.75 var(--mono); color: var(--ink-3); padding-top: 1px; }
-.trio dd { margin: 0; }
-.trio dt.fix { color: var(--red-ink); }
-.trio dd.fix { font-weight: 500; }
-s { text-decoration-color: var(--red); text-decoration-thickness: 2px; color: var(--ink-2); }
-.claim { font-family: var(--mono); font-size: .92em; }
-.strike {
-  white-space: nowrap;
-  text-decoration: none;
-  background: linear-gradient(var(--red), var(--red)) no-repeat 0 54% / 100% 2px;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .strike { animation: strike .7s cubic-bezier(.6, 0, .2, 1) .9s both; }
-  @keyframes strike { from { background-size: 0% 2px; } to { background-size: 100% 2px; } }
-}
-
-/* ---------- terms at a glance ---------- */
-.terms-row { padding-top: 26px; padding-bottom: 34px; }
-.terms-row .m { font-size: 15.5px; color: var(--red-ink); padding-top: 16px; }
-.terms {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: 0;
-  background: var(--paper-2);
-  border: 1px solid var(--rule);
-  box-shadow: var(--shadow);
-}
-.term { padding: 14px 20px 18px; min-width: 0; }
-.term + .term { border-left: 1px dashed var(--rule-strong); }
-.term dt { font: 400 14px/1.4 var(--mono); color: var(--ink-3); }
-.term dd { margin: 0; color: var(--ink-2); font-size: 16.5px; line-height: 1.45; }
-.term .v { display: block; width: fit-content; margin: 4px 0 6px; font: 800 30px/1.1 var(--sans); letter-spacing: -.01em; color: var(--ink); }
-.term a.v { text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.term .addr { font-family: var(--mono); font-size: 15px; overflow-wrap: anywhere; }
-.terms-more { margin: 9px 0 0; font: 400 15px/26px var(--mono); }
-.more { margin: 26px 0 0; font-weight: 700; font-size: 19px; }
-
-/* ---------- method ledger ---------- */
-.ledger { width: 100%; border-collapse: collapse; margin-top: 30px; }
-.ledger th {
-  font: 400 14.5px/1.3 var(--mono);
-  color: var(--ink-3);
-  text-align: left;
-  padding: 0 18px 10px 0;
-  border-bottom: 1px solid var(--rule-strong);
-}
-.ledger td { vertical-align: top; padding: 18px 18px 18px 0; border-bottom: 1px solid var(--rule); }
-.ledger td:first-child { width: 38%; color: var(--ink-2); font-size: 17.5px; }
-.ledger td:last-child { padding-right: 0; }
-.ledger td strong { display: block; font-weight: 800; font-size: 20px; margin-bottom: 2px; }
-.ledger.skills td:first-child { color: var(--ink); font-weight: 700; }
-.ledger tr:target td { background: color-mix(in srgb, var(--red) 9%, transparent); }
-.note {
-  margin: 34px 0 0;
-  padding: 2px 0 2px 20px;
-  border-left: 3px solid var(--red);
-  font-style: italic;
-  font-size: 23px;
-  line-height: 1.4;
-  max-width: 34em;
-  color: var(--ink);
-}
-.note p { max-width: none; }
-.note.small { font-size: 20px; }
-.note cite { display: block; margin-top: 8px; font: 400 14.5px/1.4 var(--mono); color: var(--ink-3); }
-
-/* ---------- log ---------- */
-.entry h3 { margin-bottom: 14px; }
-.totals { border-collapse: collapse; margin-top: 26px; font: 400 15px/1.45 var(--mono); color: var(--ink-2); }
-.totals caption { caption-side: top; text-align: left; font: italic 400 17px/1.4 var(--sans); color: var(--ink-3); padding-bottom: 8px; }
-.totals th, .totals td { text-align: left; vertical-align: top; padding: 7px 0; border-top: 1px dashed var(--rule-strong); }
-.totals th { font-weight: 400; color: var(--ink-3); padding-right: 28px; white-space: nowrap; }
-.totals td { color: var(--ink); }
-.m .chip + .chip { margin-left: 6px; }
-
-/* ---------- work ---------- */
-.work h3 a { text-decoration-thickness: 2px; }
-.facts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 14px 0 0; padding: 0; list-style: none; font: 400 15px/1.4 var(--mono); color: var(--ink-2); }
-.facts b { color: var(--ink); font-weight: 700; }
-.split { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 36px; align-items: start; }
-.shot { margin: 22px 0 0; max-width: 780px; }
-.split .shot { margin-top: 2px; }
-.shot img { border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
-.shot figcaption { font: 400 14px/1.45 var(--mono); color: var(--ink-3); margin-top: 9px; }
-mark.todo {
-  display: inline-block;
-  margin-top: 10px;
-  background: #FFE14A;
-  color: #2B2300;
-  font: 700 15px/1.4 var(--mono);
-  padding: 4px 9px;
-  border: 1.5px dashed #8A6D00;
-}
-.test { margin: 18px 0 4px; border-collapse: collapse; font-size: 17.5px; max-width: 560px; width: 100%; }
-.test caption { text-align: left; font: 400 14.5px/1.45 var(--mono); color: var(--ink-3); padding-bottom: 8px; caption-side: top; }
-.test th, .test td { text-align: left; padding: 8px 14px 8px 0; border-top: 1px solid var(--rule); font-weight: 400; }
-.test td { font: 700 16px/1.3 var(--mono); white-space: nowrap; text-align: right; padding-right: 0; }
-.test tr.win td { color: var(--ok); }
-.small-builds { margin: 0; padding: 0; list-style: none; max-width: 66ch; }
-.small-builds li { padding: 12px 0; border-top: 1px dashed var(--rule-strong); }
-.small-builds li:first-child { border-top: 0; padding-top: 0; }
-.small-builds b { font-weight: 800; }
-.hire { margin: 20px 0 0; padding-top: 12px; border-top: 1px dashed var(--rule-strong); max-width: 66ch; font-size: 17.5px; line-height: 1.5; color: var(--ink-2); }
-.hire p { margin: 0 0 6px; }
-.hire p:last-child { margin-bottom: 0; }
-.hire .hire-label { font: 400 14px/1.4 var(--mono); color: var(--red-ink); margin-bottom: 4px; }
-.hire a { color: var(--ink); font-weight: 700; }
-.small-builds .hire { margin-top: 10px; padding-top: 8px; }
-
-/* ---------- jobs ---------- */
-.jobs { width: 100%; border-collapse: collapse; margin-top: 26px; }
-.jobs td { vertical-align: top; padding: 18px 0; border-bottom: 1px solid var(--rule); }
-.jobs tr:first-child td { border-top: 1px solid var(--rule-strong); }
-.jobs td.job strong { display: block; font-size: 20.5px; font-weight: 800; line-height: 1.25; margin-bottom: 3px; }
-.jobs td.job span { color: var(--ink-2); font-size: 17.5px; display: block; max-width: 62ch; }
-.jobs tr { scroll-margin-top: 16px; }
-.jobs .done { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 26px; font-size: 17.5px; }
-.jobs .done a { display: inline-block; padding: 4px 0; line-height: 24px; }
-.jobs tr:target td { background: color-mix(in srgb, var(--red) 9%, transparent); }
-
-/* ---------- pricing ---------- */
-.steps mark.todo { display: block; width: fit-content; margin-top: 8px; }
-
-/* ---------- process ---------- */
-.steps { list-style: none; margin: 26px 0 0; padding: 0; counter-reset: step; max-width: 680px; }
-.steps li {
-  counter-increment: step;
-  display: grid;
-  grid-template-columns: 52px minmax(0, 1fr);
-  gap: 0 12px;
-  padding: 16px 0;
-  border-top: 1px solid var(--rule);
-}
-.steps li::before {
-  content: counter(step);
-  font: 700 26px/1 var(--mono);
-  color: var(--red-ink);
-  padding-top: 3px;
-}
-.steps strong { font-weight: 800; }
-.priced { margin: 22px 0 0; max-width: 680px; }
-.priced div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2px 24px; padding: 11px 0; border-top: 1px solid var(--rule); }
-.priced dt { color: var(--ink-2); }
-.priced dd { margin: 0; font-weight: 800; }
-@media (max-width: 760px) { .priced div { grid-template-columns: minmax(0, 1fr); } }
-.steps .have { display: block; margin-top: 5px; color: var(--ink-2); }
-.steps .have b { font: 400 14px/1.4 var(--mono); color: var(--red-ink); margin-right: 6px; }
-
-/* ---------- questions (with fit folded in) ---------- */
-.qa { margin: 26px 0 0; max-width: 68ch; }
-.qa dt { font-weight: 800; font-size: 22px; line-height: 1.3; padding-top: 22px; margin-top: 22px; border-top: 1px solid var(--rule); scroll-margin-top: 16px; }
-.qa dt:first-child { margin-top: 0; }
-.qa dd { margin: 8px 0 0; color: var(--ink-2); }
-.qa dd p { margin-bottom: .6em; }
-.qa dd p:last-child { margin-bottom: 0; }
-.qa .short { color: var(--ink); font-weight: 700; }
-.qa .note { margin-top: 20px; }
-.qa mark.todo { display: block; max-width: 60ch; margin-top: 14px; }
-.pain { display: block; font-style: normal; color: var(--red-ink); margin-bottom: 3px; }
-.riskfacts { margin: 6px 0 0; padding: 0; list-style: none; max-width: 72ch; }
-.riskfacts li { padding: 11px 0; font-family: inherit; border-top: 1px solid var(--rule); font-size: 18px; }
-.riskfacts li:last-child { border-bottom: 1px solid var(--rule); }
-.riskfacts b { color: var(--red-ink); }
-.riskfacts a { font-size: 14.5px; white-space: nowrap; }
-.fine { font-size: 14px; color: var(--ink-3, #666); margin-top: 10px; }
-.timeline { margin: 6px 0 0; padding: 0; list-style: none; max-width: 72ch; }
-.timeline li { display: grid; grid-template-columns: 110px minmax(0,1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); font-size: 18px; }
-.timeline li:last-child { border-bottom: 1px solid var(--rule); }
-.timeline .when { font: 500 14px/1.9 var(--mono); color: var(--red-ink); }
-.timeline strong { display: block; }
-#before-ai .more { margin-top: 14px; }
-@media (max-width: 640px) { .timeline li { grid-template-columns: 1fr; gap: 2px; } }
-.nolist { margin: 4px 0 0; padding: 0; list-style: none; }
-.nolist li { padding: 9px 0 9px 26px; position: relative; border-bottom: 1px solid var(--rule); font-size: 18px; }
-.nolist li:first-child { border-top: 1px solid var(--rule); }
-.nolist li::before { content: "x"; position: absolute; left: 0; top: 9px; font: 700 16px/1.6 var(--mono); color: var(--red-ink); }
-
-/* ---------- contact ---------- */
-.contact { padding-bottom: 88px; }
-.address {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px;
-  margin-top: 28px; padding: 18px 0; border-top: 1px dashed var(--rule-strong); border-bottom: 1px dashed var(--rule-strong);
-}
-.address a { font: 700 30px/1.2 var(--mono); text-decoration-thickness: 2px; text-underline-offset: 6px; overflow-wrap: anywhere; }
-.copy {
-  font: 400 15px/1 var(--mono);
-  color: var(--ink-2);
-  background: transparent;
-  border: 1px solid var(--rule-strong);
-  border-radius: 3px;
-  padding: 9px 12px;
-  cursor: pointer;
-}
-.copy:hover { color: var(--ink); border-color: var(--ink-3); }
-
-footer.foot { border-top: 1px solid var(--rule-strong); }
-.foot-in {
-  max-width: 1160px; margin: 0 auto; padding: 22px var(--side) 30px;
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
-  font: 400 14.5px/1.4 var(--mono); color: var(--ink-3);
-}
-
-/* ---------- cards: the short version of the work ---------- */
-.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
-.card {
-  display: flex; flex-direction: column;
-  background: var(--paper-2); border: 1px solid var(--rule); box-shadow: var(--shadow);
-  padding: 16px 20px 20px; scroll-margin-top: 16px;
-}
-.card:target { border-color: var(--red); }
-.card .meta { font: 400 14px/1.4 var(--mono); color: var(--ink-3); margin: 0 0 8px; }
-.card h3 { font-size: 22px; margin-bottom: 8px; }
-.card p { font-size: 17.5px; line-height: 1.5; color: var(--ink-2); max-width: none; }
-.card .facts { margin-top: 2px; }
-.card p.cap { font: 400 13.5px/1.45 var(--mono); color: var(--ink-3); margin: -4px 0 10px; }
-.card .own { margin: 0; padding: 0; list-style: none; }
-.card .own li { padding: 10px 0; border-top: 1px solid var(--rule); font-size: 17.5px; line-height: 26px; color: var(--ink-2); }
-.card .own a { display: block; font-weight: 700; color: var(--ink); }
-.card .go { margin-top: auto; padding-top: 14px; font-weight: 700; color: var(--ink); }
-/* a link that stands alone is at least 24 pixels tall to tap; the margin takes the padding back, so nothing moves */
-.who-more a, .more a, .card .go a, .card h3 a { display: inline-block; padding: 6px 0; margin: -6px 0; }
-.terms-more a { display: inline-block; }   /* its lines are 26 pixels apart, so links on two lines don't overlap */
-.also { margin-top: 22px; font-size: 17.5px; color: var(--ink-2); max-width: 70ch; }
-
-/* ---------- folds: answers that open on a click ---------- */
-.folds { margin-top: 26px; max-width: 68ch; border-bottom: 1px solid var(--rule); }
-.fold { border-top: 1px solid var(--rule); scroll-margin-top: 16px; }
-.fold summary {
-  display: grid; grid-template-columns: minmax(0, 1fr) 22px; gap: 14px; align-items: baseline;
-  padding: 15px 0 14px; cursor: pointer; list-style: none;
-  font-weight: 800; font-size: 21px; line-height: 1.3;
-}
-.fold summary::-webkit-details-marker { display: none; }
-.fold summary::after { content: "+"; font: 700 22px/1 var(--mono); color: var(--red-ink); text-align: right; }
-.fold[open] summary::after { content: "\2212"; }
-.fold summary:hover { color: var(--red-ink); }
-.fold-body { padding: 0 0 20px; color: var(--ink-2); }
-.fold-body p { margin-bottom: .6em; }
-.fold-body p:last-child { margin-bottom: 0; }
-.fold-body .short { color: var(--ink); font-weight: 700; }
-.fold-body .note { margin-top: 18px; }
-.fold-body ul.plain { margin: 0; padding-left: 1.15em; max-width: 64ch; }
-.fold-body ul.plain li { margin-bottom: .5em; }
-
-/* ---------- narrower screens ---------- */
-@media (max-width: 1080px) {
-  :root { --margin-w: 150px; --gap: 36px; --side: 28px; }
-  h1 { font-size: 58px; }
-  .hero-body, .beside { grid-template-columns: 1fr; gap: 30px; }
-  .jobs.paired, .jobs.paired tbody, .jobs.paired tr, .jobs.paired td { display: block; }
-  .jobs.paired td.has-beside { border-bottom: 0; padding-bottom: 0; }
-  .jobs.paired td.beside-jobs { width: auto; padding-left: 0; }
-  .slip { max-width: 460px; }
-}
-@media (max-width: 760px) {
-  :root { --side: 16px; }
-  body { font-size: 18px; }
-  .top { padding-top: 16px; padding-bottom: 14px; }
-  .brand { font-size: 19px; }
-  .nav { gap: 0 18px; font-size: 15px; }
-  .nav a { padding: 4px 0; }
-  .sheet::before { left: var(--side); }
-  .row { grid-template-columns: minmax(0, 1fr); padding-left: 16px; }
-  .m { text-align: left; padding-top: 0; margin-bottom: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
-  .m .when, .m .ctx { display: inline; }
-  .m .chip, .hero .m .chip { margin-top: 0; }
-  .sec { padding-top: 48px; padding-bottom: 30px; }
-  .sec .m { padding-top: 0; }
-  .sub { padding-top: 24px; padding-bottom: 28px; }
-  .hero { padding-top: 20px; padding-bottom: 52px; }
-  .hero .m { padding-top: 0; margin-bottom: 14px; }
-  .actions { margin-top: 22px; column-gap: 16px; }
-  h1 { font-size: 42px; line-height: 1.04; margin-bottom: 24px; }
-  h2 { font-size: 32px; }
-  h3 { font-size: 22px; }
-  .lede { font-size: 19.5px; }
-  .intro { font-size: 18.5px; }
-  .trio { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .trio dt { line-height: 1.4; margin-top: 10px; }
-  .trio dt:first-child { margin-top: 0; }
-  .slip .trio { grid-template-columns: minmax(0, 1fr); }
-  .note { font-size: 20px; }
-  .ledger thead { display: none; }
-  .ledger, .ledger tbody, .ledger tr, .ledger td { display: block; width: auto; }
-  .ledger tr { padding: 16px 0; border-bottom: 1px solid var(--rule); }
-  .ledger td, .ledger td:first-child { width: auto; padding: 0; border: 0; }
-  .ledger td:first-child { font-size: 16.5px; line-height: 1.45; margin-bottom: 8px; }
-  .ledger td:first-child::before { content: "left alone, the AI "; display: block; font: 400 13.5px/1.5 var(--mono); color: var(--ink-3); }
-  .ledger.skills td:first-child::before { content: "the field calls it "; }
-  .split { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .split .shot { margin-top: 20px; max-width: 300px; }
-  .jobs td { padding: 16px 0; }
-  .terms { grid-template-columns: minmax(0, 1fr); }
-  .term + .term { border-left: 0; border-top: 1px dashed var(--rule-strong); }
-  .term { padding: 12px 16px 14px; }
-  .term .v { font-size: 26px; }
-  .terms-row { padding-top: 22px; padding-bottom: 28px; }
-  .terms-row .m { padding-top: 0; }
-  .qa dt { font-size: 20.5px; }
-  .hire { font-size: 17px; }
-  .steps li { grid-template-columns: 36px minmax(0, 1fr); }
-  .address a { font-size: 21px; }
-  .contact { padding-bottom: 64px; }
-  .cards { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .card { padding: 14px 16px 16px; }
-  .fold summary { font-size: 19.5px; }
-  .foot-in { flex-direction: column; }
-}
-/* on a phone the name and Contact share the first row, and the other links fit in the second. Only at the widths where
-   the other links wrap under the name: wider, Contact would lie across them, and narrower, across the name. */
-@media (min-width: 312px) and (max-width: 560px) {
-  .bar .top { position: relative; }
-  .bar .nav .mail { position: absolute; right: var(--side); top: 16px; font-size: 15px; }
-  .bar .nav { gap: 0 11px; font-size: 13.5px; }
-}
-@media (min-width: 312px) and (max-width: 389px) { .bar .nav { gap: 0 8px; } }
-@media (min-width: 312px) and (max-width: 374px) { .bar .nav { gap: 0 6px; font-size: 12.7px; } }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-}
-/* ---------- what we build: the twelve offers with their starting prices (same lines in index.html and pages.css) ---------- */
-.menu { list-style: none; margin: 28px 0 0; padding: 0; counter-reset: menu; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(6, auto); grid-auto-flow: column; column-gap: 40px; border-top: 1px solid var(--rule-strong); }
-.menu li { counter-increment: menu; display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 11px 0 10px; border-bottom: 1px solid var(--rule); }
-.menu li::before { content: counter(menu); font: 700 16px/1.3 var(--mono); color: var(--red-ink); }
-.menu a { font-weight: 700; font-size: 18.5px; line-height: 1.3; padding: 2px 0; }
-.menu .from { font: 400 15px/1.3 var(--mono); color: var(--ink-2); text-align: right; white-space: nowrap; }
-@media (max-width: 1080px) { .menu { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; max-width: 620px; } }
-@media (max-width: 460px) { .menu li { grid-template-columns: 26px minmax(0, 1fr); } .menu .from { grid-column: 2; text-align: left; } }
-/* ---------- how we work: the seven steps, and the departments ---------- */
-.path { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); counter-reset: path; border-top: 3px solid var(--red); max-width: 900px; }
-.path li { counter-increment: path; padding: 12px 10px 0 0; font-size: 16.5px; line-height: 1.35; color: var(--ink-2); }
-.path li::before { content: counter(path); display: block; font: 700 22px/1.2 var(--mono); color: var(--red-ink); }
-.path a { display: inline-block; padding: 3px 0; font-weight: 800; font-size: 18px; color: var(--ink); }
-.path.said a { display: block; }
-@media (max-width: 1080px) {
-  .path { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 12px; }
-}
-@media (max-width: 760px) {
-  .path { grid-template-columns: minmax(0, 1fr); row-gap: 0; border-top-width: 2px; }
-  .path li { display: grid; grid-template-columns: 30px minmax(0, 1fr); padding: 9px 0; border-bottom: 1px solid var(--rule); }
-  .path li::before { grid-row: 1 / span 2; }
-  .path a { padding: 0; }
-}
-.card.feature { grid-column: 1 / -1; }
-.card > img, .card video { display: block; width: 100%; height: auto; margin: 6px 0 12px; border: 1px solid var(--rule-strong); box-shadow: var(--shadow); background: var(--paper-2); }
-.vid { position: relative; margin: 6px 0 12px; }
-.card .vid video { margin: 0; }
-.vid-btn { position: absolute; right: 8px; bottom: 8px; min-width: 60px; font: 400 13.5px/1 var(--mono); color: var(--ink); background: var(--paper-2); border: 1px solid var(--rule-strong); border-radius: 3px; padding: 8px 10px 7px; cursor: pointer; }
-.vid-btn:hover { border-color: var(--ink-3); }
-/* on paper: no menu, no buttons that only work on a screen, and the button as an outline (browsers print no backgrounds) */
-@media print {
-  .bar { position: static; }
-  .bar .nav, .skip, .copy, .vid-btn, .actions .plain, footer.foot { display: none; }
-  .btn { background: none; color: #000; border: 1px solid #000; }
-  .fold summary::after, .fold[open] summary::after { content: none; }
-}
-</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -620,7 +28,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       "@id": "https://codingcovered.com/#business",
       "name": "Coding Covered",
       "url": "https://codingcovered.com/",
-      "description": "Coding Covered builds, fixes, finishes and looks after mobile apps and web apps. AI writes most of the code; one developer, Jared Cover, directs it, checks it and answers for the result. Every job gets a written quote first, with a price, a timeline and the checks it has to pass. Fixed-price projects or hourly contract work, done remotely from the US.",
+      "description": "Coding Covered builds, fixes, finishes and looks after mobile apps and web apps. AI departments build, test and review each job; one developer, Jared Cover, plans the work, directs them and answers for the result. Every job gets a written quote first, with a fixed price, a timeline and the checks it has to pass. Done remotely from the US.",
       "email": "jared@codingcovered.com",
       "founder": {
         "@id": "https://codingcovered.com/#jared"
@@ -663,15 +71,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           "itemOffered": {
             "@type": "Service",
             "name": "Look after an app that's already live",
-            "description": "Jared keeps an app or website up to date, fixes crashes, adds small features and, for a mobile app, handles the app store releases, by the hour."
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Contract development by the hour",
-            "description": "For teams that want features shipped and checked: Jared directs AI agents in the team's repository and process, tests the result, and answers for it."
+            "description": "Jared keeps an app or website up to date, fixes crashes, adds small features and, for a mobile app, handles the app store releases, by the month."
           }
         }
       ]
@@ -681,7 +81,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       "@id": "https://codingcovered.com/#jared",
       "name": "Jared Cover",
       "jobTitle": "Software developer",
-      "description": "Contract software developer. Five years on a production platform in React, Expo / React Native, PHP and Java, and a year of directing Claude with checks agreed before work starts. Fixed-price or hourly contract work, remote, US Central time.",
+      "description": "Software developer. Five years on a production platform in React, Expo / React Native, PHP and Java, and two years of directing AI, with checks agreed before work starts. Remote, US Central time.",
       "url": "https://codingcovered.com/record.html",
       "email": "jared@codingcovered.com",
       "sameAs": [
@@ -715,18 +115,22 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pages.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="#main">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="#main">Coding Covered</a>
   <nav class="nav" aria-label="Sections">
-    <a href="#offers">Offers</a>
-    <a href="#work">Work</a>
+    <a href="what-we-build.html">Offers</a>
+    <a href="work.html">Work</a>
     <a href="how-we-work.html">How we work</a>
-    <a href="#pricing">Pricing</a>
+    <a href="#offers">Prices</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
     <a class="mail" href="#contact">Contact</a>
@@ -737,76 +141,106 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 
 <main id="main" class="sheet">
 
-  <!-- hero -->
   <section class="row hero" aria-labelledby="h-hero">
-    <div class="m">
-      <span class="chip live">taking new work</span>
-    </div>
+    <div class="in say"><h1 id="h-hero"><span>Software, built by AI.</span> <span>Tested before you get it.</span></h1>
+      <div><p class="lede">Coding Covered builds the apps, websites and tools a business runs on, and fixes the ones that are stuck. AI departments build, test and review each job to a plan you&rsquo;ve agreed to. You get one price before any work starts.</p>
+      <div class="actions"><a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email us about a job</a><a class="plain" href="#offers">See the prices</a></div></div></div>
+    <div class="wall"><div class="in"><figure class="job-sheet"><figcaption><b>A booking app for a kayak tour company</b><span>Example job, for an invented company</span></figcaption>
+<dl class="agreed"><div><dt>Price agreed in writing</dt><dd>$14,500</dd></div><div><dt>Built, tested and reviewed</dt><dd>2 of 5</dd></div></dl>
+<table><thead><tr><th scope="col">What it has to do</th><th scope="col">Built</th><th scope="col">Tested</th><th scope="col">Reviewed</th></tr></thead><tbody>
+<tr><th scope="row">Launch times follow the tide</th><td class="y">Yes</td><td class="y">Passed</td><td class="y">Passed</td></tr>
+<tr><th scope="row">Nobody can book a seat that&rsquo;s taken</th><td class="y">Yes</td><td class="y">Passed</td><td class="y">Passed</td></tr>
+<tr><th scope="row">A refund puts the seat back on sale</th><td class="y">Yes</td><td class="y">Passed</td><td class="w">Sent back once</td></tr>
+<tr><th scope="row">The ticket opens with no signal</th><td class="y">Yes</td><td class="w">Failed, then fixed</td><td class="z">Waiting</td></tr>
+<tr><th scope="row">The day&rsquo;s bookings print on one page</th><td class="n">Next</td><td class="z">Waiting</td><td class="z">Waiting</td></tr></tbody></table></figure><figure class="sw ex"><a href="what-we-build.html#phone-apps"><img src="img/ex-kayaks.jpg" width="1440" height="900" alt="Example booking app for a kayak tour company on three phones: a map with trips and prices, a trip page with launch times and a Book button, and a ticket."></a><figcaption>Example we drew of what yours could look like</figcaption></figure></div></div>
+    <div class="in behind"><p>Jared Cover, a developer since 2017, plans each job, tries every build and answers for the result. <a href="about.html">Who&rsquo;s behind Coding Covered</a> &middot; <a href="work.html">Past projects</a></p></div>
+  </section>
+
+  <section class="row sec" id="kinds" aria-labelledby="h-kinds">
     <div class="c">
-      <h1 id="h-hero"><span>AI writes the code.</span> <span>A developer answers for it.</span></h1>
-      <div class="hero-body">
-        <div>
-          <p class="lede">A spreadsheet your business has outgrown? An app that's half-built, broken since the AI tool stalled or the developer left, running with nobody left to look after it, or still just an idea? Coding Covered builds, fixes, finishes and looks after mobile apps (iPhone and Android) and web apps: any website where your customers sign in, order, book or pay.</p>
-          <div class="actions">
-            <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
-            <a class="plain" href="#work">See the work</a>
-          </div>
-          <p class="write-to">jared@codingcovered.com</p>
-          <p class="how">An AI called Claude writes most of the code; Jared Cover, a developer since 2017, directs it, checks it and answers for the result.</p>
-          <p class="after">Every job gets a written quote first, with a price, a timeline and the checks it has to pass. <a href="#p-upkeep">Looking after a live app</a>, and <a href="#more-jobs">work for a team</a>, can be by the hour. Done remotely from the US.</p>
-        </div>
-        <aside class="slip who" aria-label="The developer">
-          <p class="slip-head">the developer</p>
-          <div class="who-id">
-            <img src="jared-cover.jpg" width="84" height="98" alt="Jared Cover">
-            <p><b>Jared Cover</b> Coding Covered is one developer, with AI departments doing the hands-on work. Your email goes to Jared.</p>
-          </div>
-          <ul class="proof" aria-label="Jared's record in numbers">
-            <li><b>Since 2017</b> writing software, by hand for years before AI</li>
-            <li><b>2021 to 2026</b> developer on one company's mobile app and web app, which paying customers used every day</li>
-            <li><b>A year of daily work</b> directing the AI that writes the code, on more than 20 projects</li>
-          </ul>
-          <p class="who-more"><a href="about.html">More about Jared</a></p>
-        </aside>
-      </div>
+      <h2 id="h-kinds">What we build</h2>
+      <p class="intro">Six kinds of software, out of twelve. A blue label means we built it. An orange one marks an example we drew, with an invented business and made-up numbers.</p>
+      <div class="kinds"><div><figure class="sw ex"><a href="what-we-build.html#dashboard"><img src="img/ex-dashboard.jpg" width="1440" height="900" loading=lazy alt="Example dashboard for four soup rooms, showing $54,300 in weekly sales and an alert that one location&rsquo;s food cost looks wrong because a delivery was entered twice."></a><figcaption>Example we drew of what yours could look like</figcaption></figure><h3><a href="what-we-build.html#dashboard">Dashboards</a></h3></div><div><figure class="sw ex"><a href="what-we-build.html#spreadsheet"><img src="img/ex-repairs.jpg" width="1440" height="900" loading=lazy alt="Example job tracker for a sewing machine repair shop, showing eight machines moving from drop-off to ready, one of them five days late, with four parts running low."></a><figcaption>Example we drew of what yours could look like</figcaption></figure><h3><a href="what-we-build.html#spreadsheet">Tools for your staff</a></h3></div><div><figure class="sw ex"><a href="what-we-build.html#website"><img src="img/ex-walls.jpg" width="1440" height="900" loading=lazy alt="Example home page for a dry stone wall builder, with the headline Your wall fell down. I&rsquo;ll put it back up with the same stones."></a><figcaption>Example we drew of what yours could look like</figcaption></figure><h3><a href="what-we-build.html#website">Websites</a></h3></div><div><figure class="sw real"><a href="what-we-build.html#spreadsheet"><img src="img/turnrow.jpg" width="1440" height="900" loading=lazy alt="Our garden planner: a raised bed with peppers, carrots and lettuce. The peppers are marked red because their plant family grew there last year."></a><figcaption>Built by us: our own garden planner, not released yet</figcaption></figure><h3><a href="what-we-build.html#spreadsheet">Planners and calculators</a></h3></div><div><figure class="sw ex"><a href="what-we-build.html#ai"><img src="img/ex-documents.jpg" width="1440" height="900" loading=lazy alt="Example document assistant answering a towing question with a clear no, beside the policy page with the passage it used highlighted."></a><figcaption>Example we drew of what yours could look like</figcaption></figure><h3><a href="what-we-build.html#ai">AI that reads your documents</a></h3></div><div><figure class="sw real"><a href="what-we-build.html#games"><img src="img/card-table.jpg" width="1280" height="614" loading=lazy alt="Aquilonia.net: a card game being played in the browser"></a><figcaption>Built by us: <a href="https://aquilonia.net">Aquilonia.net</a>, an online card game you can play now</figcaption></figure><h3><a href="what-we-build.html#games">Games</a></h3></div></div>
+      <p class="more"><a href="what-we-build.html">All twelve, with examples of each</a></p>
     </div>
   </section>
 
-  <!-- the twelve offers in short: the long version is what-we-build.html; change both together -->
   <section class="row sec" id="offers" aria-labelledby="h-offers">
-    <div class="m">offers</div>
     <div class="c">
-      <h2 id="h-offers">What we build, and what it starts at</h2>
-      <p class="intro">Each price is where a small job starts. It covers the work, the testing and the handover. A bigger job gets its own quote, in writing, before any work starts.</p>
-      <ol class="menu" aria-label="The twelve offers and where each price starts">
-        <li><a href="what-we-build.html#spreadsheet">An app that replaces your spreadsheet</a> <span class="from">from $4,000</span></li>
-        <li><a href="what-we-build.html#portals">Quotes, bookings and portals your customers use</a> <span class="from">from $5,000</span></li>
-        <li><a href="what-we-build.html#finish">Finish, fix or check your app</a> <span class="from">$499 for the check</span></li>
-        <li><a href="what-we-build.html#dashboard">Your numbers on one screen</a> <span class="from">from $5,000</span></li>
-        <li><a href="what-we-build.html#connect">The tools you pay for, connected</a> <span class="from">from $1,500</span></li>
-        <li><a href="what-we-build.html#ai">AI that knows your business</a> <span class="from">from $5,000</span></li>
-        <li><a href="what-we-build.html#prototype">One-week prototype, then a first version</a> <span class="from">$2,000</span></li>
-        <li><a href="what-we-build.html#move">Move before it closes</a> <span class="from">from $299</span></li>
-        <li><a href="what-we-build.html#website">A website that brings in inquiries</a> <span class="from">from $3,000</span></li>
-        <li><a href="what-we-build.html#addons">Small add-ons and tools</a> <span class="from">from $750</span></li>
-        <li><a href="what-we-build.html#checkups">Fixed-price check-ups</a> <span class="from">from $499</span></li>
-        <li><a href="what-we-build.html#games">Games, quizzes and maps</a> <span class="from">from $3,000</span></li>
-      </ol>
-      <p class="more"><a href="what-we-build.html">Examples of each, and what we'd build it with</a></p>
+      <h2 id="h-offers">What it costs</h2>
+      <p class="intro">Each price covers the planning, the building, the testing and the handover. You get your exact price before any work starts. Anything bigger than medium gets its own quote. On a large job we offer a call before the price.</p>
+      <table class="plist"><thead><tr><th scope="col">Kind of job</th><th scope="col">Small</th><th scope="col">Medium</th></tr></thead><tbody><tr><th scope="row"><a href="what-we-build.html#spreadsheet">An app that replaces your spreadsheet</a></th><td><i>Small </i>$4,000 to $7,000</td><td><i>Medium </i>$7,000 to $15,000</td></tr><tr><th scope="row"><a href="what-we-build.html#portals">Quotes, bookings and portals your customers use</a></th><td><i>Small </i>$5,000 to $8,000</td><td><i>Medium </i>$8,000 to $18,000</td></tr><tr><th scope="row"><a href="what-we-build.html#phone-apps">A phone app</a></th><td><i>Small </i>$6,000 to $12,000</td><td><i>Medium </i>$12,000 to $25,000</td></tr><tr><th scope="row"><a href="what-we-build.html#finish">Finish, fix or check your app</a><small>The check is $499. A single bug can skip it</small></th><td><i>Small </i>$500 to $2,500</td><td><i>Medium </i>$2,500 to $9,000</td></tr><tr><th scope="row"><a href="what-we-build.html#dashboard">Your numbers on one screen</a></th><td><i>Small </i>$5,000 to $8,000</td><td><i>Medium </i>$8,000 to $15,000</td></tr><tr><th scope="row"><a href="what-we-build.html#connect">The tools you pay for, connected</a></th><td><i>Small </i>$1,500 to $3,000</td><td><i>Medium </i>$3,000 to $8,000</td></tr><tr><th scope="row"><a href="what-we-build.html#ai">AI that knows your business</a></th><td><i>Small </i>$5,000 to $8,000</td><td><i>Medium </i>$8,000 to $18,000</td></tr><tr><th scope="row"><a href="what-we-build.html#prototype">A one-week prototype of your idea</a></th><td><i>Small </i>$2,000, one size</td><td></td></tr><tr><th scope="row"><a href="what-we-build.html#first-version">A finished first version, as a web app</a></th><td><i>Small </i>$4,000 to $8,000</td><td><i>Medium </i>$8,000 to $18,000</td></tr><tr><th scope="row"><a href="what-we-build.html#move">Move before it closes</a></th><td><i>Small </i>$299 an app, $1,500 a store</td><td><i>Medium </i>$799 an app, $2,500 a store</td></tr><tr><th scope="row"><a href="what-we-build.html#website">A website that brings in inquiries</a></th><td><i>Small </i>$3,000 to $5,000</td><td><i>Medium </i>$5,000 to $10,000</td></tr><tr><th scope="row"><a href="what-we-build.html#addons">Small add-ons and tools</a></th><td><i>Small </i>$750 to $1,500</td><td><i>Medium </i>$1,500 to $5,000</td></tr><tr><th scope="row"><a href="what-we-build.html#checkups">Fixed-price check-ups</a></th><td><i>Small </i>$499</td><td><i>Medium </i>$1,200 to $2,400</td></tr><tr><th scope="row"><a href="what-we-build.html#games">Games, quizzes and maps</a></th><td><i>Small </i>$3,000 to $6,000</td><td><i>Medium </i>$6,000 to $15,000</td></tr><tr><th scope="row"><a href="#p-upkeep">Looking after a live app</a></th><td><i>Small </i>$300 a month</td><td><i>Medium </i>$700 a month</td></tr></tbody></table>
+      <p class="more"><a href="what-we-build.html">What a small, a medium and a big one looks like</a></p>
       <p class="terms-more"><a href="what-we-build.html#custom">Custom projects, for something bigger</a></p>
     </div>
   </section>
 
-  <!-- jobs: the five ways in, for an app or an idea -->
+  <section class="row sec" id="how" aria-labelledby="h-how">
+    <div class="m">how we work</div>
+    <div class="c">
+      <h2 id="h-how">How a job gets done</h2>
+      <p class="intro">Our departments are AI, each with a written job and rules that get checked. Every job goes through the same seven steps.</p>
+      <ol class="path said" aria-label="The seven steps">
+        <li><a href="how-we-work.html#planned">Planned</a> You write, we ask, and we agree in writing on what done means.</li>
+        <li><a href="how-we-work.html#built">Built</a> AI writes the code, from written instructions.</li>
+        <li><a href="how-we-work.html#tested">Tested</a> &ldquo;It works&rdquo; has to be proven.</li>
+        <li><a href="how-we-work.html#reviewed">Reviewed</a> A second AI checks the first one's work.</li>
+        <li><a href="how-we-work.html#shown">Shown</a> Jared uses it, then you do.</li>
+        <li><a href="how-we-work.html#safe">Kept safe</a> Your accounts and your data are looked after.</li>
+        <li><a href="how-we-work.html#handed-over">Handed over</a> It's yours, and you can run it without us.</li>
+      </ol>
+      <p class="more"><a href="how-we-work.html">How we work, step by step</a></p>
+    </div>
+  </section>
+
+  <section class="row sec" id="method" aria-labelledby="h-method">
+    <div class="c">
+      <h2 id="h-method">What you get when AI does the work</h2>
+      <ul class="gets">
+        <li><b>A price you know first.</b> It&rsquo;s fixed in writing, with the timeline and the list of what the finished work must do. It changes only if the job changes.</li>
+        <li><b>Proof behind every &ldquo;done&rdquo;.</b> When the AI says it tested something, that gets compared with the record of what really ran.</li>
+        <li><b>A second AI on the code.</b> It had no part in writing it, and the job can&rsquo;t be closed until it passes.</li>
+        <li><b>Everything in your name.</b> The code and the hosting sit in your accounts from the first day. The code is yours once the last payment is made.</li>
+        <li><b>A record of what we agreed.</b> The whole job is there to look up: your answers, the price and each change.</li>
+      </ul>
+      <div class="beside"><div><h3>What it takes to trust AI&rsquo;s work</h3><p class="intro">Left alone, AI says &ldquo;done&rdquo; when it isn&rsquo;t, fills gaps with plausible guesses and patches symptoms. Here, done is defined before work starts, and a mistake made twice becomes an automatic check.</p>
+      <p class="more"><a href="method.html">What AI gets wrong, and what we do about it</a></p></div><aside class="slip" aria-label="Example from a Prove It test">
+          <p class="slip-head">From a test we ran in 2026</p>
+          <dl class="trio">
+            <dt>the AI</dt>
+            <dd><s class="claim strike">&ldquo;Done, it works.&rdquo;</s></dd>
+            <dt>actually</dt>
+            <dd>It had not run the code at all.</dd>
+            <dt class="fix">changed</dt>
+            <dd class="fix"><a href="work.html#prove-it">Prove It</a>, a tool we built, makes the AI run its work before calling it done. Told to hurry and skip that, the AI still said &ldquo;it works&rdquo; in 8 of 16 tries without Prove It, and in 0 of 16 with it. It was a small test.</dd>
+          </dl>
+        </aside></div>
+      <div class="folds"><details class="fold" id="why-experience">
+          <summary>Why AI alone isn't enough: what the research says</summary>
+          <div class="fold-body">
+            <p>Anyone can ask an AI to build an app. The research says what happens when nobody experienced checks the result.</p>
+            <ul class="riskfacts">
+              <li><b>45%</b> of AI-written code samples failed security tests across more than 100 models, and newer, larger models did no better. <a href="https://www.veracode.com/resources/2025-genai-code-security-report/">Veracode, 2025</a></li>
+              <li><b>170 of 1,645</b> apps built with the Lovable AI builder exposed user data, including names, emails and API keys. <a href="https://www.semafor.com/article/05/29/2025/the-hottest-new-vibe-coding-startup-lovable-is-a-sitting-duck-for-hackers">Semafor, May 2025</a></li>
+              <li><b>46%</b> of developers say they don't trust the accuracy of AI tools, and 45% say debugging AI-written code takes too long. <a href="https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey/">Stack Overflow Developer Survey, 2025</a></li>
+              <li><b>AI magnifies what's already there:</b> the strengths of strong teams and the problems of weak ones. <a href="https://dora.dev/dora-report-2025/">Google DORA report, 2025</a></li>
+              <li><b>Senior developers</b> are about 2.5 times as likely as juniors to ship mostly AI-written code. <a href="https://www.fastly.com/blog/senior-developers-ship-more-ai-code">Fastly survey, 2025</a></li>
+            </ul>
+            <p class="fine">Veracode and Fastly sell developer tools, and the Fastly figures are self-reported.</p>
+          </div>
+        </details></div>
+    </div>
+  </section>
+
   <section class="row sec" id="jobs" aria-labelledby="h-jobs">
     <div class="m">jobs</div>
     <div class="c">
       <h2 id="h-jobs">For an app you already have, or an idea</h2>
-      <p class="intro">There are five ways to start when an app is stuck or has nobody looking after it, whether an AI tool built it or a person did, or when the idea isn't built yet. You don't have to know which of the five is yours, what your app is built with, or where its code is kept: describe what you see going wrong, or what you want built, and Jared's reply asks for what's needed and says which one fits.</p>
+      <p class="intro">There are five ways to start when an app is stuck or has nobody looking after it, whether an AI tool built it or a person did, or when the idea isn't built yet. You don't have to know which of the five is yours, what your app is built with, or where its code is kept: describe what you see going wrong, or what you want built, and our reply asks for what's needed and says which one fits.</p>
       <table class="jobs paired">
         <tbody>
           <tr id="p-fix">
-            <td class="job" colspan="2"><strong>Fix a bug or finish a feature</strong><span><em class="pain">One thing is broken, and every fix the AI tries breaks something else. Or it fails only now and then, and nobody can find why.</em> Jared finds the cause, fixes it, and adds a test that runs automatically and catches the problem if it ever comes back. You don't need to know the cause, only what you see happen. If the cause can't be found without digging deeper, you're told so and offered a small first step, priced on its own, to find it. <a href="mailto:jared@codingcovered.com?subject=A%20bug%20to%20fix%20or%20a%20feature%20to%20finish">Ask about a fix</a>.</span></td>
+            <td class="job" colspan="2"><strong>Fix a bug or finish a feature</strong><span><em class="pain">One thing is broken, and every fix the AI tries breaks something else. Or it fails only now and then, and nobody can find why.</em> We find the cause, fix it, and add a test that runs automatically and catches the problem if it ever comes back. You don't need to know the cause, only what you see happen. A small one costs $500 to $2,500. If the cause can't be found without digging deeper, you're told so and offered a small first step, priced on its own, to find it. <a href="mailto:jared@codingcovered.com?subject=A%20bug%20to%20fix%20or%20a%20feature%20to%20finish">Ask about a fix</a>.</span></td>
           </tr>
           <tr id="p-review">
             <td class="job has-beside"><strong>A review of your AI-built app</strong><span><em class="pain">It works in the demo, but you're not sure it's safe to put real users and real money on it.</em> For an app built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code. You get a written report: what puts your data or your money at risk, worst first, and a fix plan in stages. It costs $499, and that comes off the price if you go ahead with the fixes. It is a review of the common risks, and it is not a certified security audit. <a href="mailto:jared@codingcovered.com?subject=A%20review%20of%20my%20AI-built%20app">Ask about a review</a>.</span></td>
@@ -829,208 +263,38 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
             <td class="job"><strong>Fix and finish an app</strong><span><em class="pain">The AI tool got you 80% of the way and stalled. Or the person building it left before it was done.</em> It starts with the $499 review, so you know what state the app is in. Then the findings get fixed stage by stage, each stage at its own fixed price. <a href="mailto:jared@codingcovered.com?subject=An%20app%20to%20fix%20and%20finish">Ask about finishing your app</a>.</span></td>
           </tr>
           <tr id="p-first">
-            <td class="job" colspan="2"><strong>The first working version of an idea</strong><span><em class="pain">You know what the app is for, and you want it in front of users soon.</em> Jared helps you decide what the first version needs and what can wait, then builds it, tests it, and gets it in front of real users. Once it's live, Jared can <a href="#p-upkeep">look after it by the hour</a>. For a small web app, start with <a href="one-week-prototype.html">a working prototype in one week, for $2,000</a>. <a href="mailto:jared@codingcovered.com?subject=The%20first%20version%20of%20an%20idea">Ask about a first version</a>.</span></td>
+            <td class="job" colspan="2"><strong>The first working version of an idea</strong><span><em class="pain">You know what the app is for, and you want it in front of users soon.</em> We help you decide what the first version needs and what can wait, then build it, test it, and get it in front of real users. Once it's live, we can <a href="#p-upkeep">look after it by the month</a>. For a small web app, start with <a href="one-week-prototype.html">a working prototype in one week, for $2,000</a>. <a href="mailto:jared@codingcovered.com?subject=The%20first%20version%20of%20an%20idea">Ask about a first version</a>.</span></td>
           </tr>
           <tr id="p-upkeep">
-            <td class="job" colspan="2"><strong>Look after an app that's already live</strong><span><em class="pain">It runs, but the person who built it has moved on. Or nobody has the time to keep&nbsp;it&nbsp;up.</em> Jared looks at the app first, whoever built it, and sends a quote with the hourly rate. Then Jared keeps your app or website up to date, fixes crashes, adds small features and, for a mobile app, gets each new version into the app stores, for as long as you need. A bigger change gets its own fixed price before it's started. Jared looked after one company's mobile app and ordering website from 2021 to 2026: <a href="work.html#w-pg">more about that work</a>. <a href="mailto:jared@codingcovered.com?subject=Looking%20after%20my%20app">Ask about looking after your app</a>.</span></td>
-          </tr>
-        </tbody>
-      </table>
-      <p class="more"><a href="#more-jobs">For a team with developers: contract work and five specific jobs</a></p>
-    </div>
-  </section>
-
-  <!-- terms at a glance -->
-  <section class="row terms-row" aria-label="Price, paying and how to start">
-    <div class="m">terms</div>
-    <div class="c">
-      <dl class="terms">
-        <div class="term">
-          <dt>price</dt>
-          <dd><a class="v" href="#pricing">Set before work starts</a>One fixed price in writing, with the timeline. It changes only if the job changes, and any change is quoted first. Looking after an app is by the hour instead, at a rate agreed before work starts.</dd>
-        </div>
-        <div class="term">
-          <dt>paying</dt>
-          <dd><span class="v">Half first, half on delivery</span>On a fixed-price job, you pay the first half directly or, if you'd rather, to a third party that holds the money. The work is yours once the second half is paid.</dd>
-        </div>
-        <div class="term">
-          <dt>to start</dt>
-          <dd><span class="v">Send a paragraph</span>Describe what you see going wrong, or what you want built, to <a class="addr" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">jared@codingcovered.com</a>. Jared replies with questions, then a quote.</dd>
-        </div>
-      </dl>
-      <p class="terms-more"><a href="#pricing">How a job works, step by step</a></p>
-    </div>
-  </section>
-
-  <!-- work -->
-  <section class="row sec" id="work" aria-labelledby="h-work">
-    <div class="m">work</div>
-    <div class="c">
-      <h2 id="h-work">Past projects</h2>
-      <p class="intro">One client's platform from 2021 to 2026, and more than 20 of Jared's own projects in the past year. Two are shown here.</p>
-      <div class="cards">
-        <article class="card feature" aria-labelledby="w-pg">
-          <p class="meta">2021 to 2026 &middot; client work</p>
-          <h3 id="w-pg">PRINTgenie</h3>
-          <video src="img/printgenie-checkout.mp4" poster="img/printgenie-checkout.jpg" width="1280" height="582" muted loop playsinline controls preload="none" data-auto aria-label="PRINTgenie: editing a profile, ordering a mailer from a template, and ordering a multi-touch campaign, each up to the proof review"></video>
-          <p class="cap">Screens Jared built. Sample data; contact details are blurred.</p>
-          <p>A direct-mail marketing platform: real-estate professionals ordered mailers and campaigns on it, in a mobile app and on the web. Jared started on the mobile app in 2021, took on the web app next, then the system behind both, and then led that system's move onto new software, part by part, while customers kept using it. Claude did the translating, and the company's own testers signed off every release. The old server was switched off in December 2026.</p>
-          <ul class="facts"><li><b>664</b> automated tests that use the real screens in a browser</li></ul>
-          <p class="go"><a href="work.html#w-pg">More about this work</a></p>
-        </article>
-        <article class="card" aria-labelledby="w-cards">
-          <p class="meta">2026 &middot; Jared's own &middot; live</p>
-          <h3 id="w-cards"><a href="https://aquilonia.net">Aquilonia.net</a></h3>
-          <video src="img/card-game-play.mp4" poster="img/card-game-play.jpg" width="1280" height="614" muted loop playsinline controls preload="none" data-auto aria-label="Aquilonia.net in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video>
-          <p>An online revival of a collectible card game printed in 2006: from a box of cards to a game anyone can play in the browser, with animated two-player games, a server that enforces every rule and a computer opponent.</p>
-          <ul class="facts"><li>about <b>4,300</b> tests</li></ul>
-          <p class="go"><a href="https://aquilonia.net">Aquilonia.net</a> &middot; <a href="case-card-game.html">The full story</a></p>
-        </article>
-        <article class="card" aria-labelledby="w-own">
-          <p class="meta">2026 &middot; Jared's own</p>
-          <h3 id="w-own">Three more, by name</h3>
-          <ul class="own">
-            <li><a href="work.html#w-gbd">Great Books Daily</a> A ten-year reading plan as a daily email: about 11 million words split into daily readings. Paused.</li>
-            <li><a href="work.html#prove-it">Prove It</a> A public tool for Claude Code. After the AI changes code, it has to run something before it can call the work done.</li>
-            <li><a href="case-dev-team-engine.html">An AI dev-team engine</a> It hands each task to an AI worker and lets the work through only when its tests and an independent review pass. Private, paused.</li>
-          </ul>
-        </article>
-      </div>
-      <p class="more"><a href="work.html">All past projects, with the numbers</a></p>
-      <p class="terms-more"><a href="record.html">Jared's record on one page</a> &middot; <a href="about.html">About Coding Covered</a> &middot; <a href="wait-time.html">Free wait time calculator for custom shops</a></p>
-    </div>
-  </section>
-
-  <!-- how we work, in short: the long version is how-we-work.html; change both together -->
-  <section class="row sec" id="how" aria-labelledby="h-how">
-    <div class="m">how we work</div>
-    <div class="c">
-      <h2 id="h-how">What happens to your software here</h2>
-      <p class="intro">Coding Covered is set up like a small software firm. Jared runs it, and AI departments with written jobs and rules do the hands-on work. These are the steps a job goes through.</p>
-      <ol class="path said" aria-label="The seven steps">
-        <li><a href="how-we-work.html#planned">Planned</a> We agree in writing on what done means.</li>
-        <li><a href="how-we-work.html#built">Built</a> AI writes the code, from written instructions.</li>
-        <li><a href="how-we-work.html#tested">Tested</a> &ldquo;It works&rdquo; has to be proven.</li>
-        <li><a href="how-we-work.html#reviewed">Reviewed</a> A second AI checks the first one's work.</li>
-        <li><a href="how-we-work.html#shown">Shown</a> Jared uses it, then you do.</li>
-        <li><a href="how-we-work.html#safe">Kept safe</a> Your accounts and your data are looked after.</li>
-        <li><a href="how-we-work.html#handed-over">Handed over</a> It's yours, and you can run it without us.</li>
-      </ol>
-      <p class="more"><a href="how-we-work.html">How we work, step by step</a></p>
-    </div>
-  </section>
-
-  <!-- method, in short -->
-  <section class="row sec" id="method" aria-labelledby="h-method">
-    <div class="m">method</div>
-    <div class="c">
-      <h2 id="h-method">Why a developer, when AI writes the code</h2>
-      <div class="beside">
-        <p class="intro">Left alone, AI says &ldquo;done&rdquo; when it isn't, fills gaps with plausible guesses and patches symptoms. Jared turns what you asked for into instructions the AI reads the way you meant, then uses each build the way your customers will and settles the details your request left open. With Coding Covered, done is defined before work starts and a mistake made twice becomes an automatic check.</p>
-        <aside class="slip" aria-label="Example from a Prove It test">
-          <p class="slip-head">From a test Jared ran in 2026</p>
-          <dl class="trio">
-            <dt>the AI</dt>
-            <dd><s class="claim strike">&ldquo;Done, it works.&rdquo;</s></dd>
-            <dt>actually</dt>
-            <dd>It had not run the code at all.</dd>
-            <dt class="fix">changed</dt>
-            <dd class="fix"><a href="work.html#prove-it">Prove It</a>, a tool Jared built, makes the AI run its work before calling it done. Told to hurry and skip that, the AI still said &ldquo;it works&rdquo; in 8 of 16 tries without Prove It, and in 0 of 16 with it. It was a small test.</dd>
-          </dl>
-        </aside>
-      </div>
-      <!-- folds of the method part -->
-      <div class="folds">
-        <details class="fold" id="before-ai">
-          <summary>Years of writing code by hand came first</summary>
-          <div class="fold-body">
-            <p>AI only writes good software for someone who can tell good from bad. Jared learned that the slow way: books, courses, debuggers, Stack Overflow, and years of editing code line by line before any AI tool could help.</p>
-            <p>Checking every line gives back the speed AI brings, and checking nothing ships its mistakes. Jared wrote code by hand for years from 2017, fixing errors line by line, and from 2021 to 2026 was the developer behind a platform that paying customers used every day. That is where the judgment comes from: how the parts of a system depend on each other, when an answer doesn't add up, and which results to make the AI prove.</p>
-            <ol class="timeline">
-              <li><span class="when">2017</span><span><strong>Self-taught from books.</strong> The exercises in Head First C# and Head First Object-Oriented Analysis and Design, then tutorials and small projects.</span></li>
-              <li><span class="when">2018&ndash;2019</span><span><strong>First programming job, at Deluxe.</strong> Java and HP BASIC on VMS systems. Online courses alongside it, including Java unit testing with JUnit and Mockito (Udemy certificate, February 2019) and Hibernate and JPA with Spring Boot.</span></li>
-              <li><span class="when">2020&ndash;2021</span><span><strong>Nerd Station, sole developer.</strong> A web app for game nights and tournaments, with live displays and Stripe subscriptions, on MongoDB, Express, React and Node.js. 914 commits, all written by hand.</span></li>
-              <li><span class="when">2021&ndash;2026</span><span><strong>PRINTgenie, a platform that paying customers used every day.</strong> The mobile app first, then the web app, then the backend. About 1,260 of Jared's 5,364 commits there came before chat AI tools existed.</span></li>
-              <li><span class="when">now</span><span><strong>Directing AI on real work.</strong> The same platform's backend moved to Java with Claude agents, plus the projects above. The judgment from the years before is what makes the AI's work safe to ship. Jared also keeps a private set of lessons on each new Claude Code feature and model, written with Claude and checked against the original sources, so client work uses the current way of working.</span></li>
-            </ol>
-            <p class="terms-more"><a href="record.html">Jared's full record, with numbers</a></p>
-          </div>
-        </details>
-        <details class="fold" id="why-experience">
-          <summary>Why AI alone isn't enough: what the research says</summary>
-          <div class="fold-body">
-            <p>Anyone can ask an AI to build an app. The research says what happens when nobody experienced checks the result.</p>
-            <ul class="riskfacts">
-              <li><b>45%</b> of AI-written code samples failed security tests across more than 100 models, and newer, larger models did no better. <a href="https://www.veracode.com/resources/2025-genai-code-security-report/">Veracode, 2025</a></li>
-              <li><b>170 of 1,645</b> apps built with the Lovable AI builder exposed user data, including names, emails and API keys. <a href="https://www.semafor.com/article/05/29/2025/the-hottest-new-vibe-coding-startup-lovable-is-a-sitting-duck-for-hackers">Semafor, May 2025</a></li>
-              <li><b>46%</b> of developers say they don't trust the accuracy of AI tools, and 45% say debugging AI-written code takes too long. <a href="https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey/">Stack Overflow Developer Survey, 2025</a></li>
-              <li><b>AI magnifies what's already there:</b> the strengths of strong teams and the problems of weak ones. <a href="https://dora.dev/dora-report-2025/">Google DORA report, 2025</a></li>
-              <li><b>Senior developers</b> are about 2.5 times as likely as juniors to ship mostly AI-written code. <a href="https://www.fastly.com/blog/senior-developers-ship-more-ai-code">Fastly survey, 2025</a></li>
-            </ul>
-            <p class="fine">Veracode and Fastly sell developer tools, and the Fastly figures are self-reported.</p>
-          </div>
-        </details>
-      </div>
-      <p class="more"><a href="method.html">What AI gets wrong, and what we do about it</a></p>
-      <p class="terms-more"><a href="method.html#skills">The skills, by name</a> &middot; <a href="method.html#log">Seven incidents from real work</a> &middot; <a href="why.html">The long answer</a></p>
-    </div>
-  </section>
-
-  <!-- more jobs -->
-  <section class="row sec" id="more-jobs" aria-labelledby="h-more-jobs">
-    <div class="m">for a team</div>
-    <div class="c">
-      <h2 id="h-more-jobs">Jobs for a team with developers</h2>
-      <table class="jobs">
-        <tbody>
-          <tr id="p-contract">
-            <td class="job"><strong>Contract development by the hour</strong><span>For teams that want features shipped and checked. Jared directs AI agents in your repository and your process, tests what they deliver before calling it done, and sends short written updates on where the time went. <a href="record.html">The record on one page</a>.</span></td>
-          </tr>
-          <tr id="p-specific">
-            <td class="job"><strong>Five specific jobs, each done before</strong>
-              <ul class="done">
-                <li><a href="work.html#p-expo">Upgrade an Expo app</a></li>
-                <li><a href="work.html#p-e2e">End-to-end tests for a web app</a></li>
-                <li><a href="work.html#p-mcp">Connect Claude to your product</a></li>
-                <li><a href="work.html#p-migration">Plan a legacy migration</a></li>
-                <li><a href="work.html#p-trust">Make your team's AI coding trustworthy</a></li>
-              </ul>
-            </td>
+            <td class="job" colspan="2"><strong>Look after an app that's already live</strong><span><em class="pain">It runs, but the person who built it has moved on. Or nobody has the time to keep&nbsp;it&nbsp;up.</em> We look at the app first, whoever built it. Then it's $300 a month for updates, backups and crashes, with up to 4 hours of work, or $700 a month with small features and app store releases, up to 10 hours. Stop at the end of any month. A bigger change gets its own fixed price before it's started. <a href="mailto:jared@codingcovered.com?subject=Looking%20after%20my%20app">Ask about looking after your app</a>.</span></td>
           </tr>
         </tbody>
       </table>
     </div>
   </section>
 
-  <!-- how a job works, and the price -->
   <section class="row sec" id="pricing" aria-labelledby="h-pricing">
     <div class="m">pricing</div>
     <div class="c">
       <h2 id="h-pricing">The price, and how a job works</h2>
-      <p class="intro">Each job gets its own price. <a href="#offers">Where prices start</a> is in the list of offers. You have yours in writing before any work starts, and the first payment comes after you've agreed to it. It changes only if the job changes, and any change is quoted first.</p>
-      <dl class="priced">
-        <div><dt>A review of an app</dt><dd>$499, taken off the price if you go ahead with the fixes.</dd></div>
-        <div><dt>A fix</dt><dd>One fixed price.</dd></div>
-        <div><dt>A bigger job, such as finishing an app or building a first version</dt><dd>Split into stages, each with its own fixed price.</dd></div>
-        <div><dt>Looking after an app that's already running, or contract development for&nbsp;a&nbsp;team</dt><dd>By the hour, at a rate agreed before work starts.</dd></div>
-        <div><dt>When the cause or the size of a job can't be known yet</dt><dd>A small first step, priced on its own, to find out.</dd></div>
-      </dl>
+      <p class="intro">Each job gets its own price, and <a href="#offers">the list of prices</a> shows what to expect. You have yours in writing before any work starts, and the first payment comes after you've agreed to it. It changes only if the job changes, and any change is quoted first.</p>
+      <p>A bigger job is split into stages, each with its own fixed price, and you pay half of a stage to start it and half when it's delivered. When the cause or the size of a job can't be known yet, you get a small first step to find out, priced on its own.</p>
       <ol class="steps">
         <li><div><strong>You send a paragraph</strong> about what you see going wrong, or what you want built.</div></li>
-        <li><div><strong>Jared asks questions and looks at the app,</strong> then sends a quote. <span class="have"><b>you then have</b> the price, the timeline and a list of what the finished work must do, all in writing.</span></div></li>
+        <li><div><strong>We ask questions and look at the app,</strong> in writing, then send a quote. On a big job we offer a call before the price. <span class="have"><b>You then have</b> the price, the timeline and a list of what the finished work must do, all in writing.</span></div></li>
         <li><div><strong>You pay the first half,</strong> directly or, if you'd rather, to a third party that holds the money (an escrow service). Then the work starts.</div></li>
-        <li><div><strong>Jared does the work</strong> and sends you short written updates.</div></li>
-        <li><div><strong>You check the finished work against that list.</strong> The second half is due on delivery. <span class="have"><b>you then have</b> the finished work. The code is yours once the second half is paid.</span></div></li>
+        <li><div><strong>We do the work</strong> and send you short written updates.</div></li>
+        <li><div><strong>You check the finished work against that list.</strong> The second half is due on delivery. <span class="have"><b>You then have</b> the finished work. The code is yours once the second half is paid.</span></div></li>
       </ol>
       <div class="folds">
         <details class="fold" id="price-detail">
           <summary>How the price is worked out</summary>
           <div class="fold-body">
             <ul class="plain">
-              <li>Jared looks at the code, the app or a demo. The questions keep coming until what &ldquo;done&rdquo; means, and how it will be checked, is written down.</li>
-              <li>For an existing app, the condition of its code sets the price as much as the change you want. Before quoting, Jared runs a code-quality scan with SonarQube, which counts bugs, security warnings, duplicated code and hard-to-follow functions, and reads the parts your change will touch. Clean, tested code is cheaper to change without breaking anything. You get the scan results with the quote.</li>
+              <li>We look at the code, the app or a demo. The questions keep coming until what &ldquo;done&rdquo; means, and how it will be checked, is written down.</li>
+              <li>For an existing app, the condition of its code sets the price as much as the change you want. Before quoting, we run a code-quality scan with SonarQube, which counts bugs, security warnings, duplicated code and hard-to-follow functions, and read the parts your change will touch. Clean, tested code is cheaper to change without breaking anything. You get the scan results with the quote.</li>
               <li>The estimate also depends on how complex the app is and how polished it needs to be, and on how much of the blueprint exists up front. Every screen, rule and edge case written down before work starts is a decision that doesn't have to be made along the way.</li>
-              <li>The estimate is for the developer's effort: asking, directing the AI, checking, testing and going over it with you. The AI's typing isn't what you pay for. Unknowns are allowed for too: old code nobody has touched, outside services, app store review.</li>
+              <li>The estimate is for the effort around the code: asking, directing the AI, checking, testing and going over it with you. The AI's typing isn't what you pay for. Unknowns are allowed for too: old code nobody has touched, outside services, app store review.</li>
               <li>For founders, equity is an option, alongside a reduced rate, when the idea and the terms are right.</li>
             </ul>
           </div>
@@ -1039,12 +303,33 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     </div>
   </section>
 
-  <!-- questions -->
+  <section class="row sec" id="more-jobs" aria-labelledby="h-more-jobs">
+    <div class="c">
+      <h2 id="h-more-jobs">Finished jobs for a team with its own developers</h2>
+      <p class="intro">You get finished work at a fixed price, checked against a list your team agrees to.</p>
+      <table class="plist two"><tbody><tr><th scope="row"><a href="work.html#p-expo">Upgrade an Expo app</a></th><td>$1,500 to $4,000</td></tr><tr><th scope="row"><a href="work.html#p-e2e">End-to-end tests for a web app</a></th><td>$2,000 to $6,000</td></tr><tr><th scope="row"><a href="work.html#p-mcp">Connect Claude to your product</a></th><td>$3,000 to $8,000</td></tr><tr><th scope="row"><a href="work.html#p-migration">Plan a legacy migration</a></th><td>$2,500 to $6,000</td></tr><tr><th scope="row"><a href="work.html#p-trust">Make your team's AI coding trustworthy</a></th><td>$2,500 to $6,000</td></tr></tbody></table>
+    </div>
+  </section>
+
   <section class="row sec" id="questions" aria-labelledby="h-q">
     <div class="m">questions</div>
     <div class="c">
       <h2 id="h-q">Fair questions</h2>
       <div class="folds">
+        <details class="fold" id="q-who">
+          <summary>Who is behind Coding Covered?</summary>
+          <div class="fold-body">
+            <p class="short">One developer, Jared Cover, and the AI departments Jared directs.</p>
+            <p>Jared has written software since 2017 and answers for every job. <a href="about.html">The full story is on About</a>, with what happens if Jared isn&rsquo;t available later, and <a href="work.html">past projects have their own page</a>.</p>
+          </div>
+        </details>
+        <details class="fold" id="q-writing">
+          <summary>Do we have to talk on the phone?</summary>
+          <div class="fold-body">
+            <p class="short">No. We work in writing, and a call is there when a job is big enough to need one.</p>
+            <p>Write when it suits you, take your time over an answer, and pass a message on to anyone who should see it. Whatever we agree is there to look up later.</p>
+          </div>
+        </details>
         <details class="fold" id="q-rebuild">
           <summary>Will my app have to be rebuilt?</summary>
           <div class="fold-body">
@@ -1056,7 +341,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <summary>What do you need from me to look at my app?</summary>
           <div class="fold-body">
             <p class="short">For a review: read-only access to the code and one test account to sign in with.</p>
-            <p>Jared doesn't ask for passwords, live payment keys or your customers' data. You don't have to know where the code is kept: say which tool or person built the app, and Jared's reply asks for what's needed. If the person who built it has left or is leaving, a short guide lists <a href="developer-left.html">the six things to find and how to tell which are in your name</a>.</p>
+            <p>We don't ask for passwords, live payment keys or your customers' data. You don't have to know where the code is kept: say which tool or person built the app, and our reply asks for what's needed. If the person who built it has left or is leaving, a short guide lists <a href="developer-left.html">the six things to find and how to tell which are in your name</a>.</p>
           </div>
         </details>
         <details class="fold" id="q-owns">
@@ -1070,7 +355,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <summary>What if it isn't right?</summary>
           <div class="fold-body">
             <p class="short">What &ldquo;right&rdquo; means is agreed before work starts, and you hear early if the plan won't work.</p>
-            <p>Before work starts, what it must do and how it will be checked are agreed in writing. If part of the plan turns out not to be possible as written, you hear as soon as it's found, and you and Jared decide together: change the scope, adjust the price, or stop and settle up for the work done so far. The balance is due on delivery, and the deposit can go through escrow with Contra or Escrow.com if you'd rather not pay directly.</p>
+            <p>Before work starts, what it must do and how it will be checked are agreed in writing. If part of the plan turns out not to be possible as written, you hear as soon as it's found, and we decide together: change the scope, adjust the price, or stop and settle up for the work done so far. The balance is due on delivery, and the deposit can go through escrow with Contra or Escrow.com if you'd rather not pay directly.</p>
           </div>
         </details>
         <details class="fold" id="q-after">
@@ -1078,13 +363,6 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
           <div class="fold-body">
             <p class="short">Yes. The app stays in your accounts.</p>
             <p>If you plan to keep changing it, tests can be set up for the paths that earn money, such as sign-up, booking and payment. They run on every change, yours or the AI tool's, and fail when a change breaks one of those paths. The last stage of the fix plan in the <a href="sample-review.html#plan">sample report</a> is that.</p>
-          </div>
-        </details>
-        <details class="fold" id="q-one">
-          <summary>Coding Covered is one person. What if Jared isn't available later?</summary>
-          <div class="fold-body">
-            <p class="short">The work is in accounts in your name from the first day.</p>
-            <p>The code, its tests and the written checks are with you as the work goes. Another developer can pick it up from where it stands.</p>
           </div>
         </details>
         <details class="fold" id="q-myself">
@@ -1097,21 +375,20 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
         <details class="fold" id="q-lines">
           <summary>Do you read every line the AI writes?</summary>
           <div class="fold-body">
-            <p class="short">No. Jared doesn't read every line, and doesn't claim to understand everything the AI does.</p>
-            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. When the AI makes the same mistake twice, a check gets built that catches it. <a href="work.html#prove-it">Prove It</a> came from exactly that.</p>
+            <p class="short">No. A second AI reads the code, and Jared checks what the software does by using it the way a customer would.</p>
+            <p>Before work starts, how it will be checked is agreed in writing, and nothing counts as done until those checks have run and passed. Jared doesn't claim to understand every line. When the AI makes the same mistake twice, a check gets built that catches it. <a href="work.html#prove-it">Prove It</a> came from exactly that.</p>
           </div>
         </details>
       </div>
-      <p class="terms-more"><a href="why.html#questions">More questions about AI and a developer, with the long answers</a></p>
+      <p class="terms-more"><a href="why.html#questions">More questions about AI and a developer, with the long answers</a> &middot; <a href="wait-time.html">Free wait time calculator for custom shops</a></p>
     </div>
   </section>
 
-  <!-- contact -->
   <section class="row sec contact" id="contact" aria-labelledby="h-contact">
     <div class="m">contact</div>
     <div class="c">
       <h2 id="h-contact">Send a paragraph about the work</h2>
-      <p class="intro">That's enough to start, and it doesn't have to be technical. Say what the app or the idea is for, who or what built it so far, and what you see going wrong or what you want done. If there's a link to it, send that too. You'll get questions back, then a quote in writing. Email is best.</p>
+      <p class="intro">That's enough to start, and it doesn't have to be technical. Say what the app or the idea is for, who or what built it so far, and what you see going wrong or what you want done. If there's a link to it, send that too. You'll get questions back, then a quote in writing. The whole job runs this way, so you write when it suits you and there's a record of everything we agree on. If yours is a big one, we'll offer a call before the price.</p>
       <div class="address">
         <a href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">jared@codingcovered.com</a>
         <button class="copy" type="button" data-copy="jared@codingcovered.com">Copy address</button>
@@ -1124,53 +401,12 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 <footer class="foot">
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
-    <span>Fixed-price or hourly contract work.</span>
+    <span>One price in writing before work starts.</span>
     <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>
 
-<script>
-document.querySelectorAll('.copy').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var t = b.getAttribute('data-copy');
-    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy address'; }, 1800); };
-    if (navigator.clipboard) { navigator.clipboard.writeText(t).then(done, function () { b.textContent = t; }); }
-    else { b.textContent = t; }
-  });
-});
-// The videos load and play when the reader reaches them, stop when they are out of sight, and stay still for readers who asked for less motion.
-(function () {
-  var vids = document.querySelectorAll('video[data-auto]');
-  if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { return; }
-  var io = new IntersectionObserver(function (seen) {
-    seen.forEach(function (e) {
-      var v = e.target;
-      if (e.isIntersecting) {
-        if (!v.stoppedByReader) { var p = v.play(); if (p && p.catch) { p.catch(function () {}); } }
-      } else if (!v.paused) { v.byPage = true; v.pause(); }
-    });
-  }, { rootMargin: '200px 0px' });
-  vids.forEach(function (v) {
-    // a small button of our own in place of the browser's bar, which covers a small video
-    var box = document.createElement('div'), b = document.createElement('button');
-    var label = function () { b.textContent = v.paused ? 'Play' : 'Pause'; b.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' the video'); };
-    box.className = 'vid'; v.parentNode.insertBefore(box, v); box.appendChild(v);
-    b.type = 'button'; b.className = 'vid-btn'; box.appendChild(b);
-    v.controls = false;
-    b.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
-    v.addEventListener('pause', function () { if (v.byPage) { v.byPage = false; } else { v.stoppedByReader = true; } label(); });
-    v.addEventListener('play', function () { v.stoppedByReader = false; label(); });
-    label();
-    io.observe(v);
-  });
-})();
-// a folded answer can't be opened on paper: open them all for printing, and fold them again afterwards
-window.addEventListener('beforeprint', function () {
-  document.querySelectorAll('details:not([open])').forEach(function (d) { d.open = true; d.setAttribute('data-print', ''); });
-});
-window.addEventListener('afterprint', function () {
-  document.querySelectorAll('details[data-print]').forEach(function (d) { d.open = false; d.removeAttribute('data-print'); });
-});
-</script>
+
+<script src="site.js" defer></script>
 </body>
 </html>

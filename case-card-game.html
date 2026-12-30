@@ -21,20 +21,20 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
 </head>
-<body>
+<body class="pg">
 <a class="skip" href="#main">Skip to the page</a>
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="index.html">Coding Covered</a>
   <nav class="nav" aria-label="Site">
     <a href="what-we-build.html">Offers</a>
     <a href="work.html">Work</a>
     <a href="how-we-work.html">How we work</a>
-    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#offers">Prices</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
     <a class="mail" href="index.html#contact">Contact</a>
@@ -46,19 +46,10 @@
 <main id="main" class="sheet">
 
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m"><a class="back" href="work.html">&larr; past projects</a></div>
-    <div class="c">
-      <p class="kicker">Case study &middot; my own project &middot; March 2026 to now</p>
-      <h1 id="h-top">A 2006 card game, rebuilt to play online</h1>
-      <p class="lede">A collectible card game was printed in 2006 and has been out of print for years. I had a rulebook and a box of the cards. Nine months later two people can sign in from different places and play a full game, with a Java server that enforces the rules and a computer opponent for when nobody else is around. Claude wrote the code. I knew the game. You can play it at <a href="https://aquilonia.net">Aquilonia.net</a>.</p>
-      <dl class="brief">
-        <div><dt>what it is</dt><dd>A two-player online card game in the browser: accounts, deck building, eight starter decks, a computer opponent and a guided first game.</dd></div>
-        <div><dt>my part</dt><dd>Sole developer. I supplied the rules as they play on a real table, decided what to build, and judged the result by playing it.</dd></div>
-        <div><dt>where it stands</dt><dd>Play it at <a href="https://aquilonia.net">Aquilonia.net</a>.</dd></div>
-        <div><dt>size</dt><dd>6,274 commits, 5,762 of them co-written with Claude. About 4,300 tests. 196 cards in the set.</dd></div>
-        <div><dt>the hard part</dt><dd>Getting an AI that has never seen the game played to follow rules that live in a rulebook, a designer's FAQ and my memory of the table.</dd></div>
-      </dl>
-      <ul class="toc">
+    <div class="in say"><a class="back" href="work.html">&larr; past projects</a><div><h1 id="h-top">A 2006 card game, rebuilt to play online</h1><p class="byline">Case study &middot; my own project &middot; March 2026 to now</p></div>
+      <div><p class="lede">A collectible card game was printed in 2006 and has been out of print for years. I had a rulebook and a box of the cards. Nine months later two people can sign in from different places and play a full game, with a Java server that enforces the rules and a computer opponent for when nobody else is around. Claude wrote the code. I knew the game. You can play it at <a href="https://aquilonia.net">Aquilonia.net</a>.</p></div></div>
+    <div class="wall over"><div class="in">
+<figure><video src="img/card-game-play.mp4" poster="img/card-table.jpg" width="1280" height="614" muted loop playsinline controls preload="none" aria-label="The card game in a browser: the lobby and a starter deck, then a game against the computer, with foes laid out, a combat close-up and damage dealt."></video><figcaption>A game against the computer, in the browser.</figcaption></figure><ul class="toc">
         <li><a href="#story">Start to finish</a></li>
         <li><a href="#problems">What went wrong</a></li>
         <li><a href="#checks">The checks</a></li>
@@ -66,15 +57,22 @@
         <li><a href="#part">My part</a></li>
         <li><a href="#numbers">Numbers</a></li>
       </ul>
-    </div>
+    </div></div>
   </section>
+  <div class="row"><div class="c"><dl class="brief">
+        <div><dt>what it is</dt><dd>A two-player online card game in the browser: accounts, deck building, eight starter decks, a computer opponent and a guided first game.</dd></div>
+        <div><dt>my part</dt><dd>Sole developer. I supplied the rules as they play on a real table, decided what to build, and judged the result by playing it.</dd></div>
+        <div><dt>where it stands</dt><dd>Play it at <a href="https://aquilonia.net">Aquilonia.net</a>.</dd></div>
+        <div><dt>size</dt><dd>6,274 commits, 5,762 of them co-written with Claude. About 4,300 tests. 196 cards in the set.</dd></div>
+        <div><dt>the hard part</dt><dd>Getting an AI that has never seen the game played to follow rules that live in a rulebook, a designer's FAQ and my memory of the table.</dd></div>
+      </dl></div></div>
 
   <!-- story -->
   <section class="row sec" id="story" aria-labelledby="h-story">
-    <div class="m">start to finish</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-story">Start to finish</h2>
-      <p class="intro">The work came in bursts: 372 commits in March, 738 in April, almost none over the summer, then 1,622 in September and 1,069 in November.</p>
+      <div class="body">
+      <p class="intro">The work came in bursts: 372 commits in March, 738 in April, almost none over the summer, then 1,622 in September and 1,069 in November.</p></div>
     </div>
   </section>
 
@@ -152,10 +150,10 @@
 
   <!-- problems -->
   <section class="row sec" id="problems" aria-labelledby="h-prob">
-    <div class="m">what went wrong</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-prob">What went wrong, and what I changed</h2>
-      <p class="count">Beside each date is the Claude model in use, read from the session and commit records for those days.</p>
+      <div class="body">
+      <p class="count">Beside each date is the Claude model in use, read from the session and commit records for those days.</p></div>
     </div>
   </section>
 
@@ -256,9 +254,9 @@
 
   <!-- checks -->
   <section class="row sec" id="checks" aria-labelledby="h-checks">
-    <div class="m">the checks</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-checks">What checks the game today</h2>
+      <div class="body">
       <ul>
         <li><strong>Server tests:</strong> 1,857, including the rulebook's own worked fights.</li>
         <li><strong>Client tests:</strong> 1,928 test definitions.</li>
@@ -270,30 +268,30 @@
         <li><strong>Film:</strong> anything a player sees is judged from frames of the real screen.</li>
       </ul>
       <p>What it doesn't have: a server that runs the tests on every change. They run in three sets on my machine: a fast one, a short one and the full one. The game plays on a phone held sideways, and there is no upright layout.</p>
-      <p>Built with Java and Spring Boot on the server, React, TypeScript, PixiJS and three.js in the browser, WebSockets between them, and one small cloud server.</p>
+      <p>Built with Java and Spring Boot on the server, React, TypeScript, PixiJS and three.js in the browser, WebSockets between them, and one small cloud server.</p></div>
     </div>
   </section>
 
   <!-- dropped -->
   <section class="row sec" id="cut" aria-labelledby="h-cut">
-    <div class="m">what I dropped</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-cut">What I dropped along the way</h2>
+      <div class="body">
       <ul class="nolist">
         <li>The 2025 attempt and its database.</li>
         <li>Game state kept in the browser, replaced by the server as referee.</li>
         <li>A pop-up view of each area of the board, removed in May.</li>
         <li>An old-terminal screen effect from March.</li>
         <li>Running several AI workers at once, after a review in September of what each step cost.</li>
-      </ul>
+      </ul></div>
     </div>
   </section>
 
   <!-- my part -->
   <section class="row sec" id="part" aria-labelledby="h-part">
-    <div class="m">my part</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-part">What I brought that the AI didn't</h2>
+      <div class="body">
       <ul>
         <li><strong>The game as it plays on a table.</strong> In the first week: a discard the AI treated as a cost is an optional benefit, and the opponent's move cards are played face down first. In November: how two cards actually meet in a fight.</li>
         <li><strong>Doubt.</strong> When computer players had played 398 games and reported little: &ldquo;that's really all you found from 398 games?&rdquo;</li>
@@ -305,13 +303,12 @@
       <blockquote class="note small"><p>From the project's lessons, number 67: &ldquo;One human hour found four things 195 judges never saw.&rdquo;</p></blockquote>
       <div class="next">
         <p><strong>What I can do for you:</strong> <a href="index.html#p-first">build the first working version of your idea</a>, with the checks that make it stay working.</p>
-      </div>
+      </div></div>
     </div>
   </section>
 
   <!-- numbers -->
   <section class="row sec" id="numbers" aria-labelledby="h-num">
-    <div class="m">numbers</div>
     <div class="c">
       <h2 id="h-num">Numbers, and how each was counted</h2>
       <div class="wide">
@@ -329,20 +326,25 @@
         </tbody>
       </table>
       </div>
+      
+    </div>
+  </section>
+
+  <section class="row sec contact" aria-label="Contact"><div class="c">
       <div class="next">
         <p class="next-mail"><a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a><span>A paragraph about the app or the idea is enough to start. Send it to jared@codingcovered.com.</span></p><p><a href="work.html">Back to past projects</a></p>
       </div>
-    </div>
-  </section>
+  </div></section>
 
 </main>
 
 <footer class="foot">
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
-    <span>Fixed-price or hourly contract work.</span>
+    <span>One price in writing before work starts.</span>
     <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>
+<script src="site.js" defer></script>
 </body>
 </html>

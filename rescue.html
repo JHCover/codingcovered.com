@@ -21,25 +21,20 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
-<style>
-.card ul.incl { margin: 10px 0 0; padding-left: 1.15em; font-size: 17px; line-height: 1.45; color: var(--ink-2); }
-.card ul.incl li { margin-bottom: .3em; }
-.brief mark.todo { margin-top: 0; }
-</style>
 </head>
-<body>
+<body class="pg">
 <a class="skip" href="#main">Skip to the page</a>
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="index.html">Coding Covered</a>
   <nav class="nav" aria-label="Site">
     <a href="what-we-build.html">Offers</a>
     <a href="work.html">Work</a>
     <a href="how-we-work.html">How we work</a>
-    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#offers">Prices</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
     <a class="mail" href="#contact">Contact</a>
@@ -51,23 +46,21 @@
 <main id="main" class="sheet">
 
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m"><a class="back" href="index.html">&larr; home</a></div>
-    <div class="c">
-      <p class="kicker">App rescue &middot; until the shutdowns</p>
-      <h1 id="h-top">Stranded on Anything or Rocket?</h1>
-      <p class="lede">Both AI app builders are shutting down, and the apps built on them go offline with them. Coding Covered moves your app to hosting you own, for a price you know up front, and checks that it works before the deadline.</p>
-      <dl class="brief">
+    <div class="in say"><div><h1 id="h-top">Stranded on Anything or Rocket?</h1><p class="byline">App rescue &middot; until the shutdowns</p></div>
+      <div><p class="lede">Both AI app builders are shutting down, and the apps built on them go offline with them. Coding Covered moves your app to hosting you own, for a price you know up front, and checks that it works before the deadline.</p></div></div>
+    <div class="wall"><div class="in two">
+<svg class="draw" viewBox="0 0 240 160" aria-hidden="true" focusable="false"><path d="M0 134H240" stroke="var(--k)" stroke-width="3"/><rect x="24" y="112" width="136" height="8" rx="2" fill="var(--k)"/><rect x="38" y="58" width="100" height="54" rx="2" fill="var(--p)"/><path d="M32 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M48 42h16v18a8 8 0 0 1-16 0Z" fill="var(--p)"/><path d="M64 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M80 42h16v18a8 8 0 0 1-16 0Z" fill="var(--p)"/><path d="M96 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M112 42h16v18a8 8 0 0 1-16 0Z" fill="var(--p)"/><path d="M128 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M32 42h112" stroke="var(--k)" stroke-width="3"/><rect x="48" y="78" width="38" height="24" rx="2" fill="var(--c)"/><rect x="100" y="76" width="24" height="36" rx="2" fill="var(--a)"/><circle cx="119" cy="95" r="2" fill="var(--p)"/><path d="M164 120V74a6 6 0 0 1 6-6h24l18 24h6a6 6 0 0 1 6 6v22Z" fill="var(--a)"/><path d="M174 78h17l12 16h-29Z" fill="var(--p)"/><circle cx="56" cy="122" r="13" fill="var(--k)"/><circle cx="56" cy="122" r="5" fill="var(--p)"/><circle cx="86" cy="122" r="13" fill="var(--k)"/><circle cx="86" cy="122" r="5" fill="var(--p)"/><circle cx="196" cy="122" r="13" fill="var(--k)"/><circle cx="196" cy="122" r="5" fill="var(--p)"/></svg><dl class="brief">
         <div><dt>Rocket</dt><dd>Closes December 31. Hosted sites go offline, custom domains included. Rocket told its users this by email on November 28.</dd></div>
         <div><dt>Anything</dt><dd>Hosting ends January 4 and apps go offline. Unexported code, databases and secrets are deleted on March 4.</dd></div>
         <div><dt>domains</dt><dd>On Anything, the free move to name.com closed on December 21. The last day to start a normal transfer is December 28.</dd></div>
       </dl>
-    </div>
+    </div></div>
   </section>
 
   <section class="row sec" aria-labelledby="h-breaks">
-    <div class="m">what breaks</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-breaks">The export is the easy part</h2>
+      <div class="body">
       <p class="intro">Downloading the code takes minutes. These are the parts that stop an app working after the move:</p>
       <ul>
         <li><strong>The database.</strong> Rocket's export leaves out your Supabase data, and Anything's comes as a zip that has to be restored somewhere.</li>
@@ -75,12 +68,11 @@
         <li><strong>Keys.</strong> Rocket's exported settings hold placeholders, not your real keys.</li>
         <li><strong>Payments.</strong> Stripe webhooks need new addresses, and on Anything, Stripe should be released only once the new app is live.</li>
         <li><strong>Your domain.</strong> Transfers take days and have their own deadlines.</li>
-      </ul>
+      </ul></div>
     </div>
   </section>
 
   <section class="row sec" id="offers" aria-labelledby="h-offers">
-    <div class="m">two prices</div>
     <div class="c">
       <h2 id="h-offers">A fixed price, done before your deadline</h2>
       <div class="cards">
@@ -115,9 +107,9 @@
   </section>
 
   <section class="row sec" aria-labelledby="h-how">
-    <div class="m">how it works</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-how">From email to a working app</h2>
+      <div class="body">
       <ol class="steps">
         <li><div><strong>You send a line about the app:</strong> what it does, which builder, and whether it has sign-in or payments.</div></li>
         <li><div><strong>Jared takes a free 15-minute look</strong> and replies with a fixed price and a finish date within a day.</div></li>
@@ -125,12 +117,12 @@
         <li><div><strong>The app moves to accounts in your name,</strong> and Jared tests it the way your customers use it: sign up, log in, pay, get the email.</div></li>
         <li><div><strong>You check it works.</strong> The other half is due then, and everything is yours.</div></li>
       </ol>
-      <p class="also">Everyone uses the same AI models, but not everyone has the same AI setup. Jared has built and tested his own for this kind of move, with separate jobs for reading code, moving data and testing, which is how it gets done fast and still checked. <a href="how-we-work.html">How we work</a>.</p>
+      <p class="also">Everyone uses the same AI models, but not everyone has the same AI setup. Jared has built and tested his own for this kind of move, with separate jobs for reading code, moving data and testing, which is how it gets done fast and still checked. <a href="how-we-work.html">How we work</a>.</p></div>
     </div>
   </section>
 
   <section class="row sec contact" id="contact" aria-labelledby="h-contact">
-    <div class="m">contact</div>
+    
     <div class="c">
       <h2 id="h-contact">Email before your deadline</h2>
       <p class="intro">Say which builder, what the app does, and whether it has users, sign-in or payments. That's enough for a quote.</p>
@@ -149,7 +141,7 @@
 <footer class="foot">
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
-    <span>Fixed-price or hourly contract work.</span>
+    <span>One price in writing before work starts.</span>
     <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>
@@ -164,5 +156,6 @@ document.querySelectorAll('.copy').forEach(function (b) {
   });
 });
 </script>
+<script src="site.js" defer></script>
 </body>
 </html>

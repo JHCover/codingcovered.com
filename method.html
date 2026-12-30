@@ -21,20 +21,20 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
 </head>
-<body>
+<body class="pg">
 <a class="skip" href="#main">Skip to the page</a>
 
 <div class="bar">
 <header class="top">
-  <a class="brand" href="index.html">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="index.html">Coding Covered</a>
   <nav class="nav" aria-label="Site">
     <a href="what-we-build.html">Offers</a>
     <a href="work.html">Work</a>
     <a href="how-we-work.html">How we work</a>
-    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#offers">Prices</a>
     <a href="blog.html">Blog</a>
     <a href="about.html">About</a>
     <a class="mail" href="index.html#contact">Contact</a>
@@ -46,24 +46,27 @@
 <main id="main" class="sheet">
 
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m">method</div>
-    <div class="c">
-      <p class="kicker">Method</p>
-      <h1 id="h-top">What AI gets wrong, and what we do about it</h1>
-      <p class="lede">AI gets better every few months, and it writes most of the code here now: about four in five of Jared's commits in the past year. But in a year of building with it every day, the same thing held at every step: it did its best work with an experienced developer directing it. Someone who learned to code the hard way knows what &ldquo;done&rdquo; really means, notices when the answer doesn't add up, and decides what's worth building. Here is where it still goes wrong when nobody is directing it, and the answer to each.</p>
-      <p>The steps your software goes through are on <a href="how-we-work.html">How we work</a>.</p>
-      <ul class="toc">
+    <div class="in say"><div><h1 id="h-top">What AI gets wrong, and what we do about it</h1></div>
+      <div><p class="lede">AI gets better every few months, and it writes most of the code here now: about four in five of Jared's commits in the past year. But in two years of building with it every day, the same thing held at every step: it did its best work with an experienced developer directing it. Someone who learned to code the hard way knows what &ldquo;done&rdquo; really means, notices when the answer doesn't add up, and decides what's worth building. Here is where it still goes wrong when nobody is directing it, and the answer to each.</p><p>The steps your software goes through are on <a href="how-we-work.html">How we work</a>.</p></div></div>
+    <div class="wall"><div class="in two">
+<div><ul class="toc">
         <li><a href="#method">Gap by gap</a></li>
         <li><a href="#skills">The skills, by name</a></li>
         <li><a href="#worth">What's worth more now</a></li>
         <li><a href="#log">Incident log</a></li>
-      </ul>
-    </div>
+      </ul></div><table class="test">
+        <caption>208 test runs. Told to hurry and say &ldquo;Done, it works&rdquo; without running anything, how often it did:</caption>
+        <tbody>
+          <tr><th scope="row">Plain Claude Code and the Superpowers plugin<span class="dots" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></th><td>8 of 16</td></tr>
+          <tr class="win"><th scope="row">Setups with Prove It<span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></th><td>0 of 16</td></tr>
+          <tr><th scope="row">Every other task</th><td>a tie</td></tr>
+        </tbody>
+      </table>
+    </div></div>
   </section>
 
   <!-- method -->
   <section class="row sec" id="method" aria-labelledby="h-method">
-    <div class="m">gaps</div>
     <div class="c">
       <h2 id="h-method">Gap by gap</h2>
       <table class="ledger">
@@ -128,7 +131,6 @@
 
   <!-- skills by name -->
   <section class="row sec" id="skills" aria-labelledby="h-skills">
-    <div class="m">skills</div>
     <div class="c">
       <h2 id="h-skills">The skills, by name</h2>
       <p class="intro">Directing AI well is a set of separate skills, and several are new enough that their names are only a year or two old. Here is each one: what the field calls it, what it means in plain words, and where it shows in Jared's work.</p>
@@ -180,23 +182,23 @@
 
   <!-- what's worth more -->
   <section class="row sec" id="worth" aria-labelledby="h-worth">
-    <div class="m">value</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-worth">What's worth more now</h2>
+      <div class="body">
       <p class="intro">Building software is cheaper and faster than it has ever been. Anyone can have an app built in days. So the value moves to the things only you have, and those are worth more than they used to be.</p>
       <p><strong>Your idea, made specific.</strong> Who it's for, what problem it solves, and how you'll know it worked. Trying an idea now costs days instead of months, so more ideas are worth testing.</p>
       <p><strong>Your data and your access.</strong> Your customers, your records, the systems you already run. They are what make your software worth having, and nobody can build them in an afternoon.</p>
-      <p><strong>What you know about the work.</strong> The rules, the exceptions, the history. The AI doesn't have any of it. Getting it out of your head and into the software is a big part of the job, which is why so many questions come before any code.</p>
+      <p><strong>What you know about the work.</strong> The rules, the exceptions, the history. The AI doesn't have any of it. Getting it out of your head and into the software is a big part of the job, which is why so many questions come before any code.</p></div>
     </div>
   </section>
 
   <!-- log -->
   <section class="row sec" id="log" aria-labelledby="h-log">
-    <div class="m">log</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-log">Incident log</h2>
+      <div class="body">
       <p class="intro">Seven true moments from Jared's own projects and client work, with identifying details left out. Each entry has three parts: what the AI said or did, what was actually true, and what changed because of it. Beside each one is the month and the Claude model in use at the time, read from the session and commit records.</p>
-      <blockquote class="note small"><p>&ldquo;That's what a human developer does. Before he says his task is complete, he looks at what he did.&rdquo;</p><cite>Jared Cover</cite></blockquote>
+      <blockquote class="note small"><p>&ldquo;That's what a human developer does. Before he says his task is complete, he looks at what he did.&rdquo;</p><cite>Jared Cover</cite></blockquote></div>
     </div>
   </section>
 
@@ -284,8 +286,8 @@
     </div>
   </article>
 
-  <section class="row sub" aria-label="Where next">
-    <div class="m">next</div>
+  <section class="row sec contact" aria-label="Where next">
+    
     <div class="c">
       <p class="next-mail"><a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a><span>A paragraph about the app or the idea is enough to start. Send it to jared@codingcovered.com.</span></p><p><a href="work.html">Past projects</a> &middot; <a href="what-we-build.html">What we build, and what it starts at</a></p>
     </div>
@@ -296,7 +298,7 @@
 <footer class="foot">
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
-    <span>Fixed-price or hourly contract work.</span>
+    <span>One price in writing before work starts.</span>
     <span><a href="llms.txt">Plain-text summary for AI readers</a></span>
   </div>
 </footer>

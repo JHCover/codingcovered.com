@@ -21,14 +21,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pages.css">
 </head>
-<body>
+<body class="pg">
 <a class="skip" href="#main">Skip to the page</a>
 
+<div class="bar">
 <header class="top">
-  <a class="brand" href="https://codingcovered.com/">Coding Covered <span>· Jared Cover</span></a>
+  <a class="brand" href="https://codingcovered.com/">Coding Covered</a>
   <nav class="nav" aria-label="On this page">
     <a href="#save">Free checklist</a>
     <a href="#prices">Prices</a>
@@ -37,27 +38,19 @@
     <a class="mail" href="#contact">Contact</a>
   </nav>
 </header>
+</div>
 <hr class="page-rule">
 
 <main id="main" class="sheet">
 
   <section class="row page-hero" aria-labelledby="h-top">
-    <div class="m">for store owners</div>
-    <div class="c">
-      <p class="kicker">ProductCart is shutting down</p>
-      <h1 id="h-top">I'll move your store before it stops working</h1>
-      <p class="lede">If your online store runs on ProductCart, it has a last day. I can save all your records now, and move the store to Shopify for one flat price. You keep your products, your photos and your customers, and the old links that people have saved lead to the new pages.</p>
-      <p>I'm Jared Cover, a software developer near Austin, Texas. You'd deal with me the whole way.</p>
-      <div class="actions">
+    <div class="in say"><div><h1 id="h-top">I'll move your store before it stops working</h1><p class="byline">ProductCart is shutting down</p></div>
+      <div><p class="lede">If your online store runs on ProductCart, it has a last day. I can save all your records now, and move the store to Shopify for one flat price. You keep your products, your photos and your customers, and the old links that people have saved lead to the new pages.</p><p>I'm Jared Cover, a software developer near Austin, Texas. You'd deal with me the whole way.</p><div class="actions">
         <a class="btn" href="#contact">Ask about your store</a>
         <a class="plain" href="#save">Or save your records yourself, free</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="row terms-row" aria-label="The dates and the price">
-    <div class="m">the short version</div>
-    <div class="c">
+      </div></div></div>
+    <div class="wall"><div class="in two">
+<svg class="draw" viewBox="0 0 240 160" aria-hidden="true" focusable="false"><path d="M0 134H240" stroke="var(--k)" stroke-width="3"/><rect x="24" y="112" width="136" height="8" rx="2" fill="var(--k)"/><rect x="38" y="58" width="100" height="54" rx="2" fill="var(--p)"/><path d="M32 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M48 42h16v18a8 8 0 0 1-16 0Z" fill="var(--p)"/><path d="M64 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M80 42h16v18a8 8 0 0 1-16 0Z" fill="var(--p)"/><path d="M96 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M112 42h16v18a8 8 0 0 1-16 0Z" fill="var(--p)"/><path d="M128 42h16v18a8 8 0 0 1-16 0Z" fill="var(--b)"/><path d="M32 42h112" stroke="var(--k)" stroke-width="3"/><rect x="48" y="78" width="38" height="24" rx="2" fill="var(--c)"/><rect x="100" y="76" width="24" height="36" rx="2" fill="var(--a)"/><circle cx="119" cy="95" r="2" fill="var(--p)"/><path d="M164 120V74a6 6 0 0 1 6-6h24l18 24h6a6 6 0 0 1 6 6v22Z" fill="var(--a)"/><path d="M174 78h17l12 16h-29Z" fill="var(--p)"/><circle cx="56" cy="122" r="13" fill="var(--k)"/><circle cx="56" cy="122" r="5" fill="var(--p)"/><circle cx="86" cy="122" r="13" fill="var(--k)"/><circle cx="86" cy="122" r="5" fill="var(--p)"/><circle cx="196" cy="122" r="13" fill="var(--k)"/><circle cx="196" cy="122" r="5" fill="var(--p)"/></svg><div>
       <dl class="terms">
         <div class="term"><dt>hosting ends</dt><dd><span class="v">January 11</span> NetSource, the company behind ProductCart, stops hosting stores.</dd></div>
         <div class="term"><dt>everything ends</dt><dd><span class="v">February 10</span> After this, ProductCart stops working, wherever your store is hosted.</dd></div>
@@ -65,12 +58,15 @@
       </dl>
       <p class="terms-more">The dates are from <a href="https://productcart-kb.nsource.com/kb/productcart-sunset-faq">NetSource's own shutdown page</a>. If they host your store, ask them what happens to it on January 11.</p>
     </div>
+    </div></div>
   </section>
 
+
+
   <section class="row sec" id="save" aria-labelledby="h-save">
-    <div class="m">do this first</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-save">Save your records, free</h2>
+      <div class="body">
       <p class="intro">You can do this part yourself from your ProductCart control panel. Do it before January 11, even if you haven't decided what comes next. NetSource says it can't give you copies after that.</p>
       <ol class="steps">
         <li><div><strong>Customers and orders.</strong> Go to Reports, then Custom Data Export. Export the customers, the orders, and the ordered products. Include the Order ID with the ordered products, so each item can be matched to its order.</div></li>
@@ -80,12 +76,11 @@
         <li><div><strong>Settings.</strong> Take pictures of your shipping rates, tax settings and discount codes.</div></li>
         <li><div><strong>Email and web address.</strong> If NetSource runs your email, ask how to keep it. Then check that you can still sign in wherever your web address is registered.</div></li>
       </ol>
-      <p>Then open each file and look at it. Do the order dates go back as far as you expect? Are the last few products there?</p>
+      <p>Then open each file and look at it. Do the order dates go back as far as you expect? Are the last few products there?</p></div>
     </div>
   </section>
 
   <section class="row sec" id="prices" aria-labelledby="h-prices">
-    <div class="m">prices</div>
     <div class="c">
       <h2 id="h-prices">Or I'll do it for you</h2>
       <div class="cards">
@@ -117,23 +112,23 @@
   </section>
 
   <section class="row sec" id="how" aria-labelledby="h-how">
-    <div class="m">how it goes</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-how">Four steps, and you approve the last one</h2>
+      <div class="body">
       <ol class="steps">
         <li><div><strong>You send me your store's address.</strong> I look it over and write back with the price, the date it'll be ready, and anything I see that could be tricky.</div></li>
         <li><div><strong>I save everything.</strong> You get your copy first, before I build anything.</div></li>
         <li><div><strong>I build the new store.</strong> You pay half to start, and that half can go through escrow with Contra or Escrow.com if you'd rather not pay me directly. Your old store keeps running as long as it can while I work.</div></li>
         <li><div><strong>You check it and open it.</strong> Click around, place a test order, tell me what's off. When you're happy, you pay the other half and we point your web address at the new store.</div></li>
       </ol>
-      <p>Two things stay in your hands. You open the Shopify account in your own name, and you connect your own bank. I'll walk you through both.</p>
+      <p>Two things stay in your hands. You open the Shopify account in your own name, and you connect your own bank. I'll walk you through both.</p></div>
     </div>
   </section>
 
   <section class="row sec" id="questions" aria-labelledby="h-q">
-    <div class="m">questions</div>
-    <div class="c">
+    <div class="c halves">
       <h2 id="h-q">Things you may be wondering</h2>
+      <div class="body">
       <div class="folds">
         <details class="fold" open><summary>Have you moved a ProductCart store before?</summary><div class="fold-body"><p>You'd be one of the first. I've built and moved software for a living, including <a href="https://codingcovered.com/blog-backend-migration-with-ai.html">a live business system moved from one backend to another</a>. And I've run a section of a real ProductCart store through my process, 36 products, and checked every price and link. That's also why you see your whole new store before it opens.</p></div></details>
         <details class="fold"><summary>Can my customers keep their passwords?</summary><div class="fold-body"><p>Their old passwords are locked inside ProductCart, so those stay behind. On Shopify, customers sign in with a code that's emailed to them, so there's no new password to set up.</p></div></details>
@@ -141,12 +136,12 @@
         <details class="fold"><summary>What if January 11 is too soon?</summary><div class="fold-body"><p>Then save your records first. Once those are safe, the move can come after. It's better to be closed for a few days with everything saved than to open in a hurry with things missing.</p></div></details>
         <details class="fold"><summary>I'd rather close the store. Is there anything I should do?</summary><div class="fold-body"><p>Save your customers and orders with the free list above. You may need them for taxes or returns later.</p></div></details>
         <details class="fold"><summary>Do you use AI?</summary><div class="fold-body"><p>Yes. It does a lot of the sorting and typing, which is how I can do this for a flat price. I check the results against your store, and I answer for them.</p></div></details>
-      </div>
+      </div></div>
     </div>
   </section>
 
   <section class="row sec contact" id="contact" aria-labelledby="h-contact">
-    <div class="m">contact</div>
+    
     <div class="c">
       <h2 id="h-contact">Send me your store's address</h2>
       <p class="intro">That's all I need to start. I'll look at your store and write back with a price and a date.</p>
@@ -159,7 +154,7 @@
 <footer class="foot">
   <div class="foot-in">
     <span>&copy; 2026 Coding Covered · Jared Cover</span>
-    <span>Fixed-price or hourly contract work.</span>
+    <span>One price in writing before work starts.</span>
   </div>
 </footer>
 </body>

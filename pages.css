@@ -499,6 +499,8 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .bar .nav .mail { position: absolute; right: var(--side); top: 16px; font-size: 15px; }
   .bar .nav { gap: 0 11px; font-size: 13.5px; }
 }
+@media (min-width: 312px) and (max-width: 389px) { .bar .nav { gap: 0 8px; } }
+@media (min-width: 312px) and (max-width: 374px) { .bar .nav { gap: 0 6px; font-size: 12.7px; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
@@ -644,6 +646,51 @@ p:target, dl:target { scroll-margin-top: 14px; }
   .step:target { background: none; }
   .depts { gap: 0; border: 1px solid var(--rule); }
   .depts li, .depts li:nth-child(n+5), .depts li:last-child { grid-column: 1 / -1; border: 0; border-top: 1px solid var(--rule); padding: 10px 14px 11px; }
+}
+/* ---------- what we build: the twelve offers with their starting prices (same lines in index.html and pages.css) ---------- */
+.menu { list-style: none; margin: 28px 0 0; padding: 0; counter-reset: menu; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(6, auto); grid-auto-flow: column; column-gap: 40px; border-top: 1px solid var(--rule-strong); }
+.menu li { counter-increment: menu; display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 11px 0 10px; border-bottom: 1px solid var(--rule); }
+.menu li::before { content: counter(menu); font: 700 16px/1.3 var(--mono); color: var(--red-ink); }
+.menu a { font-weight: 700; font-size: 18.5px; line-height: 1.3; padding: 2px 0; }
+.menu .from { font: 400 15px/1.3 var(--mono); color: var(--ink-2); text-align: right; white-space: nowrap; }
+@media (max-width: 1080px) { .menu { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; max-width: 620px; } }
+@media (max-width: 460px) { .menu li { grid-template-columns: 26px minmax(0, 1fr); } .menu .from { grid-column: 2; text-align: left; } }
+.offer h2 .no { font: 700 .82em/1 var(--mono); color: var(--red-ink); margin-right: 6px; }
+.offer .m .when { font-size: 18px; }
+.offer .hire-label { font: 400 14px/1.4 var(--mono); color: var(--red-ink); margin: 18px 0 6px; }
+.eg { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; max-width: 860px; }
+.eg li { position: relative; padding: 5px 0 5px 18px; line-height: 1.4; }
+.eg li::before { content: ""; position: absolute; left: 0; top: 14px; width: 8px; height: 2px; background: var(--red); }
+.offer .hire.dev { margin-top: 14px; }
+.offer .hire.dev summary { margin: 0; font-size: 15px; }
+.opts { margin: 0 0 .8em; padding-left: 1.1em; max-width: 64ch; }
+.opts li { margin-bottom: .35em; }
+.ask { margin-top: 12px; font-weight: 700; }
+.priced { margin: 16px 0 18px; max-width: 680px; }
+.priced div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2px 24px; padding: 9px 0; border-top: 1px solid var(--rule); }
+.priced dt { color: var(--ink-2); }
+.priced dd { margin: 0; font-weight: 800; }
+.needs { width: 100%; max-width: 860px; border-collapse: collapse; margin-top: 24px; font-size: 17.5px; line-height: 1.45; }
+.needs th { font: 400 14.5px/1.3 var(--mono); color: var(--ink-3); text-align: left; padding: 0 24px 8px 0; border-bottom: 1px solid var(--rule-strong); }
+.needs td { vertical-align: top; padding: 12px 24px 12px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); }
+.needs td:first-child { width: 42%; font-weight: 700; color: var(--ink); }
+.needs.three td:first-child { width: 22%; }
+.needs.three td:nth-child(2) { width: 34%; color: var(--ink); }
+@media (max-width: 760px) {
+  .eg, .priced div { grid-template-columns: minmax(0, 1fr); }
+  .eg li { padding: 3px 0 3px 16px; line-height: 1.35; font-size: 17px; }
+  .eg li::before { top: 13px; }
+  .offer { padding-top: 22px; padding-bottom: 20px; }
+  .offer .m { margin-bottom: 6px; }
+  .offer .hire-label { margin-top: 12px; margin-bottom: 4px; }
+  .offer .hire.dev { margin-top: 8px; padding-top: 0; }
+  .offer .hire.dev p, .offer .opts { font-size: 16.5px; }
+  .ask { margin-top: 4px; }
+  .needs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .needs, .needs tbody, .needs tr, .needs td, .needs td:first-child, .needs.three td { display: block; width: auto; }
+  .needs tr { padding: 11px 0; border-bottom: 1px solid var(--rule); }
+  .needs td { padding: 0; border: 0; }
+  .needs td:first-child { margin-bottom: 2px; }
 }
 
 /* founder photo on the About page */

@@ -569,9 +569,19 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
   .bar .nav .mail { position: absolute; right: var(--side); top: 16px; font-size: 15px; }
   .bar .nav { gap: 0 11px; font-size: 13.5px; }
 }
+@media (min-width: 312px) and (max-width: 389px) { .bar .nav { gap: 0 8px; } }
+@media (min-width: 312px) and (max-width: 374px) { .bar .nav { gap: 0 6px; font-size: 12.7px; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+/* ---------- what we build: the twelve offers with their starting prices (same lines in index.html and pages.css) ---------- */
+.menu { list-style: none; margin: 28px 0 0; padding: 0; counter-reset: menu; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(6, auto); grid-auto-flow: column; column-gap: 40px; border-top: 1px solid var(--rule-strong); }
+.menu li { counter-increment: menu; display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 11px 0 10px; border-bottom: 1px solid var(--rule); }
+.menu li::before { content: counter(menu); font: 700 16px/1.3 var(--mono); color: var(--red-ink); }
+.menu a { font-weight: 700; font-size: 18.5px; line-height: 1.3; padding: 2px 0; }
+.menu .from { font: 400 15px/1.3 var(--mono); color: var(--ink-2); text-align: right; white-space: nowrap; }
+@media (max-width: 1080px) { .menu { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; max-width: 620px; } }
+@media (max-width: 460px) { .menu li { grid-template-columns: 26px minmax(0, 1fr); } .menu .from { grid-column: 2; text-align: left; } }
 /* ---------- how we work: the seven steps, and the departments ---------- */
 .path { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); counter-reset: path; border-top: 3px solid var(--red); max-width: 900px; }
 .path li { counter-increment: path; padding: 12px 10px 0 0; font-size: 16.5px; line-height: 1.35; color: var(--ink-2); }
@@ -713,7 +723,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
 <header class="top">
   <a class="brand" href="#main">Coding Covered <span>· Jared Cover</span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#jobs">Jobs</a>
+    <a href="#offers">Offers</a>
     <a href="#work">Work</a>
     <a href="how-we-work.html">How we work</a>
     <a href="#pricing">Pricing</a>
@@ -736,7 +746,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
       <h1 id="h-hero"><span>AI writes the code.</span> <span>A developer answers for it.</span></h1>
       <div class="hero-body">
         <div>
-          <p class="lede">An app that's half-built, broken since the AI tool stalled or the developer left, running with nobody left to look after it, or still just an idea? Coding Covered builds, fixes, finishes and looks after mobile apps (iPhone and Android) and web apps: any website where your customers sign in, order, book or pay.</p>
+          <p class="lede">A spreadsheet your business has outgrown? An app that's half-built, broken since the AI tool stalled or the developer left, running with nobody left to look after it, or still just an idea? Coding Covered builds, fixes, finishes and looks after mobile apps (iPhone and Android) and web apps: any website where your customers sign in, order, book or pay.</p>
           <div class="actions">
             <a class="btn" href="mailto:jared@codingcovered.com?subject=A%20job%20for%20Coding%20Covered">Email Jared about a job</a>
             <a class="plain" href="#work">See the work</a>
@@ -762,19 +772,44 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     </div>
   </section>
 
-  <!-- jobs: the five ways to start -->
+  <!-- the twelve offers in short: the long version is what-we-build.html; change both together -->
+  <section class="row sec" id="offers" aria-labelledby="h-offers">
+    <div class="m">offers</div>
+    <div class="c">
+      <h2 id="h-offers">What we build, and what it starts at</h2>
+      <p class="intro">Each price is where a small job starts. It covers the work, the testing and the handover. A bigger job gets its own quote, in writing, before any work starts.</p>
+      <ol class="menu" aria-label="The twelve offers and where each price starts">
+        <li><a href="what-we-build.html#spreadsheet">An app that replaces your spreadsheet</a> <span class="from">from $4,000</span></li>
+        <li><a href="what-we-build.html#portals">Quotes, bookings and portals your customers use</a> <span class="from">from $5,000</span></li>
+        <li><a href="what-we-build.html#finish">Finish, fix or check your app</a> <span class="from">$499 for the check</span></li>
+        <li><a href="what-we-build.html#dashboard">Your numbers on one screen</a> <span class="from">from $5,000</span></li>
+        <li><a href="what-we-build.html#connect">The tools you pay for, connected</a> <span class="from">from $1,500</span></li>
+        <li><a href="what-we-build.html#ai">AI that knows your business</a> <span class="from">from $5,000</span></li>
+        <li><a href="what-we-build.html#prototype">One-week prototype, then a first version</a> <span class="from">$2,000</span></li>
+        <li><a href="what-we-build.html#move">Move before it closes</a> <span class="from">from $299</span></li>
+        <li><a href="what-we-build.html#website">A website that brings in inquiries</a> <span class="from">from $3,000</span></li>
+        <li><a href="what-we-build.html#addons">Small add-ons and tools</a> <span class="from">from $750</span></li>
+        <li><a href="what-we-build.html#checkups">Fixed-price check-ups</a> <span class="from">from $499</span></li>
+        <li><a href="what-we-build.html#games">Games, quizzes and maps</a> <span class="from">from $3,000</span></li>
+      </ol>
+      <p class="more"><a href="what-we-build.html">Examples of each, and what we'd build it with</a></p>
+      <p class="terms-more"><a href="what-we-build.html#custom">Custom projects, for something bigger</a></p>
+    </div>
+  </section>
+
+  <!-- jobs: the five ways in, for an app or an idea -->
   <section class="row sec" id="jobs" aria-labelledby="h-jobs">
     <div class="m">jobs</div>
     <div class="c">
-      <h2 id="h-jobs">Five ways to start</h2>
-      <p class="intro">For an app that's stuck or has nobody looking after it, whether an AI tool built it or a person did, or an idea that isn't built yet. You don't have to know which of the five is yours, what your app is built with, or where its code is kept: describe what you see going wrong, or what you want built, and Jared's reply asks for what's needed and says which one fits.</p>
+      <h2 id="h-jobs">For an app you already have, or an idea</h2>
+      <p class="intro">There are five ways to start when an app is stuck or has nobody looking after it, whether an AI tool built it or a person did, or when the idea isn't built yet. You don't have to know which of the five is yours, what your app is built with, or where its code is kept: describe what you see going wrong, or what you want built, and Jared's reply asks for what's needed and says which one fits.</p>
       <table class="jobs paired">
         <tbody>
           <tr id="p-fix">
             <td class="job" colspan="2"><strong>Fix a bug or finish a feature</strong><span><em class="pain">One thing is broken, and every fix the AI tries breaks something else. Or it fails only now and then, and nobody can find why.</em> Jared finds the cause, fixes it, and adds a test that runs automatically and catches the problem if it ever comes back. You don't need to know the cause, only what you see happen. If the cause can't be found without digging deeper, you're told so and offered a small first step, priced on its own, to find it. <a href="mailto:jared@codingcovered.com?subject=A%20bug%20to%20fix%20or%20a%20feature%20to%20finish">Ask about a fix</a>.</span></td>
           </tr>
           <tr id="p-review">
-            <td class="job has-beside"><strong>A review of your AI-built app</strong><span><em class="pain">It works in the demo, but you're not sure it's safe to put real users and real money on it.</em> For an app built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code. You get a written report: what puts your data or your money at risk, worst first, and a fix plan in stages. It is a review of the common risks, and it is not a certified security audit. <a href="mailto:jared@codingcovered.com?subject=A%20review%20of%20my%20AI-built%20app">Ask about a review</a>.</span></td>
+            <td class="job has-beside"><strong>A review of your AI-built app</strong><span><em class="pain">It works in the demo, but you're not sure it's safe to put real users and real money on it.</em> For an app built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code. You get a written report: what puts your data or your money at risk, worst first, and a fix plan in stages. It costs $499, and that comes off the price if you go ahead with the fixes. It is a review of the common risks, and it is not a certified security audit. <a href="mailto:jared@codingcovered.com?subject=A%20review%20of%20my%20AI-built%20app">Ask about a review</a>.</span></td>
             <td class="beside-jobs" rowspan="2">
               <aside class="slip report" aria-label="From the sample report">
                 <p class="slip-head">from the sample report, written for an invented salon booking app</p>
@@ -791,7 +826,7 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
             </td>
           </tr>
           <tr id="p-finish">
-            <td class="job"><strong>Fix and finish an app</strong><span><em class="pain">The AI tool got you 80% of the way and stalled. Or the person building it left before it was done.</em> It starts with a review, so you know what state the app is in. Then the findings get fixed stage by stage, each stage at its own fixed price. <a href="mailto:jared@codingcovered.com?subject=An%20app%20to%20fix%20and%20finish">Ask about finishing your app</a>.</span></td>
+            <td class="job"><strong>Fix and finish an app</strong><span><em class="pain">The AI tool got you 80% of the way and stalled. Or the person building it left before it was done.</em> It starts with the $499 review, so you know what state the app is in. Then the findings get fixed stage by stage, each stage at its own fixed price. <a href="mailto:jared@codingcovered.com?subject=An%20app%20to%20fix%20and%20finish">Ask about finishing your app</a>.</span></td>
           </tr>
           <tr id="p-first">
             <td class="job" colspan="2"><strong>The first working version of an idea</strong><span><em class="pain">You know what the app is for, and you want it in front of users soon.</em> Jared helps you decide what the first version needs and what can wait, then builds it, tests it, and gets it in front of real users. Once it's live, Jared can <a href="#p-upkeep">look after it by the hour</a>. For a small web app, start with <a href="one-week-prototype.html">a working prototype in one week, for $2,000</a>. <a href="mailto:jared@codingcovered.com?subject=The%20first%20version%20of%20an%20idea">Ask about a first version</a>.</span></td>
@@ -972,9 +1007,10 @@ footer.foot { border-top: 1px solid var(--rule-strong); }
     <div class="m">pricing</div>
     <div class="c">
       <h2 id="h-pricing">The price, and how a job works</h2>
-      <p class="intro">Each job gets its own price. You have it in writing before any work starts, and the first payment comes after you've agreed to it. It changes only if the job changes, and any change is quoted first.</p>
+      <p class="intro">Each job gets its own price. <a href="#offers">Where prices start</a> is in the list of offers. You have yours in writing before any work starts, and the first payment comes after you've agreed to it. It changes only if the job changes, and any change is quoted first.</p>
       <dl class="priced">
-        <div><dt>A fix or a review</dt><dd>One fixed price.</dd></div>
+        <div><dt>A review of an app</dt><dd>$499, taken off the price if you go ahead with the fixes.</dd></div>
+        <div><dt>A fix</dt><dd>One fixed price.</dd></div>
         <div><dt>A bigger job, such as finishing an app or building a first version</dt><dd>Split into stages, each with its own fixed price.</dd></div>
         <div><dt>Looking after an app that's already running, or contract development for&nbsp;a&nbsp;team</dt><dd>By the hour, at a rate agreed before work starts.</dd></div>
         <div><dt>When the cause or the size of a job can't be known yet</dt><dd>A small first step, priced on its own, to find out.</dd></div>

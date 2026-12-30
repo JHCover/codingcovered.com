@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!--visitor--><script>(function(d,L){var here="es",name="sample-review.html",T={},OLD=/^\/(blog|blog-backend-migration-with-ai|blog-build-an-app-with-ai|blog-scan-your-books|case-card-game|case-dev-team-engine|how-we-work|method|record|why|work)(\.html)?$/,K='cc-lang',up=here=='en'?'':'../',bar;
+function get(){try{return localStorage.getItem(K)}catch(e){}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}return get()==v}
+function find(){return L.search.replace(/([?&])lang=[^&]*(&|$)/i,function(m,a,b){return b?a:''})}
+function rest(){return find()+L.hash}
+function at(l){return (l=='en'?up:up+l+'/')+name||'./'}
+function want(){var p=get(),a=navigator.languages||[navigator.language],i,l;if(p=='en'||T[p])return p;for(i=0;i<a.length;i++){l=String(a[i]).toLowerCase().split('-')[0];if(l=='en'||T[l])return l}return 'en'}
+if(here=='en'&&name!=null){var m=/[?&]lang=([a-z]{2})/i.exec(L.search),v;
+if(m){v=m[1].toLowerCase();if(T[v])return L.replace(at(v)+rest())}
+else if((v=want())!='en'){var r=d.referrer,o=L.origin+'/',inside=r.indexOf(o)==0&&!OLD.test(r.slice(o.length-1));
+if(name==''&&!inside){try{sessionStorage.setItem(K,v)}catch(e){}return L.replace(at(v)+rest())}
+bar=[v,T[v][0],T[v][1],1]}}
+else if(here!='en'){try{if(sessionStorage.getItem(K)==here){sessionStorage.removeItem(K);bar=['en','Read this in English','Close',0]}}catch(e){}}
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
+window.ccBar=function(s){if(!bar)return;var p=d.createElement('p'),a=d.createElement('a'),b=d.createElement('button');p.className='tolang';p.lang=a.hreflang=bar[0];a.href=at(bar[0]);a.textContent=bar[1];b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label',bar[2]);
+b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendChild(b);s.parentNode.insertBefore(p,s)}
+})(document,location);</script><!--/visitor-->
+<title>Revisión de una app hecha con IA: un informe de ejemplo · Coding Covered</title>
+<meta content="Coding Covered revisa apps hechas con herramientas de IA como Lovable o Bolt. Este informe de ejemplo muestra qué pone en riesgo datos o dinero y qué arreglar primero. Escrito para una app inventada, para enseñar lo que se recibe." name="description"/>
+<link rel="canonical" href="https://codingcovered.com/es/sample-review.html">
+<link href="../favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="Coding Covered" property="og:site_name"/>
+<meta content="Revisión de una app hecha con IA: un informe de ejemplo · Coding Covered" property="og:title"/>
+<meta content="Coding Covered revisa apps hechas con herramientas de IA como Lovable o Bolt. Este informe de ejemplo muestra qué pone en riesgo datos o dinero y qué arreglar primero. Escrito para una app inventada, para enseñar lo que se recibe." property="og:description"/>
+<meta property="og:url" content="https://codingcovered.com/es/sample-review.html">
+<meta content="https://codingcovered.com/es/img/sample-review.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Coding Covered. Revisión de una app de reservas para una peluquería. Un ejemplo de la revisión por escrito para apps hechas con herramientas de IA. La app es inventada, para enseñar el formato." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="../pages.css" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://codingcovered.com/sample-review.html">
+<link rel="alternate" hreflang="de" href="https://codingcovered.com/de/sample-review.html">
+<link rel="alternate" hreflang="fr" href="https://codingcovered.com/fr/sample-review.html">
+<link rel="alternate" hreflang="nl" href="https://codingcovered.com/nl/sample-review.html">
+<link rel="alternate" hreflang="es" href="https://codingcovered.com/es/sample-review.html">
+<link rel="alternate" hreflang="x-default" href="https://codingcovered.com/sample-review.html">
+<meta property="og:locale" content="es_ES">
+</head>
+<body class="pg">
+<a class="skip" href="#main">Ir al contenido</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
+<p class="sample-flag">Informe de ejemplo, escrito para una app inventada. No describe a ningún cliente real ni ninguna app real. <span>Muestra lo que recibe cuando revisamos una app hecha con una herramienta de IA. <a href="mailto:sales@codingcovered.com?subject=Un%20trabajo%20para%20Coding%20Covered">Pida una revisión de su app</a></span></p>
+<div class="bar">
+<header class="top">
+<a class="brand" href="index.html">Coding Covered</a>
+<nav aria-label="Menú principal" class="nav">
+<a href="what-we-build.html">Servicios</a>
+<a href="sample-quote.html">Presupuesto de ejemplo</a>
+<a href="plans.html">Planes de trabajo</a>
+<a href="about.html">Quiénes somos</a>
+
+<details class="lang"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="../sample-review.html" lang="en" hreflang="en">English</a></li><li><a href="../de/sample-review.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/sample-review.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../nl/sample-review.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/sample-review.html" lang="es" hreflang="es" aria-current="true">Español</a></li></ul></details>
+    <a class="mail" href="index.html#contact">Contacto</a>
+</nav>
+</header>
+<hr class="page-rule"/>
+</div>
+<main class="sheet" id="main">
+<section aria-labelledby="h-top" class="row page-hero">
+<div class="in say"><a class="back" href="fix-an-app.html">← el servicio de revisión</a><div><h1 id="h-top">Revisión de una app de reservas para peluquería</h1><p class="byline">Revisión de app · informe de ejemplo. <span class="cur">Los precios están en dólares estadounidenses.</span></p></div>
+<div><p class="lede">Un ejemplo, para una app inventada: la web de reservas de una peluquería, hecha por su dueña con una herramienta de IA.</p></div></div>
+<div class="wall"><div class="in">
+<dl class="brief">
+<div><dt>conclusión</dt><dd><strong>Arreglarla.</strong> Los datos están bien organizados, así que no hace falta hacerla de nuevo.</dd></div>
+<div><dt>arreglar primero</dt><dd>Tres problemas que hoy ponen en riesgo datos de clientes o dinero.</dd></div>
+<div><dt>encontrado</dt><dd><span aria-hidden="true" class="tally"><i class="h"></i><i class="h"></i><i class="h"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="l"></i><i class="l"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></span>3 altos, 5 medios, 2 bajos. 4 cosas revisadas y en buen estado.</dd></div>
+</dl>
+</div></div>
+</section>
+<section aria-labelledby="h-find" class="row sec" id="findings">
+<div class="c">
+<h2 id="h-find">Qué encontramos, primero lo más grave</h2>
+<p class="intro">Abra uno para ver qué le puede costar y cómo se arregla.</p>
+<div class="lines">
+<details class="ln small" id="f1"><summary><h3>Cualquier cliente puede leer las reservas y los teléfonos de todos</h3><span class="side"><span class="sev high">alto</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>La app enseña a cada cliente solo sus propias reservas, pero ese filtro se aplica en el navegador. La base de datos entrega la tabla de reservas entera a cualquiera que haya entrado con su usuario. La seguridad a nivel de fila está desactivada en esa tabla.</dd>
+<dt>qué le puede costar</dt><dd>Un cliente curioso puede descargarse todos los nombres, teléfonos y citas. En muchos sitios tendría que avisar de ello a sus clientes.</dd>
+<dt>cómo lo comprobamos</dt><dd>Entramos con una segunda cuenta de prueba y pedimos la tabla de reservas directamente a la base de datos. Devolvió todas las filas, también las de la primera cuenta de prueba.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Activar la seguridad a nivel de fila en todas las tablas, con una regla para cada una: los clientes ven sus propias filas y los empleados las ven todas. Después, una prueba que entra como dos clientes y demuestra que ninguno puede ver las reservas del otro.</dd>
+</dl></div></details>
+<details class="ln small" id="f2"><summary><h3>La clave secreta de pagos se envía al navegador de cada visitante</h3><span class="side"><span class="sev high">alto</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>Stripe le da dos claves: una que se puede enseñar sin peligro y otra que debe quedarse en un servidor. La secreta está en el código que su web envía a cada visitante.</dd>
+<dt>qué le puede costar</dt><dd>Quien la encuentre puede hacer devoluciones desde su cuenta y leer sus registros de pagos.</dd>
+<dt>cómo lo comprobamos</dt><dd>Buscamos en el JavaScript publicado de la web el prefijo de la clave secreta y lo encontramos. No usamos la clave.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Hoy mismo, y puede hacerlo usted en dos minutos: cambie la clave en su panel de Stripe para que la expuesta deje de funcionar. Después pasamos las llamadas de pago a una pequeña función en el servidor, para que la clave nueva no llegue nunca a un navegador.</dd>
+</dl></div></details>
+<details class="ln small" id="f3"><summary><h3>Una reserva puede constar como pagada sin que haya pago</h3><span class="side"><span class="sev high">alto</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>Después de pagar, el cliente llega a una página de «gracias», y es la carga de esa página la que marca la reserva como pagada. La app nunca pregunta a Stripe si ha llegado el dinero.</dd>
+<dt>qué le puede costar</dt><dd>Quien abre directamente la dirección de esa página consigue gratis una reserva confirmada.</dd>
+<dt>cómo lo comprobamos</dt><dd>En el entorno de pruebas, empezamos una reserva, nos saltamos el pago y abrimos directamente la dirección de la página de gracias. La reserva salió como pagada.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Marcar una reserva como pagada solo cuando el propio Stripe comunica el pago a su servidor, comprobando la firma de Stripe. La página de gracias solo muestra entonces el resultado.</dd>
+</dl></div></details>
+<details class="ln small" id="f4"><summary><h3>La página de empleados está oculta, pero abierta a cualquier cliente</h3><span class="side"><span class="sev med">medio</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>El enlace del menú a la página de empleados está oculto para los clientes. La página se carga igual, con sus datos, para cualquier cliente con usuario que escriba su dirección.</dd>
+<dt>cómo lo comprobamos</dt><dd>Entramos con una cuenta de cliente de prueba y escribimos la dirección de la página de empleados. Se abrió y nos dejó cancelar una reserva.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Comprobar el papel de empleado en las reglas de la base de datos, donde un navegador no puede saltárselo. Lo cubre la misma prueba que el hallazgo 1.</dd>
+</dl></div></details>
+<details class="ln small" id="f5"><summary><h3>Dos clientes pueden reservar la misma hora</h3><span class="side"><span class="sev med">medio</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>La app comprueba que una hora está libre y luego guarda la reserva. Dos personas que reservan en el mismo segundo pasan las dos la comprobación.</dd>
+<dt>cómo lo comprobamos</dt><dd>Enviamos dos reservas para la misma hora en el mismo momento con un script corto en el entorno de pruebas. Se guardaron las dos.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Una regla en la base de datos que permita una sola reserva por peluquero y hora. El segundo cliente ve «esa hora se acaba de ocupar» y elige otra.</dd>
+</dl></div></details>
+<details class="ln small" id="f6"><summary><h3>No hay ninguna copia de seguridad que se pueda restaurar</h3><span class="side"><span class="sev med">medio</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>La base de datos está en un plan sin copias que se puedan restaurar, y nada exporta los datos a otro sitio.</dd>
+<dt>qué le puede costar</dt><dd>Un borrado por error, suyo o de una herramienta de IA, y se acabaron las reservas.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Una exportación cada noche a un almacenamiento suyo y una restauración de prueba, para que sepa que funciona.</dd>
+</dl></div></details>
+<details class="ln small" id="f7"><summary><h3>Nada limita las altas ni las peticiones de cambio de contraseña</h3><span class="side"><span class="sev med">medio</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>Un script puede pedir miles de altas o correos de cambio de contraseña por minuto.</dd>
+<dt>qué le puede costar</dt><dd>Pueden suspenderle el servicio de envío de correo por spam, y entonces los clientes de verdad dejan de recibir sus confirmaciones.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Un límite por visitante en esos dos formularios y un control contra bots en el alta.</dd>
+</dl></div></details>
+<details class="ln small" id="f8"><summary><h3>Cuando algo falla, nadie se entera</h3><span class="side"><span class="sev med">medio</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>Si falla una reserva, el cliente ve una página en blanco. Nada registra el error y nada le avisa a usted.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Un control de errores que le manda un correo cuando algo falla, y una página sencilla para el cliente: «no ha funcionado, inténtelo de nuevo».</dd>
+</dl></div></details>
+<details class="ln small" id="f9"><summary><h3>No hay pruebas automáticas de reservas ni de pagos</h3><span class="side"><span class="sev">bajo</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>Cada cambio en la app, suyo o de una herramienta de IA, puede romper las reservas sin que nadie lo note hasta que se queje un cliente.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Cinco pruebas en el navegador de los recorridos que dan dinero (alta, reserva, pago, cancelación y vista de empleados), ejecutadas automáticamente con cada cambio.</dd>
+</dl></div></details>
+<details class="ln small" id="f10"><summary><h3>Las reservas de prueba y las reales comparten base de datos</h3><span class="side"><span class="sev">bajo</span></span></summary><div class="bd"><dl class="trio">
+<dt>qué pasa</dt><dd>Solo hay una copia de la app. Probar un cambio es probarlo con sus clientes.</dd>
+<dt class="fix">el arreglo</dt><dd class="fix">Una segunda copia, privada y con datos inventados, donde se prueban antes los cambios.</dd>
+</dl></div></details>
+</div>
+</div>
+</section>
+<section aria-label="Más" class="row sec"><div class="c"><div class="lines">
+<details class="ln" id="fine"><summary><h2>Revisado y en buen estado</h2></summary><div class="bd"><p class="intro">Una revisión también le dice qué no hace falta que pague por arreglar.</p>
+<ul>
+<li><span class="sev ok">ok</span> Los números de tarjeta nunca pasan por la app. Los clientes los escriben en la página de Stripe.</li>
+<li><span class="sev ok">ok</span> De las contraseñas se ocupa el proveedor de acceso. La app no guarda ninguna.</li>
+<li><span class="sev ok">ok</span> Todas las páginas se sirven por una conexión cifrada.</li>
+<li><span class="sev ok">ok</span> Las tablas de clientes, peluqueros, servicios y reservas están bien organizadas. Por eso la conclusión es arreglarla.</li>
+</ul></div></details>
+<details class="ln" id="plan"><summary><h2>El plan de arreglos</h2></summary><div class="bd"><p class="intro">Tres etapas. En el informe real cada una lleva un precio cerrado, y puede parar después de cualquiera de ellas.</p>
+<ol class="steps">
+<li><div><strong>Antes de la próxima reserva: hallazgos 1, 2 y 3.</strong> Unos dos días y medio. Acaba con pruebas que demuestran que un cliente no puede leer los datos de otro ni conseguir una reserva pagada sin pagar.</div></li>
+<li><div><strong>Antes de un mes: hallazgos 4 a 8.</strong> Unos dos días y medio. Acaba con una restauración de prueba desde la copia de seguridad y un error de prueba que llega a su correo.</div></li>
+<li><div><strong>Cuando piense seguir cambiando la app: hallazgos 9 y 10.</strong> Unos dos días. Acaba con las cinco pruebas ejecutándose con cada cambio.</div></li>
+</ol>
+<p>El informe es suyo y puede usarlo, nos encargue o no los arreglos.</p></div></details>
+<details class="ln" id="limits"><summary><h2>Qué no es esta revisión</h2></summary><div class="bd"><p>Es una revisión de los riesgos que más a menudo perjudican a las apps pequeñas hechas con herramientas de IA. Todos los informes reales lo dicen con estas palabras:</p>
+<ul class="nolist">
+<li>Una prueba de intrusión o una auditoría de seguridad certificada.</li>
+<li>Un certificado de cumplimiento (PCI, HIPAA, SOC 2 o similar).</li>
+<li>Una promesa de que no hay nada más mal. Informamos de lo que miramos y de lo que encontramos.</li>
+<li>Una lectura de todas las líneas del código. Lo recorremos con nuestra lista de control y confirmamos cada hallazgo.</li>
+<li>Asesoramiento jurídico sobre su política de privacidad o sus condiciones.</li>
+</ul></div></details>
+<details class="ln" id="how-it-goes"><summary><h2>Cómo hacemos una revisión</h2></summary><div class="bd"><ol class="steps">
+<li><div><strong>Nos da acceso de solo lectura</strong> al código y dos cuentas de prueba. No pedimos contraseñas, claves de pago reales ni datos de sus clientes.</div></li>
+<li><div><strong>Recorremos todo el código</strong> con nuestra lista de control: quién puede leer y cambiar qué, dónde están las claves secretas, cómo se confirman los pagos, qué pasa cuando ocurren dos cosas a la vez, las copias de seguridad, los errores y la publicación.</div></li>
+<li><div><strong>Volvemos a comprobar cada posible problema.</strong> Un hallazgo solo entra en el informe cuando lo hemos reproducido en un entorno de pruebas o podemos señalar el lugar exacto del código. Cada uno dice cuál de las dos cosas.</div></li>
+<li><div><strong>Recibe el informe por escrito,</strong> ordenado por riesgo, con un plan de arreglos por etapas y un precio cerrado para cada una.</div></li>
+<li><div><strong>Pregunta lo que quiera sobre él,</strong> y le contestamos por escrito, con palabras sencillas.</div></li>
+</ol></div></details>
+</div></div></section>
+<section aria-label="Contacto" class="row sec contact" id="contact"><div class="c"><div class="next"><h2>Cuéntenos qué necesita</h2><p class="intro">Una revisión de su propia app cuesta 499 $.</p><p class="tongue">Escríbanos en español y le contestaremos en español.</p><p class="next-mail"><a class="btn" href="index.html#contact">Escríbanos</a><a class="email" href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p></div></div></section>
+</main>
+<footer class="foot">
+<div class="foot-in">
+<nav aria-label="Todas las páginas" class="foot-cols three">
+<div><b>Qué hacemos</b><a href="what-we-build.html">Servicios y precios</a><a href="plans.html">Planes de trabajo</a><a href="one-week-prototype.html">Prototipo en una semana</a><a href="growers.html">Para viveros</a></div>
+<div><b>La empresa</b><a href="about.html">Quiénes somos</a><a href="sample-quote.html">Un presupuesto de ejemplo</a><a href="sample-review.html">Un informe de ejemplo</a></div>
+<div><b>De uso gratuito</b><a href="developer-left.html">Cuando se va su programador</a></div>
+</nav>
+<p aria-hidden="true" class="foot-name">Coding Covered</p>
+<p class="foot-end"><span>© 2026 Coding Covered</span><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p>
+</div>
+</footer>
+<script defer="" src="site.js"></script>
+</body>
+</html>

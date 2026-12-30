@@ -614,3 +614,11 @@ main .row.sec.ask-band{padding-block:clamp(60px,7.6vw,112px);margin-top:clamp(54
 }
 
 @media screen{.tongue{margin:8px 0 0;font-size:17px;max-width:32em}.ask-us .soon+.tongue+.address{margin-top:18px}}
+/*visitor*/
+.tolang{margin:0;padding:4px 8px 4px 20px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--soft);color:var(--ink);font-size:16px;line-height:1.3}
+.tolang a{color:inherit;font-weight:700;padding:9px 0;text-underline-offset:3px}
+.tolang button{font-family:inherit;font-size:28px;line-height:1;color:inherit;background:none;border:0;width:44px;height:44px;cursor:pointer}
+@media print{.tolang{display:none}}
+@media(max-width:720px){.top:has(.lang)::after{content:"";order:-1;flex:0 0 100%;height:0}}
+@media(min-width:386px) and (max-width:411px){html:not([lang=en]) .nav>a:not(.mail){font-size:13.2px}html:not([lang=en]) .top{column-gap:8px}}
+/*end visitor*/

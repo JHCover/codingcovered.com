@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!--visitor--><script>(function(d,L){var here="fr",name="sample-review.html",T={},OLD=/^\/(blog|blog-backend-migration-with-ai|blog-build-an-app-with-ai|blog-scan-your-books|case-card-game|case-dev-team-engine|how-we-work|method|record|why|work)(\.html)?$/,K='cc-lang',up=here=='en'?'':'../',bar;
+function get(){try{return localStorage.getItem(K)}catch(e){}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}return get()==v}
+function find(){return L.search.replace(/([?&])lang=[^&]*(&|$)/i,function(m,a,b){return b?a:''})}
+function rest(){return find()+L.hash}
+function at(l){return (l=='en'?up:up+l+'/')+name||'./'}
+function want(){var p=get(),a=navigator.languages||[navigator.language],i,l;if(p=='en'||T[p])return p;for(i=0;i<a.length;i++){l=String(a[i]).toLowerCase().split('-')[0];if(l=='en'||T[l])return l}return 'en'}
+if(here=='en'&&name!=null){var m=/[?&]lang=([a-z]{2})/i.exec(L.search),v;
+if(m){v=m[1].toLowerCase();if(T[v])return L.replace(at(v)+rest())}
+else if((v=want())!='en'){var r=d.referrer,o=L.origin+'/',inside=r.indexOf(o)==0&&!OLD.test(r.slice(o.length-1));
+if(name==''&&!inside){try{sessionStorage.setItem(K,v)}catch(e){}return L.replace(at(v)+rest())}
+bar=[v,T[v][0],T[v][1],1]}}
+else if(here!='en'){try{if(sessionStorage.getItem(K)==here){sessionStorage.removeItem(K);bar=['en','Read this in English','Close',0]}}catch(e){}}
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
+window.ccBar=function(s){if(!bar)return;var p=d.createElement('p'),a=d.createElement('a'),b=d.createElement('button');p.className='tolang';p.lang=a.hreflang=bar[0];a.href=at(bar[0]);a.textContent=bar[1];b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label',bar[2]);
+b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendChild(b);s.parentNode.insertBefore(p,s)}
+})(document,location);</script><!--/visitor-->
+<title>Diagnostic d’une application créée par IA : un exemple de rapport · Coding Covered</title>
+<meta content="Coding Covered examine les applications créées avec des outils d’IA comme Lovable ou Bolt. Cet exemple de rapport montre ce qui met des données ou de l’argent en danger et ce qu’il faut corriger d’abord. Rédigé pour une application fictive, pour montrer ce que vous recevez." name="description"/>
+<link rel="canonical" href="https://codingcovered.com/fr/sample-review.html">
+<link href="../favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="Coding Covered" property="og:site_name"/>
+<meta content="Diagnostic d’une application créée par IA : un exemple de rapport · Coding Covered" property="og:title"/>
+<meta content="Coding Covered examine les applications créées avec des outils d’IA comme Lovable ou Bolt. Cet exemple de rapport montre ce qui met des données ou de l’argent en danger et ce qu’il faut corriger d’abord. Rédigé pour une application fictive, pour montrer ce que vous recevez." property="og:description"/>
+<meta property="og:url" content="https://codingcovered.com/fr/sample-review.html">
+<meta content="https://codingcovered.com/fr/img/sample-review.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Coding Covered. Diagnostic d’une application de réservation pour salon de coiffure. Un exemple du diagnostic écrit pour les applications créées avec des outils d’IA. L’application est fictive, pour montrer la présentation." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="../pages.css" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://codingcovered.com/sample-review.html">
+<link rel="alternate" hreflang="de" href="https://codingcovered.com/de/sample-review.html">
+<link rel="alternate" hreflang="fr" href="https://codingcovered.com/fr/sample-review.html">
+<link rel="alternate" hreflang="nl" href="https://codingcovered.com/nl/sample-review.html">
+<link rel="alternate" hreflang="es" href="https://codingcovered.com/es/sample-review.html">
+<link rel="alternate" hreflang="x-default" href="https://codingcovered.com/sample-review.html">
+<meta property="og:locale" content="fr_FR">
+</head>
+<body class="pg">
+<a class="skip" href="#main">Aller au contenu</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
+<p class="sample-flag">Exemple de rapport, rédigé pour une application fictive. Aucun client réel ni aucune application réelle n’y sont décrits. <span>Il montre ce que vous recevez quand nous examinons une application créée avec un outil d’IA. <a href="mailto:sales@codingcovered.com?subject=Un%20projet%20pour%20Coding%20Covered">Demander un diagnostic de votre application</a></span></p>
+<div class="bar">
+<header class="top">
+<a class="brand" href="index.html">Coding Covered</a>
+<nav aria-label="Site" class="nav">
+<a href="what-we-build.html">Offres</a>
+<a href="sample-quote.html">Exemple de devis</a>
+<a href="plans.html">Plans types</a>
+<a href="about.html">À propos</a>
+
+<details class="lang"><summary aria-label="Langue: Français">FR</summary><ul><li><a href="../sample-review.html" lang="en" hreflang="en">English</a></li><li><a href="../de/sample-review.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/sample-review.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../nl/sample-review.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/sample-review.html" lang="es" hreflang="es">Español</a></li></ul></details>
+    <a class="mail" href="index.html#contact">Contact</a>
+</nav>
+</header>
+<hr class="page-rule"/>
+</div>
+<main class="sheet" id="main">
+<section aria-labelledby="h-top" class="row page-hero">
+<div class="in say"><a class="back" href="fix-an-app.html">← l’offre de diagnostic</a><div><h1 id="h-top">Application de réservation d’un salon : le diagnostic</h1><p class="byline">Diagnostic d’application · exemple de rapport. <span class="cur">Prix en dollars américains.</span></p></div>
+<div><p class="lede">Un exemple, pour une application fictive : le site de réservation d’un salon de coiffure, créé par son gérant avec un outil d’IA.</p></div></div>
+<div class="wall"><div class="in">
+<dl class="brief">
+<div><dt>conclusion</dt><dd><strong>À réparer.</strong> Les données sont bien organisées : inutile de tout refaire.</dd></div>
+<div><dt>à corriger d’abord</dt><dd>Trois problèmes qui mettent aujourd’hui en danger les données des clients ou l’argent.</dd></div>
+<div><dt>bilan</dt><dd><span aria-hidden="true" class="tally"><i class="h"></i><i class="h"></i><i class="h"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="l"></i><i class="l"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></span>3 risques élevés, 5 moyens, 2 faibles. 4 points contrôlés et en bon état.</dd></div>
+</dl>
+</div></div>
+</section>
+<section aria-labelledby="h-find" class="row sec" id="findings">
+<div class="c">
+<h2 id="h-find">Ce que nous avons trouvé, le plus grave en premier</h2>
+<p class="intro">Ouvrez un point pour voir ce qu’il vous coûte et comment le corriger.</p>
+<div class="lines">
+<details class="ln small" id="f1"><summary><h3>Chaque client peut lire les réservations et les numéros de téléphone de tous les autres</h3><span class="side"><span class="sev high">élevé</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>L’application ne montre à chaque client que ses propres réservations, mais ce tri se fait dans le navigateur. La base de données, elle, donne toute la table des réservations à n’importe quelle personne connectée. La sécurité au niveau des lignes est désactivée sur cette table.</dd>
+<dt>ce que cela coûte</dt><dd>Un client curieux peut télécharger tous les noms, numéros de téléphone et rendez-vous. Dans beaucoup de pays, vous seriez tenu d’en informer vos clients.</dd>
+<dt>notre vérification</dt><dd>Connexion avec un deuxième compte de test, puis demande directe de la table des réservations à la base de données. Elle a renvoyé toutes les lignes, y compris celles du premier compte de test.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Activer la sécurité au niveau des lignes sur chaque table, avec une règle pour chacune : les clients voient leurs propres lignes, le personnel voit tout. Puis un test qui se connecte avec deux clients et prouve qu’aucun ne voit les réservations de l’autre.</dd>
+</dl></div></details>
+<details class="ln small" id="f2"><summary><h3>La clé de paiement secrète est envoyée au navigateur de chaque visiteur</h3><span class="side"><span class="sev high">élevé</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Stripe vous donne deux clés : une que l’on peut montrer au public et une qui doit rester sur un serveur. La clé secrète se trouve dans le code que votre site envoie à chaque visiteur.</dd>
+<dt>ce que cela coûte</dt><dd>Quiconque la trouve peut effectuer des remboursements depuis votre compte et lire l’historique de vos paiements.</dd>
+<dt>notre vérification</dt><dd>Recherche du préfixe des clés secrètes dans le JavaScript publié du site : il s’y trouve. Nous n’avons pas utilisé la clé.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Aujourd’hui même, et vous pouvez le faire seul en deux minutes : remplacez la clé dans votre tableau de bord Stripe pour que la clé exposée ne marche plus. Ensuite, nous déplaçons les appels de paiement vers une petite fonction côté serveur : la nouvelle clé n’arrive alors jamais dans un navigateur.</dd>
+</dl></div></details>
+<details class="ln small" id="f3"><summary><h3>Une réservation peut être marquée payée sans paiement</h3><span class="side"><span class="sev high">élevé</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Après le paiement, le client arrive sur une page « merci », et c’est l’ouverture de cette page qui marque la réservation comme payée. L’application ne demande jamais à Stripe si l’argent est arrivé.</dd>
+<dt>ce que cela coûte</dt><dd>Quiconque ouvre directement l’adresse de cette page obtient une réservation confirmée gratuitement.</dd>
+<dt>notre vérification</dt><dd>Sur l’environnement de test, nous avons commencé une réservation, sauté le paiement et ouvert directement l’adresse de la page « merci ». La réservation apparaissait comme payée.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Ne marquer une réservation comme payée que lorsque Stripe signale lui-même le paiement à votre serveur, après contrôle de la signature de Stripe. La page « merci » ne fait alors qu’afficher le résultat.</dd>
+</dl></div></details>
+<details class="ln small" id="f4"><summary><h3>La page du personnel est cachée, mais ouverte à tous les clients</h3><span class="side"><span class="sev med">moyen</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Le lien de menu vers la page du personnel est caché aux clients. La page s’ouvre quand même, avec ses données, pour tout client connecté qui tape son adresse.</dd>
+<dt>notre vérification</dt><dd>Connexion avec un compte client de test, puis saisie de l’adresse de la page du personnel. Elle s’est ouverte et nous a laissés annuler une réservation.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Contrôler le rôle du personnel dans les règles de la base de données, là où un navigateur ne peut pas passer outre. Couvert par le même test que le point 1.</dd>
+</dl></div></details>
+<details class="ln small" id="f5"><summary><h3>Deux clients peuvent réserver le même créneau</h3><span class="side"><span class="sev med">moyen</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>L’application vérifie qu’un créneau est libre, puis enregistre la réservation. Deux personnes qui réservent à la même seconde passent toutes les deux le contrôle.</dd>
+<dt>notre vérification</dt><dd>Envoi de deux réservations pour un même créneau au même instant, avec un petit script sur l’environnement de test. Les deux ont été enregistrées.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Une règle dans la base de données qui n’autorise qu’une réservation par coiffeur et par créneau. Le deuxième client voit « ce créneau vient d’être pris » et en choisit un autre.</dd>
+</dl></div></details>
+<details class="ln small" id="f6"><summary><h3>Il n’y a aucune sauvegarde à restaurer</h3><span class="side"><span class="sev med">moyen</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>La base de données est sur une formule sans sauvegardes restaurables, et rien n’exporte les données ailleurs.</dd>
+<dt>ce que cela coûte</dt><dd>Une suppression par erreur, de votre part ou d’un outil d’IA, et les réservations sont perdues.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Un export chaque nuit vers un espace de stockage qui vous appartient, et un essai de restauration pour savoir que cela marche.</dd>
+</dl></div></details>
+<details class="ln small" id="f7"><summary><h3>Rien ne limite les inscriptions ni les demandes de nouveau mot de passe</h3><span class="side"><span class="sev med">moyen</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Un script peut demander des milliers d’inscriptions ou d’e-mails de nouveau mot de passe par minute.</dd>
+<dt>ce que cela coûte</dt><dd>Votre service d’envoi d’e-mails peut être suspendu pour spam, et les vrais clients ne reçoivent plus leurs confirmations.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Une limite par visiteur sur ces deux formulaires, et un contrôle anti-robots à l’inscription.</dd>
+</dl></div></details>
+<details class="ln small" id="f8"><summary><h3>Quand quelque chose casse, personne n’est prévenu</h3><span class="side"><span class="sev med">moyen</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Quand une réservation échoue, le client voit une page blanche. Rien n’enregistre l’erreur et rien ne vous alerte.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Une surveillance des erreurs qui vous envoie un e-mail quand quelque chose échoue, et une page simple pour le client : « cela n’a pas marché, veuillez réessayer ».</dd>
+</dl></div></details>
+<details class="ln small" id="f9"><summary><h3>Aucun test automatique sur la réservation ni le paiement</h3><span class="side"><span class="sev">faible</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Chaque modification de l’application, par vous ou par un outil d’IA, peut casser la réservation sans que personne le remarque avant la plainte d’un client.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Cinq tests dans le navigateur pour les parcours qui rapportent de l’argent (inscription, réservation, paiement, annulation, vue du personnel), lancés automatiquement à chaque modification.</dd>
+</dl></div></details>
+<details class="ln small" id="f10"><summary><h3>Les réservations de test et les vraies partagent la même base</h3><span class="side"><span class="sev">faible</span></span></summary><div class="bd"><dl class="trio">
+<dt>le problème</dt><dd>Il n’existe qu’un exemplaire de l’application. Essayer une modification, c’est l’essayer sur vos clients.</dd>
+<dt class="fix">la correction</dt><dd class="fix">Un deuxième exemplaire, privé, avec des données inventées, où les modifications sont d’abord essayées.</dd>
+</dl></div></details>
+</div>
+</div>
+</section>
+<section aria-label="Autres pages" class="row sec"><div class="c"><div class="lines">
+<details class="ln" id="fine"><summary><h2>Contrôlé et en bon état</h2></summary><div class="bd"><p class="intro">Un diagnostic vous dit aussi ce que vous n’avez pas besoin de faire réparer.</p>
+<ul>
+<li><span class="sev ok">ok</span> Les numéros de carte ne passent jamais par l’application. Les clients les saisissent sur la page de Stripe.</li>
+<li><span class="sev ok">ok</span> Les mots de passe sont gérés par le service de connexion. L’application n’en enregistre jamais.</li>
+<li><span class="sev ok">ok</span> Toutes les pages passent par une connexion chiffrée.</li>
+<li><span class="sev ok">ok</span> Les tables des clients, des coiffeurs, des prestations et des réservations sont bien organisées. C’est pourquoi la conclusion est : à réparer.</li>
+</ul></div></details>
+<details class="ln" id="plan"><summary><h2>Le plan de correction</h2></summary><div class="bd"><p class="intro">Trois étapes. Dans le vrai rapport, chacune a un prix fixe, et vous pouvez vous arrêter après n’importe laquelle.</p>
+<ol class="steps">
+<li><div><strong>Avant la prochaine réservation : points 1, 2 et 3.</strong> Environ deux jours et demi. À la fin, des tests prouvent qu’un client ne peut ni lire les données d’un autre client, ni obtenir une réservation payante sans payer.</div></li>
+<li><div><strong>Dans le mois : points 4 à 8.</strong> Environ deux jours et demi. À la fin, un essai de restauration d’une sauvegarde et une erreur de test qui arrive dans votre boîte e-mail.</div></li>
+<li><div><strong>Si vous comptez continuer à modifier l’application : points 9 et 10.</strong> Environ deux jours. À la fin, les cinq tests se lancent à chaque modification.</div></li>
+</ol>
+<p>Le rapport est à vous, à garder et à utiliser, que vous nous confiiez les corrections ou non.</p></div></details>
+<details class="ln" id="limits"><summary><h2>Ce que ce diagnostic n’est pas</h2></summary><div class="bd"><p>C’est un examen des risques qui touchent le plus souvent les petites applications créées avec des outils d’IA. Chaque vrai rapport le dit en ces termes :</p>
+<ul class="nolist">
+<li>Un test d’intrusion ou un audit de sécurité certifié.</li>
+<li>Une attestation de conformité (PCI, HIPAA, SOC 2 ou équivalent).</li>
+<li>La promesse que rien d’autre ne pose problème. Nous rapportons ce que nous avons examiné et ce que nous avons trouvé.</li>
+<li>Une lecture de chaque ligne du code. Nous le parcourons avec notre liste de contrôle, et confirmons chaque point relevé.</li>
+<li>Un conseil juridique sur votre politique de confidentialité ou vos conditions.</li>
+</ul></div></details>
+<details class="ln" id="how-it-goes"><summary><h2>Comment se passe un diagnostic</h2></summary><div class="bd"><ol class="steps">
+<li><div><strong>Vous donnez un accès en lecture seule</strong> au code, et deux comptes de test. Nous ne demandons ni mots de passe, ni clés de paiement actives, ni données de vos clients.</div></li>
+<li><div><strong>Nous parcourons tout le code</strong> avec notre liste de contrôle : qui peut lire et modifier quoi, où se trouvent les clés secrètes, comment l’argent est confirmé, ce qui se passe quand deux choses arrivent en même temps, les sauvegardes, les erreurs et la mise en ligne.</div></li>
+<li><div><strong>Nous vérifions à nouveau chaque problème supposé.</strong> Un point n’entre dans le rapport que si nous l’avons reproduit sur un environnement de test ou si nous pouvons montrer l’endroit exact dans le code. Le rapport indique, pour chaque point, lequel des deux cas s’applique.</div></li>
+<li><div><strong>Vous recevez le rapport écrit,</strong> classé par risque, avec un plan de correction par étapes et un prix fixe pour chacune.</div></li>
+<li><div><strong>Vous posez vos questions sur tout ce qu’il contient,</strong> et nous répondons par écrit, avec des mots simples.</div></li>
+</ol></div></details>
+</div></div></section>
+<section aria-label="Contact" class="row sec contact" id="contact"><div class="c"><div class="next"><h2>Parlez-nous de votre projet</h2><p class="intro">Le diagnostic de votre propre application coûte 499 $.</p><p class="tongue">Écrivez-nous en français, nous vous répondons en français.</p><p class="next-mail"><a class="btn" href="index.html#contact">Écrivez-nous</a><a class="email" href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p></div></div></section>
+</main>
+<footer class="foot">
+<div class="foot-in">
+<nav aria-label="Toutes les pages" class="foot-cols three">
+<div><b>Ce que nous faisons</b><a href="what-we-build.html">Offres et prix</a><a href="plans.html">Plans types</a><a href="one-week-prototype.html">Prototype en une semaine</a><a href="growers.html">Pour les pépiniéristes</a></div>
+<div><b>L’entreprise</b><a href="about.html">À propos</a><a href="sample-quote.html">Un exemple de devis</a><a href="sample-review.html">Un exemple de rapport</a></div>
+<div><b>En libre accès</b><a href="developer-left.html">Quand votre développeur s’en va</a></div>
+</nav>
+<p aria-hidden="true" class="foot-name">Coding Covered</p>
+<p class="foot-end"><span>© 2026 Coding Covered</span><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p>
+</div>
+</footer>
+<script defer="" src="site.js"></script>
+</body>
+</html>

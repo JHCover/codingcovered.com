@@ -99,3 +99,6 @@ Custom projects are more complex work that needs something in place first, such 
 
 ## For one trade
 - [Wholesale plant growers](https://codingcovered.com/growers): the weekly list becomes a page buyers order from on a phone. $1,500 to $5,000; with buyer accounts and their own prices, from $8,000.
+
+## Languages
+Clients can write in English, German, French, Dutch or Spanish, and get an answer in the same language. Calls are in English.

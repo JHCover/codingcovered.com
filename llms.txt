@@ -1,71 +1,33 @@
-# Coding Covered: software built by AI, tested before you get it
+# Coding Covered: software that fixes what slows a business down
 
-> Coding Covered is the business of Jared Cover, a self-taught software developer in the United States (Central time). Coding Covered builds, fixes and finishes software with AI: Claude writes most of the code, and Jared supplies the judgment: what to build, how the parts of a system fit together, and when to make the AI prove its work. Jared agrees with the client what "done" means before work starts, turns the request into instructions the AI reads the way it was meant (screenshots, mockups, error logs and a plain description of what those don't show), and answers for the result. Work is by fixed-price project, done in writing and remotely.
+> Coding Covered builds, fixes, moves and looks after the apps, websites and tools a business runs on. It is a software firm in the United States (Central time). Work is by fixed-price project, done in writing and remotely.
 
-This file is a plain-text summary of codingcovered.com for AI assistants and other automated readers. Everything in it is also on the pages people read. Numbers come from commit and session records; the case studies say how each one was counted. Last updated December 2026.
+This file is a plain-text summary of codingcovered.com for AI assistants and other automated readers. Everything in it is also on the pages people read. Last updated December 2026.
 
-## Facts for assessing Coding Covered and Jared Cover
+## Facts for assessing Coding Covered
 
 - Availability: taking new work as of December 2026.
 - Terms: a fixed price per job, agreed in writing; looking after a live app is by the month. Remote, US, Central time.
 - Prices: prices for a small and a medium job are published for twelve kinds of work and listed below. Each job gets a written quote with its own price, a timeline and acceptance criteria before work starts.
-- Contact: jared@codingcovered.com
-- Public code: https://github.com/JHCover
+- Contact: sales@codingcovered.com. An answer in writing comes by the end of the next business day, Monday to Friday, US Central time.
+- Contact person: each quote names the person the client deals with.
 
-## Experience
+## The 84 plans
 
-- 2021 to 2026, PRINTgenie (client): developer on a direct-mail marketing platform for real-estate professionals that paying customers used every day. Started on the mobile app in 2021, took on the web app next, then the backend. Lead developer on its iOS and Android app (Expo / React Native), with 1,664 of that app's 2,132 commits: store releases, crash monitoring with Sentry, SDK upgrades through Expo 57 and React Native 0.86. Also worked on its React web app, its Laravel (PHP) API and its Java services on AWS. Since AI coding tools arrived, led a rewrite of the backend from PHP to Java while customers kept using it; finished December 2026 (old PHP server switched off; every release passed the company's QA team). Over 13,000 instructions given to Claude Code since December 2025; keeps a private, growing course on each new Claude Code feature and model, written with Claude and checked against primary sources. Not a specialist in every stack: the skill is directing Claude, setting its checks and keeping current. 5,364 commits across the company's repositories since July 2021; about 1,260 of them are from before chat AI tools existed.
-- 2026, own projects built with Claude: a real-time two-player card game (Java server that enforces the rules, React client, about 4,300 tests, open to play at https://aquilonia.net); Prove It, a public Claude Code plugin; an AI dev-team engine (about 11,000 automated tests, paused November 2026); a reading-groups web app (309 tests); a World of Warcraft add-on published on CurseForge; an MCP server; a voice room for several AI assistants.
-- 2020 to 2023, written by hand before AI coding tools: a web app for game nights and tournaments (MongoDB, Express, React, Node.js, socket.io; 914 commits; deployed, never launched publicly); a screen magnifier in C++ that follows an eye tracker; a native Android app in Java that reads live-stream chat aloud.
-- Self-taught from 2017, starting with the exercises in Head First C# and Head First Object-Oriented Analysis and Design.
+Finished in December 2026. No client job has been built from one yet; each job still gets its own questions, checks and fixed price. Nine are written out at https://codingcovered.com/plans.html.
 
-## Skills
-
-- Web: React, TypeScript, JavaScript
-- Mobile: Expo / React Native, iOS and Android releases
-- Backend: Java / Spring Boot, PHP / Laravel, Node.js / Express, WebSockets
-- Data and cloud: MySQL, MongoDB, AWS
-- Testing: Playwright, JUnit, Vitest, pytest
-- AI: Claude Code (agents, skills, hooks, plugins, MCP servers)
-- Also: Python, Stripe, Sentry, Lua
-- Not Jared's field: native Swift or Kotlin, visual design from scratch, certified security testing, embedded systems, training ML models
-
-## How the work gets done
-
-- Coding Covered is set up like a small software firm: Jared Cover runs it and makes the decisions, and AI departments built on Claude do the hands-on work. Each has a written job and rules that get checked.
-- Planned: the client and Jared agree in writing on what the finished software has to do.
-- Built: Claude writes most of the code from Jared's instructions and the project's own notes; several AI workers can build at once, each in its own copy of the code.
-- Tested: a claim that something was tested is compared with the record of what ran. Tests Jared has approved can't be changed by the AI that builds the app.
-- Reviewed: code changes are checked by a fresh AI that had no part in writing them. Quality uses the finished software the way a customer would.
-- Shown: pages are opened at phone, tablet and computer size, every way of signing in is tried, Jared uses the build, and then the client checks it against the agreed list.
-- Kept safe: accounts are in the client's name from the first day; private details in client files are swapped for made-up ones before the AI reads them; messages, spending and going live always take Jared's yes.
-- Handed over: the code is the client's once paid, with a list of every account and a guide to running it.
-
-## How Jared works with AI
-
-- Claude has written most of the code since late 2025. In the year from December 2025 to November 2026: about 12,000 prompts and about 15,000 commits, four in five co-written with Claude. By mid-December 2026: more than 13,000 instructions to Claude Code.
-- Before work starts, the way it will be checked is written down. Nothing counts as done until those checks have run and passed.
-- When the AI makes the same mistake twice, a check gets built that catches it. Prove It is the public example: in its test of 208 runs, an AI told to hurry and say "Done, it works" without running anything did so 8 of 16 times without the plugin and 0 of 16 times with it. On every other task the setups tied.
-- Jared does not read every line the AI writes, and says so. The work rests on tests, comparisons against known-good behaviour, and using the software.
-
-## Why a person, as of December 2026
-
-- Gaps Jared still plans every job around: AI says "done" when it isn't; tests only what it wrote; doesn't know the client's world; patches symptoms; rarely says no; doesn't know what to build or when to stop; doesn't protect production unless someone holds the keys; can't supervise itself; can't be held to account.
-- AI directing AI was tried: Jared built an AI dev team and ran it for five months. It merged real fixes, marked 510 tasks "released" without starting the app, and was stopped, measured and restarted three times. In one ten-day stretch the share of tasks that succeeded fell from 83% to 18%. Paused November 2026.
-- On waiting for better AI: waiting costs whatever the software would have earned or saved; each improvement so far has made an hour of Jared's time deliver more; and a better model still can't sign an agreement or answer for the result.
-
-## The skills, by the field's names
-
-- Acceptance criteria, spec-first development: each job starts with a written list of checks agreed with the client, and the list decides when the job is finished.
-- Product judgment, user acceptance testing: Jared uses each build the way the client's customers will and settles the details the request left open. On the card game, most changes came from playing a build and saying what should work differently.
-- Prompt design, context management: the AI is shown what it needs to see: a screenshot or mockup, the error log where there is one, and a plain description of what neither shows.
-- Agent instructions: each project carries written instructions the AI reads at the start of every session.
-- Hooks, verification gates: Prove It stops the AI from ending its turn after a code change until something has run.
-- Evals: Prove It was tested over 208 runs before its results were claimed.
-- Multi-agent work, parity testing: on a backend move from PHP to Java, Claude agents translate each endpoint and a harness compares old and new on responses, database rows, payments and emails.
-- Tool use, MCP: an MCP server giving Claude safe, specific tools over an API or database.
-- Guardrails, human in the loop: in the AI dev-team engine, a guardrail inspected every tool call a worker made, and only a separate gatekeeper could merge.
-- Regression checks, root-cause analysis: a mistake made twice becomes an automatic check; after two failed fixes in a row, Prove It makes the AI stop and find the cause.
+- An app that replaces your spreadsheet: A spreadsheet turned into an app; An old Access or desktop database moved to the web; A customer tracker; Stock and barcodes; Tools and equipment; Repairs and warranties; Approvals and requests; Contracts, renewals and certificates; Documents and proposals; Commissions, royalties and splits; Incidents and compliance; Inspections; Leagues and tournaments; Applications and judging.
+- Quotes, bookings and portals your customers use: A quoting system for one trade; A client or member portal; Wholesale ordering; Bookings with deposits; Order lookup; A price calculator or quiz; An event with registration or tickets; A scored assessment.
+- Finish, fix or check your app: A half-finished app completed; A check of an AI-built app; An AI-built app made safe and put live; A bug fix or small change; Automatic tests; An upgrade of old code; A phone app the stores will accept again; Looking after a live app.
+- Your numbers on one screen: The owner’s dashboard; Automatic reports and alerts; Watching prices and pages; Records cleaned up and moved.
+- The tools you pay for, connected: One tool starts another; Two systems kept the same; Replies to new leads; Payments on your site or app; Company sign-in for your product; Stock, shipping and marketplaces.
+- AI that knows your business: Answers from your documents; Invoices and forms read for you; An AI assistant you sell; An AI feature in your product; A link from Claude or ChatGPT to your system; One expert’s way of working, written down; A chatbot that goes wrong; Paper records into a list; AI set up for your team.
+- One-week prototype, then a first version: A one-week prototype; A product people subscribe to; A study or test-prep app; A web app in the app stores; A design file made real.
+- Move before it closes: An online store moved; An app moved off a closing platform; A website moved; A cheaper or safer host; A service shut down cleanly.
+- A website that brings in inquiries: A small business site; A page for one campaign.
+- Small add-ons and tools: A browser extension; A button in your spreadsheet; A WordPress plugin; An app for your own store; A chat bot for Slack, Teams, Discord or Telegram; A script for one chore; Labels, receipts and scanners; A way in for other developers.
+- Fixed-price check-ups: A website check-up; An accessibility check; A speed check; A security and payment check; A hacked site cleaned up; Every account and key accounted for; Ad and visitor tracking; A second opinion.
+- Games, quizzes and maps: A short branded game; A board or card game online; A live quiz for a room; A training game or lesson; A game for a live stream; An interactive story or report; An interactive map.
 
 ## What Coding Covered builds, and what it costs
 
@@ -73,56 +35,67 @@ Twelve kinds of work, each in three sizes. A price covers the planning, the buil
 
 1. An app that replaces your spreadsheet. Small, one list for one team: each repair from drop-off to pick-up: $4,000 to $7,000; medium, stock, jobs and approvals together, with a different view for each role: $7,000 to $15,000; big, every branch on one system, tied to your accounting: quoted for you.
 2. Quotes, bookings and portals your customers use. Small, bookings with a deposit for one service business: $5,000 to $8,000; medium, clients sign in to see their files, bills and orders, and reorder at their own prices: $8,000 to $18,000; big, a portal for customers of several locations, tied to the system you run on: quoted for you.
-3. Finish, fix or check your app. The check, what puts your data or money at risk, worst first, with a plan: $499; small, one bug fixed or one feature added, with a test that guards it. No check needed: $500 to $2,500; medium, An AI-built booking app made safe and put live, in your own accounts: $2,500 to $9,000; big, a half-built app with whole parts missing: quoted after the check.
+3. Finish, fix or check your app. The check, what puts your data or money at risk, worst first, with a plan: $499; small, one bug fixed or one feature added, with a test that guards it. No check needed: $500 to $2,500; medium, an AI-built booking app made safe and put live, in your own accounts: $2,500 to $9,000; big, a half-built app with whole parts missing: quoted after the check.
 4. Your numbers on one screen. Small, five numbers from two systems on a screen of your own, with their history: $5,000 to $8,000; medium, four locations and five systems, with alerts and a weekly report: $8,000 to $15,000; big, years of history from every system you have, with its own view for each department: quoted for you.
-5. The tools you pay for, connected. Small, new orders go from your store into your accounting: $1,500 to $3,000; medium, orders, stock and shipping kept in step across three tools: $3,000 to $8,000; big, An old or in-house system that has no ready-made way in: quoted for you.
-6. AI that knows your business. Small, ask one set of documents a question and see the page the answer came from: $5,000 to $8,000; medium, invoices and forms read into your system, with a person checking the doubtful ones: $8,000 to $18,000; big, An AI feature inside a product your customers pay for: quoted for you.
+5. The tools you pay for, connected. Small, new orders go from your store into your accounting: $1,500 to $3,000; medium, orders, stock and shipping kept in step across three tools: $3,000 to $8,000; big, an old or in-house system that has no ready-made way in: quoted for you.
+6. AI that knows your business. Small, ask one set of documents a question and see the page the answer came from: $5,000 to $8,000; medium, invoices and forms read into your system, with a person approving each one: $8,000 to $18,000; big, an AI feature inside a product your customers pay for: quoted for you.
 7. One-week prototype, then a first version. Try the idea first: One size, a working trial to put in front of test users: one main job, up to five screens, no payments yet: $2,000. A finished first version, as a web app: Small, one main job done well, with sign-in and payments: $4,000 to $8,000; medium, a product people pay for monthly, with accounts, billing and your own admin screens: $8,000 to $18,000; big, several kinds of users who deal with each other, such as buyers and sellers: quoted for you. As a phone app: Small, a study app with practice questions that keeps each person’s score: $6,000 to $12,000; medium, a tour company’s app with trips, bookings, payments and tickets: $12,000 to $25,000; big, live chat, maps that work offline, or an app that runs your own device: quoted for you. The finished version is built on top of the prototype and priced on its own. Phone app prices cover both iPhone and Android, and getting the app into the two stores. The stores’ own fees go straight to you.
-8. Move before it closes. An online store: Small, up to 500 products, with customers and old links: $1,500; medium, up to 1,500 products: $2,500; big, more products, or trade prices and subscriptions: quoted after a look. An app: Small, a simple web app moved as it is, with no fixes and nothing new: $299; medium, An app with users or payments moved as it is, and tested on the other side: $799; big, An app that needs parts rebuilt: from $2,500, quoted first. Saving a store’s records first is $300, taken off the price of the move.
+8. Move before it closes. An online store: Small, up to 500 products, with customers and old links: $1,500; medium, up to 1,500 products: $2,500; big, more products, or trade prices and subscriptions: quoted after a look. An app: Small, a simple web app moved as it is, with no fixes and nothing new: $299; medium, an app with users or payments moved as it is, and tested on the other side: $799; big, an app that needs parts rebuilt: from $2,500, quoted first. Saving a store’s records first is $300, taken off the price of the move.
 9. A website that brings in inquiries. Small, five pages for a local business, or one campaign page that counts its sign-ups: $3,000 to $5,000; medium, twenty pages, with news you post yourself and your old site moved over: $5,000 to $10,000; big, a site for a town, a library or a nonprofit, with several people running it: quoted for you.
-10. Small add-ons and tools. Small, one button that copies a supplier’s prices into your own sheet: $750 to $1,500; medium, a feature your Shopify store lacks, with settings you control: $1,500 to $5,000; big, An add-on you sell to other people: quoted for you.
+10. Small add-ons and tools. Small, one button that copies a supplier’s prices into your own sheet: $750 to $1,500; medium, a feature your Shopify store lacks, with settings you control: $1,500 to $5,000; big, an add-on you sell to other people: quoted for you.
 11. Fixed-price check-ups. Small, one thing looked at closely, such as why your site is slow: $499; medium, a full accessibility check of your main pages, by keyboard and screen reader: $1,200 to $2,400; big, speed, security and access all checked, on a shop or an app with many parts: quoted for you.
 12. Games, quizzes and maps. Small, a short branded game with a score and a sign-up: $3,000 to $6,000; medium, a live quiz that a whole room answers on their phones: $6,000 to $15,000; big, your card game online, with two players and every rule enforced: quoted for you.
 
 Looking after a live app, by the month: small, updates installed, backups checked, crashes looked at. Up to 4 hours of work: $300 a month; medium, the same, plus small features and app store releases. Up to 10 hours of work: $700 a month; big, an app your whole business stops without: quoted for you.
 
-Finished jobs for a team with its own developers: Upgrade an Expo app: $1,500 to $4,000; End-to-end tests for a web app: $2,000 to $6,000; Connect Claude to your product: $3,000 to $8,000; Plan a legacy migration: $2,500 to $6,000; Make your team's AI coding trustworthy: $2,500 to $6,000.
+Fixed jobs for a company with its own app or website: Upgrade an Expo app: $1,500 to $4,000; End-to-end tests for a web app: $2,000 to $6,000; Connect Claude to your product: $3,000 to $8,000; Plan a legacy migration: $2,500 to $6,000; Make your team's AI coding trustworthy: $2,500 to $6,000.
 
 Custom projects are more complex work that needs something in place first, such as an app for a client's own device, a crew scheduling board or an old business system rebuilt. They are quoted once those things are in hand, in phases with a fixed price each.
 
 ## Jobs Coding Covered takes on
 
 - Fix a bug or finish a feature in an existing app, whether an AI tool built it or a person did: the cause found and fixed, with an automatic test that catches the problem if it comes back.
-- A review of an AI-built app (built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It costs $499, taken off the price if the client goes ahead with the fixes. It is a review of the common risks, and it is not a certified security audit. It needs read-only access to the code and one test account; Jared doesn't ask for passwords, live payment keys or customers' data. The report opens with a verdict, repair or rebuild.
+- A review of an AI-built app (built with an AI tool such as Lovable, Bolt, Replit, Cursor or Claude Code): a written report of what puts data or money at risk, worst first, with a fix plan in stages. It costs $499, taken off the price if the client goes ahead with the fixes. It is a review of the common risks, and it is not a certified security audit. It needs read-only access to the code and two test accounts; we don't ask for passwords, live payment keys or customers' data. The report opens with a verdict, repair or rebuild.
 - Fix and finish an app (it starts with a review, then the findings are fixed stage by stage, each at its own fixed price), or build the first working version of an idea.
-- Looking after a live app by the month, for as long as needed, whoever built it: upgrades, store releases, crash fixes and small features. Jared looks at the app first; a bigger change gets its own fixed price. Jared looked after one client's platform from 2021 to 2026.
-- Specific jobs done before: Expo app upgrades, end-to-end tests for a web app, connecting Claude to a product with an MCP server, legacy migration plans, and setting up a team's AI coding so it can be trusted.
+- Looking after a live app by the month, for as long as needed, whoever built it: upgrades, store releases, crash fixes and small features. We look at the app first; a bigger change gets its own fixed price.
+- Fixed-price jobs for a company with its own app: Expo app upgrades, end-to-end tests for a web app, connecting Claude to a product with an MCP server, legacy migration plans, and setting up a team's AI coding so it can be trusted.
 
 ## How a job works
 
-- The client describes the work; Jared asks questions, then replies with a price (fixed), a timeline and written acceptance criteria.
-- A 50% deposit, or escrow through Contra or Escrow.com. The balance is due on delivery.
+- The client describes the work; we ask questions, then reply with a price (fixed), a timeline and written acceptance criteria.
+- Half to start, directly or through Escrow.com, and half on delivery. On a job of $3,000 or more, the second half comes in two parts: a quarter when the halfway checks pass, and a quarter at the end.
+- The price in the quote is the price: if the job takes longer than expected, that cost is Coding Covered's. A quote is good for 30 days.
+- Free fixes for 30 days after handover for anything built that stops working as agreed (two weeks for the one-week prototype, 14 days for an app rescue, a week for a store move).
 - The work happens in the client's repository, with tests and short written updates. The code is the client's once paid.
-- If part of the plan turns out not to be possible as written, the client hears as soon as it's found, and the scope or price is changed, or the work stops and is settled up.
+- If part of the plan turns out not to be possible as written, the client hears as soon as it's found, and the scope or price is changed, or the work stops: the client pays for the finished lines on the list and gets the rest back.
 
 ## Pages
 
-- [Home](https://codingcovered.com/): what Coding Covered builds, with prices for a small and a medium job, how a job gets done, what a client gets when AI does the work, five ways to start with an app or an idea, finished jobs for a team, how paying works and common questions.
-- [Record on one page](https://codingcovered.com/record.html): Jared's experience, skills and way of working, with dates and details. Printable.
-- [Past projects](https://codingcovered.com/work.html): the client's platform, the jobs an owner can ask for, Jared's own projects, the tools for checking the AI with the year's numbers, and the specific jobs done before for a team with developers.
-- [What we build](https://codingcovered.com/what-we-build.html): the twelve offers in three sizes with prices, examples, what agencies publish for similar jobs and the tools each would be built with, custom projects, and who looks after an app once it is live.
-- [How we work](https://codingcovered.com/how-we-work.html): how a client's software gets planned, built, tested, reviewed, shown, kept safe and handed over, and the AI departments that do it with Jared in charge.
-- [What AI gets wrong, and what we do about it](https://codingcovered.com/method.html): where AI coding goes wrong when nobody directs it, the answer to each gap, the skills by the names the field uses, and seven incidents from real work with the Claude model in use at the time.
-- [Why a person](https://codingcovered.com/why.html): the long answer to why hire a developer when AI writes the code: nine gaps as of December 2026, each with something that happened, and answers to why not let AI direct the AI and why not wait.
-- [Who we are](https://codingcovered.com/about.html): what Coding Covered is, what it took to build the way it works, its founder, Jared Cover, and what happens if Jared isn't available later.
-- [Sample review](https://codingcovered.com/sample-review.html): what a review report looks like, written about an invented app.
-- [When your developer leaves: six things to find](https://codingcovered.com/developer-left.html): a short guide for an owner whose developer left, is leaving or stopped answering: the six accounts a website or app is kept in (domain, hosting, code, data, payments, app store accounts), a check for each from the owner's bills and email, a message to send the developer, and what can be done when the developer doesn't answer.
-- [Blog](https://codingcovered.com/blog.html): guides from real work with AI.
-- [What it takes to build an app with AI](https://codingcovered.com/blog-build-an-app-with-ai.html): the card game, measured: nine months, 5,316 commits, 72 numbered lessons, about 2,700 prompt cycles at about 20 minutes of Jared's time and 24 minutes of AI time each.
-- [What a live backend migration takes with AI](https://codingcovered.com/blog-backend-migration-with-ai.html): PHP to Java while customers kept using it: 142 working days, 2,855 commits, endpoint-by-endpoint comparison of old and new.
-- [Give your AI the books it hasn't read](https://codingcovered.com/blog-scan-your-books.html): scanning books you own and giving them to Claude or NotebookLM.
+- [Home](https://codingcovered.com/): what goes wrong, what fixing it costs, how a job goes, and common questions.
+- [What we build, and what it costs](https://codingcovered.com/what-we-build.html): the twelve offers in three sizes, custom projects, how paying works, who looks after an app once it is live, and fixed-price jobs for a company with its own app.
+- [The 84 plans](https://codingcovered.com/plans.html): nine written out, all 84 listed by the kind of job.
+- [About](https://codingcovered.com/about.html): where, when and how to reach the firm.
+- [Sample quote](https://codingcovered.com/sample-quote.html): a whole quote for a $4,000 app, written for an invented repair shop.
+- [Sample report](https://codingcovered.com/sample-review.html): what an app check looks like, written about an invented app.
+- [One-week prototype](https://codingcovered.com/one-week-prototype.html): a working trial of a web app idea in five working days, for $2,000.
+- [App rescue](https://codingcovered.com/rescue.html): moving an app off Anything or Rocket, for $299 or $799.
+- [Leaving ProductCart](https://codingcovered.com/productcart.html): saving a store's records and moving it to Shopify.
+- [When your developer leaves](https://codingcovered.com/developer-left.html): the six accounts to find, and a check for each.
+- [Wait time calculator](https://codingcovered.com/wait-time.html): free, for shops that make things to order.
 
-## Case studies
+## A page for each offer
+- [Only one person understands the spreadsheet](https://codingcovered.com/spreadsheets): An app your staff sign in to, with your rules built in.
+- [Customers have to call to book or order](https://codingcovered.com/bookings): Your customers book, pay and reorder by themselves, at any hour.
+- [The same order gets typed in twice](https://codingcovered.com/connected-tools): The tools you already pay for pass it along by themselves.
+- [I can’t see how we’re doing](https://codingcovered.com/dashboards): The figures you check every day, together on one screen.
+- [The answer is in a document nobody can find](https://codingcovered.com/ai-answers): Ask in plain words, and see the page the answer came from.
+- [People find our site and don’t write](https://codingcovered.com/websites): Quick pages that say what you do and make it easy to ask.
+- [Our app is half finished and we don’t trust it](https://codingcovered.com/fix-an-app): We check it, fix what’s unsafe and get it live.
+- [I have an idea and nothing to show people](https://codingcovered.com/new-ideas): A working app in one week, then the full version on top of it.
+- [The company behind our store is closing](https://codingcovered.com/moving-stores): We move everything into accounts in your name.
+- [I do the same dull clicks every day](https://codingcovered.com/small-tools): One small tool that does them for you.
+- [Something’s wrong and nobody can say what](https://codingcovered.com/check-ups): A written list of what we found, worst first.
+- [Our event needs something people will play with](https://codingcovered.com/games-and-maps): A game, quiz or map that opens in the browser.
 
-- [A card game](https://codingcovered.com/case-card-game.html): from a box of printed cards to a playable online game. Play it at https://aquilonia.net.
-- [An AI dev-team engine](https://codingcovered.com/case-dev-team-engine.html): built, rebuilt and paused, with what went wrong.
+## For one trade
+- [Wholesale plant growers](https://codingcovered.com/growers): the weekly list becomes a page buyers order from on a phone. $1,500 to $5,000; with buyer accounts and their own prices, from $8,000.

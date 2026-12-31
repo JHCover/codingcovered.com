@@ -1,0 +1,55 @@
+/* The English homepage only (index.html). Shared look: retro.css, untouched by this file. Why it is uneven on purpose: site-looks/retro/README.md */
+body.k-home{overflow-x:clip;container-type:inline-size}
+.k-home .r-body{padding-bottom:0}
+.k-home main{position:relative}
+
+/* the one loud thing */
+.h-big{position:relative;padding:34px 0 0;min-height:590px}
+body.r .h-big h1{font-size:clamp(60px,6.5vw,92px);font-weight:800;line-height:.95;letter-spacing:-.045em!important;max-width:6.6em;text-wrap:wrap;position:relative;z-index:1}
+body.r .h-big h1 a{text-decoration-thickness:6px!important;text-underline-offset:.09em}
+.h-pad{position:absolute;right:-26px;top:-66px;width:min(39%,392px)}
+body.k .h-pad img{width:100%}
+.h-what{margin:34px 0 0!important;max-width:17em;font-size:19px}
+.h-big .k-btn{margin-top:20px}
+
+/* the repair shop, too wide for the page */
+.h-shop{margin-top:56px}
+body.k .h-shop p{font-size:21px;line-height:1.4;max-width:21em;margin:0 0 16px 23%}
+.h-shot{display:block;width:calc(100% + max(20px,(100cqw - 1240px)/2 + 20px));overflow:hidden;border:1px solid var(--ink8);border-right:0;height:432px}
+body.k .h-shot img{width:100%;min-width:900px;max-width:none}
+body.k .h-shop .h-made{font-size:14px;color:var(--soft8);margin:5px 0 0;max-width:none}
+
+/* the price list, set tight */
+.h-money{display:grid;grid-template-columns:minmax(0,590px) minmax(0,1fr);gap:0 54px;margin-top:104px;padding-bottom:120px}
+body.r .h-money h2{font-size:17px;border-bottom:3px solid var(--ink8);padding-bottom:3px}
+.h-list{font-size:15.5px;line-height:1.25;position:relative}
+.h-list li{display:flex;align-items:baseline;border-bottom:1px solid var(--line8);padding:4px 0 5px}
+.h-list span{white-space:nowrap}
+.h-list li>i{flex:1;min-width:12px;margin:0 7px;border-bottom:1px dotted #8b97a7}
+.h-list li>a:last-child{width:76px;text-align:right}
+.h-list .on{position:relative;font-weight:700}
+.h-list .on::before{content:"";position:absolute;inset:-7px -13px -8px -12px;background:url(img/home/ring.svg) 0 0/100% 100% no-repeat;pointer-events:none}
+.h-list sup{line-height:0}
+.h-note{width:232px;margin:-24px 0 0 calc(100% - 330px)}
+body.k .h-small{font-size:14px;color:var(--soft8);margin-top:8px}
+.h-go{margin-top:58px}
+.h-go p+p{margin-top:12px!important}.h-go .k-btn{margin-top:22px}
+
+@media(min-width:1001px) and (max-width:1180px){.h-money{gap:0 34px;grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
+@media(max-width:1000px){
+ .h-pad{right:-14px;top:-12px}.h-big{min-height:0}body.r .h-big h1{font-size:clamp(56px,9.6vw,92px)}
+ .h-shot{width:calc(100% + 20px)}
+}
+@media(max-width:900px){.h-money{grid-template-columns:minmax(0,1fr)}.h-go{margin:64px 0 0 18%}}
+@media(max-width:640px){
+ .h-big{padding-top:14px}
+ body.r .h-big h1,body.r.k-home h1{font-size:clamp(48px,15.7vw,84px)!important}
+ .h-pad{position:relative;right:auto;top:auto;width:92%;margin:2px -34px 0 auto;display:block}
+ .h-what{margin-top:16px!important}
+ .h-shop{margin-top:76px}body.k .h-shop p{margin-left:0;font-size:19px}
+ .h-shot{width:calc(100% + 14px);height:300px}body.k .h-shot img{min-width:640px}
+ .h-list li>i{margin:0 5px;min-width:6px}
+ .h-money{margin-top:60px;padding-bottom:70px}
+ .h-prices{display:flex;flex-direction:column}.h-small{order:1}.h-note{margin:4px 0 0 calc(100% - 300px)}
+ .h-list li{padding:9px 0 10px}.h-list li>a{padding:3px 0}.h-list li>a:last-child{flex:none;width:auto;min-width:52px;padding-left:9px}
+}

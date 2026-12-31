@@ -1,0 +1,78 @@
+/* Home only: same layout, pictures and words. Each kind of thing has its own rule.
+   Looked at: square. Pressed: round. The two bands: one big corner each, facing each other.
+   Weight: 700 is for the headline alone; names 600, prices 400. */
+body.k-home.r{--rule:#1c2b45}
+
+/* the headline leads: about twice the next size down */
+body.r.k-home .r-hello{border:0;border-radius:0 0 32px 0;padding:44px 40px 38px 34px;margin-bottom:46px}
+body.r.k-home .r-hello h1{font-size:50px;line-height:1.06;letter-spacing:-.022em!important;max-width:15.5em}
+body.r.k-home .r-hello .r-do{margin-top:28px!important;gap:10px 12px}
+
+/* yellow and heavy only where we want the press; the same shape, two sizes */
+body.k-home .k-btn{border-radius:9px;font-weight:600}
+body.k-home .r-hello .k-btn{min-height:54px;padding:0 26px;font-size:19px}
+body.k-home .r-hello .k-btn.plain{padding:0 20px;font-size:17px;font-weight:500;background:transparent;border-color:#8b97a7;border-bottom-width:1px}
+
+/* the offers lie open on the page: a big heading on one dark line, no box */
+body.r.k-home #offers{border:0;border-radius:0;padding:0!important;margin-bottom:52px}
+body.r.k-home #offers>h2{background:none;border:0;border-bottom:2px solid var(--rule);margin:0 0 20px;padding:0 0 9px;font-size:29px;font-weight:600;letter-spacing:-.012em!important}
+/* more room between rows than between neighbours, so a name belongs to its picture */
+body.r.k-home .r-cards{gap:40px 24px}
+body.r.k-home .r-card{border:0;border-radius:0;overflow:visible;background:none}
+body.r.k-home .r-pic{border:1px solid #b9c2ce}
+body.r.k-home .r-txt{padding:12px 0 0}
+body.r.k-home .r-txt h3{font-size:20px;font-weight:600;line-height:1.25}
+body.r.k-home .r-price{margin-top:3px!important;font-size:15px;line-height:1.45}
+body.r.k-home .r-price b{display:inline;font-size:17px;font-weight:400}
+body.r.k-home .r-txt .r-do{padding-top:11px!important}
+/* a demo opens something: a small button. An example is a page: a link */
+body.k-home .r-txt .k-btn{min-height:40px;padding:0 17px;font-size:15px;background:#fff3cd;border:1px solid #d6ac3f}
+body.k-home .r-txt .k-btn:hover{background:#ffc42e}
+body.k-home .r-txt .k-btn.plain{background:none;border-color:transparent;padding:0;font-weight:400;font-size:16px;color:var(--act8)!important;text-decoration:underline!important;text-underline-offset:.15em}
+body.r.k-home #offers .r-fine{font-size:14px;margin-top:30px!important}
+
+/* the first row is who we most want to meet: the whole picture, larger names, more air under it */
+@media(min-width:1001px){
+ body.r.k-home .r-card:nth-child(-n+3){margin-bottom:12px}
+ body.r.k-home .r-card:nth-child(-n+3) h3{font-size:22px}
+ body.r.k-home .r-card:nth-child(n+4) h3{font-size:19px}
+ body.r.k-home .r-card:nth-child(n+4) .r-pic img{aspect-ratio:16/9}
+}
+
+/* how it works: said quietly, a grey line and small type */
+body.r.k-home #steps{border:0;border-top:1px solid var(--line8);border-radius:0;padding:16px 0 0!important;margin-bottom:34px}
+body.r.k-home #steps>h2{background:none;border:0;margin:0 0 12px;padding:0;font-size:20px;font-weight:600}
+body.r.k-home .r-steps{gap:14px 26px;font-size:16px;color:var(--soft8);grid-template-columns:.8fr 1.05fr .85fr 1.3fr}
+body.r.k-home .r-steps b{font-size:17px;font-weight:600;color:var(--ink8)}
+body.r.k-home #steps .r-fine{margin-top:12px!important}
+
+/* the last word: room around it, its corner answers the headline's */
+body.r.k-home .r-write{border-radius:32px 0 0 0;padding:40px 30px 38px 38px;gap:18px 26px;margin-top:0}
+body.r.k-home .r-write h2{font-size:33px;font-weight:600;letter-spacing:-.015em!important}
+body.r.k-home .r-write .k-btn{min-height:52px;padding:0 26px;font-size:18px}
+
+/* the side menu steps back */
+body.r.k-home .r-side{border-radius:0;font-size:15.5px}
+body.r.k-home .r-side h2{font-size:16px;font-weight:600;padding:10px 14px}
+body.r.k-home .r-side b{font-weight:600}
+body.r.k-home .r-body{gap:42px}
+
+@media(max-width:1000px){
+ body.r.k-home .r-steps{grid-template-columns:1fr 1.25fr}
+ body.r.k-home .r-hello h1{font-size:44px}
+}
+@media(max-width:640px){
+ body.r.k-home .r-hello{padding:28px 18px 26px 16px;margin:0 0 34px;border-radius:0 0 24px 0}
+ body.r.k-home .r-hello h1{font-size:34px!important;line-height:1.1}
+ body.r.k-home .r-hello .r-do{margin-top:20px!important}
+ body.k-home .r-hello .k-btn{min-height:50px;padding:0 20px;font-size:18px}
+ body.k-home .r-hello .k-btn.plain{padding:0 15px;font-size:16px}
+ body.r.k-home #offers>h2{font-size:25px;margin:0 0 16px;padding:0 0 8px}
+ body.r.k-home .r-cards{gap:36px}
+ body.r.k-home .r-txt h3{font-size:21px}
+ body.r.k-home .r-txt .k-btn{min-height:44px}
+ body.r.k-home .r-steps{grid-template-columns:minmax(0,1fr)}
+ body.r.k-home #steps>h2{margin:0 0 12px;padding:0}
+ body.r.k-home .r-write{border-radius:24px 0 0 0;padding:30px 18px 28px 26px}
+ body.r.k-home .r-write h2{font-size:27px}
+}

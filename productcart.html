@@ -17,7 +17,7 @@ else if((v=want())!='en'){var r=d.referrer,o=L.origin+'/',inside=r.indexOf(o)==0
 if(name==''&&!inside){try{sessionStorage.setItem(K,v)}catch(e){}return L.replace(at(v)+rest())}
 bar=[v,T[v][0],T[v][1],1]}}
 else if(here!='en'){try{if(sessionStorage.getItem(K)==here){sessionStorage.removeItem(K);bar=['en','Read this in English','Close',0]}}catch(e){}}
-d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.k-lang a[hreflang],.k-tree a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
 window.ccBar=function(s){if(!bar)return;var p=d.createElement('p'),a=d.createElement('a'),b=d.createElement('button');p.className='tolang';p.lang=a.hreflang=bar[0];a.href=at(bar[0]);a.textContent=bar[1];b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label',bar[2]);
 b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendChild(b);s.parentNode.insertBefore(p,s)}
 })(document,location);</script><!--/visitor-->
@@ -42,23 +42,13 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <link href="pages.css" rel="stylesheet"/>
 <meta property="og:locale" content="en_US">
+<link rel="stylesheet" href="v8.css">
 </head>
 <body class="pg">
 <a class="skip" href="#main">Skip to the page</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
-<div class="bar">
-<header class="top">
-<a class="brand" href="https://codingcovered.com/">Coding Covered</a>
-<nav aria-label="Site" class="nav">
-<a href="what-we-build.html">Offers</a>
-<a href="sample-quote.html">Sample quote</a>
-<a href="plans.html">Build plans</a>
-<a href="about.html">About</a>
-<details class="lang"><summary aria-label="Language: English">EN</summary><ul><li><a href="index.html" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="de/index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="es/index.html" lang="es" hreflang="es">Español</a></li></ul></details>
-    <a class="mail" href="index.html#contact">Contact</a>
-</nav>
-</header>
-</div>
-<hr class="page-rule"/>
+<div class="k k-bar"><header class="k-top"><a class="k-brand" href="index.html">Coding Covered</a>
+<details class="k-menu"><summary><span class="s1">What we do</span><span class="s2">Menu</span></summary><div class="k-tree"><ul><li><b><a href="serve-your-customers.html">Serve your customers</a></b><ul><li><a href="websites.html">Websites</a></li><li><a href="bookings.html">Bookings and ordering</a></li><li><a href="moving-stores.html">Moving an online store</a></li><li><a href="games-and-maps.html">Games and maps</a></li></ul></li><li><b><a href="run-your-business.html">Run your business</a></b><ul><li><a href="spreadsheets.html">Spreadsheets into apps</a></li><li><a href="dashboards.html">Dashboards</a></li><li><a href="connected-tools.html">Connected tools</a></li><li><a href="ai-answers.html">Answers from your documents</a></li><li><a href="small-tools.html">Small tools</a></li></ul></li><li><b><a href="fix-what-you-have.html">Fix what you have</a></b><ul><li><a href="fix-an-app.html">Fix an app</a></li><li><a href="check-ups.html">Check-ups</a></li></ul></li><li><b><a href="build-something-new.html">Build something new</a></b><ul><li><a href="new-ideas.html">New ideas</a></li></ul></li></ul><p class="k-small"><a href="how-it-works.html">How it works</a><a href="about.html">About</a><a href="#contact">Contact</a></p><p class="k-small"><a href="index.html" lang="en" hreflang="en" aria-current="true">English</a><a href="de/index.html" lang="de" hreflang="de">Deutsch</a><a href="fr/index.html" lang="fr" hreflang="fr">Français</a><a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a><a href="es/index.html" lang="es" hreflang="es">Español</a></p><p><a href="what-we-build.html">Every offer and price on one page</a></p></div></details>
+<a class="k-wide" href="how-it-works.html">How it works</a><a class="k-wide" href="about.html">About</a><details class="k-lang k-wide"><summary aria-label="Language: English">English</summary><ul><li><a href="index.html" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="de/index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="es/index.html" lang="es" hreflang="es">Español</a></li></ul></details><a class="k-wide" href="#contact">Contact</a></header><nav class="k-trail" aria-label="You are here"><ol><li><a href="index.html">Home</a></li><li><a href="serve-your-customers.html">Serve your customers</a></li><li><span aria-current="page">ProductCart</span></li></ol></nav></div>
 <main class="sheet" id="main">
 <section aria-labelledby="h-top" class="row page-hero">
 <div class="in say"><div><h1 id="h-top">We’ll move your store before it stops working</h1><p class="byline">ProductCart is shutting down</p></div>
@@ -138,17 +128,8 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 </div></div></section>
 <section aria-label="Contact" class="row sec contact" id="contact"><div class="c"><div class="next"><h2>Tell us about the job</h2><p class="intro">Send your store’s address. You get a price and a date back.</p><p class="tongue">Write in English, German, French, Dutch or Spanish. We answer in the same language.</p><p class="next-mail"><a class="btn" href="index.html#contact">Write to us</a><a class="email" href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p></div></div></section>
 </main>
-<footer class="foot">
-<div class="foot-in">
-<nav aria-label="All pages" class="foot-cols three">
-<div><b>What we do</b><a href="what-we-build.html">Offers and prices</a><a href="plans.html">Build plans</a><a href="one-week-prototype.html">One-week prototype</a><a href="growers.html">For plant growers</a><a href="rescue.html">Leaving Anything or Rocket</a><a href="productcart.html">Leaving ProductCart</a></div>
-<div><b>The firm</b><a href="about.html">About</a><a href="sample-quote.html">A sample quote</a><a href="sample-review.html">A sample report</a></div>
-<div><b>Free to use</b><a href="wait-time.html">Wait time calculator</a><a href="developer-left.html">When your developer leaves</a></div>
-</nav>
-<p aria-hidden="true" class="foot-name">Coding Covered</p>
-<p class="foot-end"><span>© 2026 <!-- the firm's name -->Coding Covered</span><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p>
-</div>
-</footer>
+<footer class="k k-foot"><span>© 2026 Coding Covered</span><a href="sample-quote.html">A sample quote</a><a href="sample-review.html">A sample app check</a><a href="plans.html">Build plans</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></footer>
 <script defer="" src="site.js"></script>
+<script src="v8.js"></script>
 </body>
 </html>

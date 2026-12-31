@@ -71,7 +71,13 @@ Custom projects are more complex work that needs something in place first, such 
 
 ## Pages
 
-- [Home](https://codingcovered.com/): what goes wrong, what fixing it costs, how a job goes, and common questions.
+- [Home](https://codingcovered.com/): the four kinds of work, a demo to try, and how to write.
+- [Serve your customers](https://codingcovered.com/serve-your-customers): websites, bookings, moving an online store, games and maps, with prices.
+- [Run your business](https://codingcovered.com/run-your-business): spreadsheets, dashboards, connected tools, documents, with prices.
+- [Fix what you have](https://codingcovered.com/fix-what-you-have): app repairs and check-ups, with prices.
+- [Build something new](https://codingcovered.com/build-something-new): a first version of your idea, in a week, with prices.
+- [How it works](https://codingcovered.com/how-it-works): the steps, what is included, and common questions.
+- [Contact](https://codingcovered.com/contact): how to write to the firm.
 - [What we build, and what it costs](https://codingcovered.com/what-we-build.html): the twelve offers in three sizes, custom projects, how paying works, who looks after an app once it is live, and fixed-price jobs for a company with its own app.
 - [The 84 plans](https://codingcovered.com/plans.html): nine written out, all 84 listed by the kind of job.
 - [About](https://codingcovered.com/about.html): where, when and how to reach the firm.

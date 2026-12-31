@@ -1,0 +1,5 @@
+/* made by devcopy.py */
+.dev-strip{flex:none;margin:0;padding:7px 14px;background:#ffe9a8;color:#1c1c1c;font:400 15px/1.4 "Libre Franklin","Segoe UI","Helvetica Neue",Arial,sans-serif;text-align:center}
+.dev-strip b{font-weight:700}
+.dev-strip a,body.r .dev-strip a{color:#0b3d75;text-decoration:underline}
+@media print{.dev-strip{display:none}}

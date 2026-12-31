@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>Settings</title>
+    <link rel="stylesheet" href="button.css" />
+  <meta name="robots" content="noindex"></head>
+  <body class="options">
+    <main>
+      <h1><span data-brand></span>: settings</h1>
+      <form id="settings" novalidate>
+        <label class="check switch"><input id="on" type="checkbox" /> Switched on</label>
+
+        <h2>Fields to copy</h2>
+        <div id="fields"></div>
+        <button id="add-field" type="button">Add a field</button>
+
+        <h2>Rows</h2>
+        <label for="row-selector">CSS selector for one row (leave blank for one row per page)</label>
+        <input id="row-selector" type="text" autocomplete="off" aria-describedby="row-help" />
+        <p id="row-help" class="quiet">Example: with <code>table.orders tbody tr</code> each table row becomes one row, and the fields are looked for inside it.</p>
+        <label class="check"><input id="header-row" type="checkbox" /> Put the field names in the first line</label>
+
+        <div class="buttons"><button class="main" type="submit">Save settings</button></div>
+        <div id="message" role="status"></div>
+      </form>
+
+      <h2 id="log-heading">What it did</h2>
+      <p class="quiet">The last 100 copies. The copied text itself is never kept.</p>
+      <table aria-labelledby="log-heading">
+        <thead><tr><th scope="col">When</th><th scope="col">Site</th><th scope="col">What happened</th></tr></thead>
+        <tbody id="log"></tbody>
+      </table>
+      <div class="buttons"><button id="clear-log" type="button">Clear this list</button></div>
+    </main>
+
+    <template id="field-template">
+      <fieldset>
+        <legend></legend>
+        <label>Name <input data-part="name" type="text" autocomplete="off" /></label>
+        <label>Where to find it
+          <select data-part="source">
+            <option value="element">A part of the page (CSS selector)</option>
+            <option value="title">The page title</option>
+            <option value="address">The page address</option>
+            <option value="selection">The text I have selected</option>
+          </select>
+        </label>
+        <div data-part="element-only">
+          <label>CSS selector <input data-part="selector" type="text" autocomplete="off" /></label>
+          <label>Attribute (blank for the text, <code>href</code> for a link's address) <input data-part="attribute" type="text" autocomplete="off" /></label>
+        </div>
+        <div class="buttons"><button data-part="remove" type="button">Remove this field</button></div>
+      </fieldset>
+    </template>
+    <script src="options.js"></script>
+  </body>
+</html>

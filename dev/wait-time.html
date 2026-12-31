@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<title>Wait time calculator for custom shops · Coding Covered</title>
+<meta content="Make things to order? Type in how many orders are waiting and how many you finish in a week. See what wait to promise, the date, and whether the line is growing. Free, no sign-up." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Coding Covered" property="og:site_name"/>
+<meta content="What wait should you promise your next customer?" property="og:title"/>
+<meta content="A free calculator for shops that make things to order. No sign-up." property="og:description"/>
+<meta content="https://codingcovered.com/img/cards/wait-time.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Coding Covered. What wait should you promise your next customer? A free calculator for shops that make things to order. No sign-up." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="pages.css" rel="stylesheet"/>
+<link rel="stylesheet" href="retro.css">
+<meta property="og:locale" content="en_US">
+<meta name="robots" content="noindex"><link rel="stylesheet" href="dev.css"></head>
+<body class="pg k-doc r"><div class="dev-strip"><b>Test version.</b> <a href="../wait-time.html">See this page on the real site</a></div>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="k r-top"><div class="r-in"><a class="r-brand" href="index.html"><img src="favicon.svg" width="34" height="34" alt="">Coding Covered</a><p class="r-mail"><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p></div><nav class="r-tabs" aria-label="Main menu"><ul class="r-in"><li><a href="index.html">Home</a></li><li><a href="what-we-build.html">Prices</a></li><li><a href="demos/">Demos</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header><div class="k r-in r-tr"><nav class="r-trail" aria-label="You are here"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Wait time</span></li></ol></nav></div><main class="sheet" id="main">
+<section aria-labelledby="h-top" class="row page-hero">
+<div class="in say"><div><h1 id="h-top">What wait should you promise your next customer?</h1><p class="byline">For shops that make things to order</p></div>
+<div><p class="lede">Type in three numbers. You get a wait you can tell people.</p></div></div>
+<div class="wall"><div class="in">
+<div class="calc">
+<form autocomplete="off" id="f" novalidate="">
+<div class="main-in">
+<div class="field">
+<label for="waiting">Orders waiting now<span>Count the ones you’ve started too</span></label>
+<input aria-describedby="e-waiting" autocomplete="off" id="waiting" inputmode="decimal" maxlength="14" type="text" value="24"/>
+<p class="err" id="e-waiting"></p>
+</div>
+<div class="field">
+<label for="done">Orders you finish in a normal week</label>
+<input aria-describedby="e-done" autocomplete="off" id="done" inputmode="decimal" maxlength="14" type="text" value="6"/>
+<p class="err" id="e-done"></p>
+</div>
+<div class="field">
+<label for="fresh">New orders in a normal week<span>Shows if the line is growing</span></label>
+<input aria-describedby="e-fresh" autocomplete="off" id="fresh" inputmode="decimal" maxlength="14" type="text" value="8"/>
+<p class="err" id="e-fresh"></p>
+</div>
+<div class="tools">
+<button class="copy" id="clear" type="button">Clear</button>
+<p id="eg">These are example numbers. Type yours over them.</p>
+</div>
+</div>
+<div class="answer">
+<div id="ans" role="status">
+<p class="top-line" id="lead">Tell your next customer</p>
+<p class="big" id="big">5 weeks</p>
+<p class="by" id="by"></p>
+</div>
+<p class="trend" hidden="" id="trend"></p>
+<div class="say-it" hidden="" id="say">
+<p class="top-line">Words you can send them</p>
+<p id="words"></p>
+<button class="copy" id="copy" type="button">Copy the words</button><span class="status" id="copied" role="status"></span>
+</div>
+</div>
+<div class="more-in">
+<p class="group">If they apply to you</p>
+<div class="field">
+<label for="closed">Weeks you’ll be closed soon<span>Holidays, shows, a trip. Half a week is 0.5</span></label>
+<input aria-describedby="e-closed" autocomplete="off" id="closed" inputmode="decimal" maxlength="14" placeholder="0" type="text"/>
+<p class="err" id="e-closed"></p>
+</div>
+<div class="field">
+<label for="extra">Extra weeks for surprises<span>A sick day, late material, a do-over</span></label>
+<input aria-describedby="e-extra" autocomplete="off" id="extra" inputmode="decimal" maxlength="14" placeholder="0" type="text"/>
+<p class="err" id="e-extra"></p>
+</div>
+<div class="field">
+<label for="alone">Days one order takes by itself<span>Start to finish with nobody ahead of it, drying and waiting on parts included</span></label>
+<input aria-describedby="e-alone" autocomplete="off" id="alone" inputmode="decimal" maxlength="14" placeholder="0" type="text"/>
+<p class="err" id="e-alone"></p>
+</div>
+</div>
+</form>
+</div>
+</div></div>
+</section>
+<section aria-label="More" class="row sec"><div class="c"><div class="lines">
+<details class="ln" id="math"><summary><h2>Check it yourself</h2></summary><div class="bd"><p hidden="" id="nomath">Once the boxes are filled in, the math shows up here.</p>
+<div id="showmath">
+<table class="sum"><tbody id="sum"></tbody></table>
+<div aria-hidden="true" class="line" id="line"></div>
+<p class="key" id="key"></p>
+</div></div></details>
+<details class="ln"><summary><h2>What it assumes</h2></summary><div class="bd"><ul>
+<li>You work through orders first come, first served.</li>
+<li>Your orders take about the same amount of work. If you make quick things and slow things, run it once for each.</li>
+<li>A normal week means a real one. Count what you finished over the last four weeks and divide by four.</li>
+<li>The wait ends when the order is finished. Shipping time goes on top.</li>
+</ul>
+<p>The answer is only as good as the count, so run it again when things change. What you type stays on your screen. It isn’t saved or sent anywhere.</p>
+<p>We build small tools like this one, for a fixed price. <a href="small-tools.html">See what they cost</a>.</p></div></details>
+</div></div></section>
+
+<div class="k"><section class="r-write" id="contact" aria-labelledby="h-w"><div><h2 id="h-w">Tell us what you need</h2><p>You’ll have an answer in writing by the end of the next business day.</p></div><p class="r-do"><a class="k-btn" href="contact.html">Write to us</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p></section></div></main><footer class="k r-foot"><div class="r-in"><p><b>Coding Covered</b><br><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p><ul><li><a href="sample-quote.html">A sample quote</a></li><li><a href="sample-review.html">A sample app check</a></li><li><a href="plans.html">Build plans</a></li></ul><ul class="k-lang" aria-label="Languages"><li><a href="index.html" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="../de/index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/index.html" lang="es" hreflang="es">Español</a></li></ul><p>© 2026 Coding Covered</p></div></footer>
+<script>
+/* The sums. No page code in here, so they can be tested on their own. */
+const MAX = 1000000;      // biggest number a box takes
+const FAR = 520;          // ten years in weeks: no dates or promises past this
+const AHEAD = 12;         // how many weeks ahead the "if this keeps up" line looks
+
+// '' -> null, a good number -> number, anything else -> {bad: message}
+function read(text) {
+  const t = String(text).trim();
+  if (t === '') return null;
+  if (/^-/.test(t)) return { bad: 'This can\'t be below zero.' };
+  const plain = /^\d{1,3}(,\d{3})+(\.\d*)?$/.test(t) ? t.replace(/,/g, '') : t;
+  if (!/^(\d+\.?\d*|\.\d+)$/.test(plain)) return { bad: 'Use a plain number, like 12 or 1.5.' };
+  const n = Number(plain);
+  if (n > MAX) return { bad: 'That\'s more than this can work with. The limit is a million.' };
+  return n;
+}
+const upWeeks = w => Math.max(1, Math.ceil(w - 1e-9));
+
+// weeks until an order finishes when `line` orders are ahead of it
+function wait(v, line, closed) {
+  const queue = (line + 1) / v.done;
+  const alone = (v.alone || 0) / 7;
+  const work = Math.max(queue, alone);
+  const total = work + closed + (v.extra || 0);
+  return { queue, alone, usesAlone: alone > queue, total, promise: upWeeks(total) };
+}
+function work(v) {
+  const closed = v.closed || 0;
+  const r = { ...wait(v, v.waiting, closed), closed, extra: v.extra || 0 };
+  if (v.fresh !== null) {
+    const gap = v.fresh - v.done;
+    r.gap = gap;
+    if (gap > 0) {
+      const finished = Math.max(0, AHEAD - closed) * v.done;
+      const coming = AHEAD * v.fresh;
+      const line = Math.max(0, v.waiting + coming - finished);
+      r.later = { coming, finished, line, ...wait(v, line, Math.max(0, closed - AHEAD)) };
+    } else if (gap < 0) {
+      r.clear = (v.waiting + v.done * closed) / -gap;
+    }
+  }
+  return r;
+}
+</script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const ids = ['waiting', 'done', 'fresh', 'closed', 'extra', 'alone'];
+  const num = n => n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+  const count = (n, one, many) => num(n) + ' ' + (num(n) === '1' ? one : many || one + 's');
+  const weeks = n => count(n, 'week');
+  const day = w => {
+    const d = new Date(), y = d.getFullYear();
+    d.setHours(12, 0, 0, 0);
+    d.setDate(d.getDate() + Math.round(w * 7));
+    return d.toLocaleDateString('en-US', d.getFullYear() === y ? { month: 'long', day: 'numeric' } : { month: 'long', day: 'numeric', year: 'numeric' });
+  };
+  const set = (id, text) => { $(id).textContent = text; };
+
+  function nothing(message) {
+    set('lead', 'Your answer goes here');
+    set('big', message);
+    $('big').className = 'big msg';
+    set('by', '');
+    for (const id of ['trend', 'say', 'showmath']) $(id).hidden = true;
+    $('nomath').hidden = false;
+  }
+
+  function show() {
+    const v = {};
+    let bad = false;
+    for (const id of ids) {
+      const got = read($(id).value);
+      const wrong = got !== null && typeof got === 'object';
+      set('e-' + id, wrong ? got.bad : '');
+      $(id).setAttribute('aria-invalid', wrong);
+      bad = bad || wrong;
+      v[id] = wrong ? null : got;
+    }
+    set('copied', '');
+    if (bad) return nothing('One of the boxes needs a fix.');
+    if (v.waiting === null && v.done === null) return nothing('Type in how many orders are waiting and how many you finish in a week.');
+    if (v.waiting === null) return nothing('How many orders are waiting? If it\'s none, type 0.');
+    if (v.done === null) return nothing('How many orders do you finish in a normal week?');
+    if (v.done === 0) return nothing('If you finish zero orders a week, the wait never ends. Try a week when you were working.');
+
+    const r = work(v);
+    $('big').className = 'big';
+    $('nomath').hidden = true;
+    $('showmath').hidden = false;
+    const far = r.promise > FAR;
+    if (far) {
+      set('lead', 'At this pace');
+      set('big', 'Over 10 years');
+      set('by', 'Is one of the numbers off? The math is below.');
+    } else {
+      set('lead', 'Tell your next customer');
+      set('big', weeks(r.promise));
+      set('by', 'If they order today, it should be finished by ' + day(r.promise) + '.');
+    }
+    $('say').hidden = far;
+    set('words', far ? '' : 'We make every order in the order it comes in, and the wait is about ' + weeks(r.promise) + ' right now. If you order today, yours should be finished by ' + day(r.promise) + '.');
+
+    trend(v, r, far);
+    math(v, r);
+    draw(v, r);
+  }
+
+  function trend(v, r, far) {
+    const t = $('trend');
+    t.hidden = v.fresh === null;
+    if (t.hidden) return;
+    let head, rest;
+    if (r.gap > 0) {
+      head = 'The line is growing. ';
+      rest = 'You take in ' + num(v.fresh) + ' a week and finish ' + num(v.done) + ', so it gets longer by ' + count(r.gap, 'order') + ' every week.';
+      rest += r.later.promise > FAR ? '' : ' If that keeps up, someone who orders ' + AHEAD + ' weeks from now should hear ' + weeks(r.later.promise) + (r.later.promise < r.promise ? ', since you\'ll be open again by then.' : '.');
+    } else if (r.gap < 0) {
+      head = v.waiting === 0 && !r.closed ? 'You\'re keeping up. ' : 'The line is getting shorter. ';
+      rest = 'You finish ' + num(-r.gap) + ' more a week than you take in.';
+      if (r.clear > 0) rest += r.clear > FAR ? ' It would still take over 10 years to catch up.' : ' At this pace you\'re caught up in about ' + weeks(Math.ceil(r.clear - 1e-9)) + '.';
+    } else {
+      head = 'The line is holding steady. ';
+      rest = 'New orders come in as fast as you finish them.';
+      if (r.closed && v.fresh) rest += ' Being closed adds about ' + count(r.closed * v.fresh, 'order') + ' to it.';
+    }
+    t.className = 'trend ' + (r.gap > 0 ? 'up' : r.gap < 0 ? 'down' : '');
+    const b = document.createElement('b');
+    b.textContent = head;
+    t.replaceChildren(b, rest);
+  }
+
+  function math(v, r) {
+    const rows = [
+      [num(v.waiting) + ' waiting, plus the new one', count(v.waiting + 1, 'order')],
+      ['Divided by ' + num(v.done) + ' finished a week', weeks(r.queue)],
+    ];
+    if (r.usesAlone) rows.push([count(v.alone, 'day') + ' for one order by itself, which is longer, so it counts instead', weeks(r.alone)]);
+    if (r.closed) rows.push(['Closed', '+ ' + weeks(r.closed)]);
+    if (r.extra) rows.push(['Extra for surprises', '+ ' + weeks(r.extra)]);
+    rows.push(['Adds up to', weeks(r.total)]);
+    rows.push(['Rounded up to whole weeks', weeks(r.promise), 'total']);
+    if (r.later) {
+      rows.push([AHEAD + ' weeks from now: ' + num(v.waiting) + ' waiting + ' + num(r.later.coming) + ' coming in \u2212 ' + num(r.later.finished) + ' finished', count(r.later.line, 'order')]);
+      rows.push(['The same math with ' + num(r.later.line) + ' waiting, rounded up', weeks(r.later.promise)]);
+    }
+    if (r.clear) {
+      rows.push(r.closed
+        ? ['Catching up: (' + num(v.waiting) + ' waiting + ' + num(v.done) + ' \u00d7 ' + num(r.closed) + ' closed) \u00f7 ' + num(-r.gap) + ' gained a week', weeks(r.clear)]
+        : ['Catching up: ' + num(v.waiting) + ' waiting \u00f7 ' + num(-r.gap) + ' gained a week', weeks(r.clear)]);
+    }
+    $('sum').replaceChildren(...rows.map(([a, b, c]) => {
+      const tr = document.createElement('tr');
+      if (c) tr.className = c;
+      for (const x of [a, b]) { const td = document.createElement('td'); td.textContent = x; tr.append(td); }
+      return tr;
+    }));
+  }
+
+  // The line as boxes: one row a week, one box an order, the new customer in red.
+  function draw(v, r) {
+    const box = $('line');
+    const last = Math.ceil(r.queue - 1e-9);
+    const total = Math.ceil(v.waiting) + 1;
+    const ok = last <= 400;
+    box.hidden = $('key').hidden = !ok;
+    if (!ok) return box.replaceChildren();
+    const per = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000].find(n => v.done / n <= 20) || 100000;
+    const row = (label, fill) => {
+      const d = document.createElement('div'), a = document.createElement('span'), b = document.createElement('span');
+      d.className = 'wk'; b.className = 'boxes'; a.textContent = label;
+      fill(b); d.append(a, b); return d;
+    };
+    const note = (label, text) => row(label, b => { const s = document.createElement('span'); s.className = 'gapwk'; s.textContent = text; b.append(s); });
+    const finishedBy = w => Math.min(total, Math.floor(w * v.done + 1e-9));
+    const rows = [];
+    for (let w = 1; w <= last; w++) {
+      if (last > 9 && w === 5) { rows.push(note('\u2026', (last - 8) + ' more weeks like these')); w = last - 3; }
+      const n = (w === last ? total : finishedBy(w)) - finishedBy(w - 1);
+      rows.push(row('week ' + num(w), b => {
+        const boxes = n ? Math.max(1, Math.round(n / per)) : 0;
+        for (let i = 0; i < boxes; i++) { const e = document.createElement('i'); if (w === last && i === boxes - 1) e.className = 'you'; b.append(e); }
+        if (!boxes) b.append('still working on one');
+      }));
+    }
+    if (r.usesAlone) rows.push(note('but', 'one order takes ' + count(v.alone, 'day') + ' by itself'));
+    if (r.closed) rows.push(note('closed', weeks(r.closed)));
+    if (r.extra) rows.push(note('extra', weeks(r.extra)));
+    box.replaceChildren(...rows);
+    const red = document.createElement('i');
+    $('key').replaceChildren(red, 'Your next customer. ' + (per === 1 ? 'Each box is one order.' : 'Each box is about ' + num(per) + ' orders.'));
+  }
+
+  for (const id of ids) {
+    $(id).addEventListener('input', () => { $('eg').hidden = true; show(); });
+    $(id).addEventListener('focus', e => e.target.select());
+  }
+  $('f').addEventListener('submit', e => e.preventDefault());
+  $('clear').addEventListener('click', () => {
+    for (const id of ids) $(id).value = '';
+    $('eg').hidden = true;
+    show();
+    $('waiting').focus();
+  });
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('words').textContent); set('copied', 'Copied'); }
+    catch { getSelection().selectAllChildren($('words')); set('copied', 'Selected. Copy it from here.'); }
+  });
+  show();
+}
+</script>
+<script src="site.js" defer></script>
+</body>
+</html>

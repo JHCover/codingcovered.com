@@ -33,7 +33,7 @@ body.r.k-home .r-txt .r-do{padding-top:11px!important}
 /* a demo opens something: a small button. An example is a page: a link */
 body.k-home .r-txt .k-btn{min-height:40px;padding:0 17px;font-size:15px;background:#fff3cd;border:1px solid #d6ac3f}
 body.k-home .r-txt .k-btn:hover{background:#ffc42e}
-body.k-home .r-txt .k-btn.plain{background:none;border-color:transparent;padding:0;font-weight:400;font-size:16px;color:var(--act8)!important;text-decoration:underline!important;text-underline-offset:.15em}
+body.k-home .r-txt .k-btn.plain{background:none;border-color:transparent;margin-left:-1px;padding:0;font-weight:400;font-size:16px;color:var(--act8)!important;text-decoration:underline!important;text-underline-offset:.15em}
 body.r.k-home #offers .r-fine{font-size:14px;margin-top:30px!important}
 
 /* the first row is who we most want to meet: the whole picture, larger names, more air under it */

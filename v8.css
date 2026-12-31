@@ -94,7 +94,24 @@ body.k ul,body.k ol{list-style:none}body.k p{text-wrap:pretty}
 .k-link{background:none;border:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:10px 0}
 .k-form .small{color:var(--soft8);font-size:16px}.k-form .about-line{font-weight:700;margin:0 0 18px!important}
 
+.k-intro{margin-top:14px!important;max-width:24em;font-size:17px;color:var(--soft8)}.k-fig.k-card div{padding-inline:var(--pad)}
+.k-all th{width:15em}.k-all th a{text-decoration:none}.k-all th a:hover,.k-all h2 a:hover{text-decoration:underline}.k-all h2 a{text-decoration:none}body.k .k-all h2{font-size:clamp(24px,2.2vw,32px)}.k-sizes small{font-size:16px;color:var(--soft8)}.k-all tr:target{background:light-dark(#eef1fb,#1a1f38)}.k-solo{grid-template-columns:minmax(0,1fr);padding-bottom:clamp(20px,3vw,40px)}
+.k-fold table:not(.k-sizes){border-collapse:collapse;width:100%;margin:14px 0}.k-fold table:not(.k-sizes) :is(td,th){text-align:left;vertical-align:top;border-top:1px solid var(--line8);padding:9px 16px 9px 0}.k-fold thead{color:var(--soft8);font-size:16px}.k-fold thead th{font-weight:400}.k-fold .jobs td>*{display:block}.k-fold .jobs .price{font-weight:400}.k-fold caption{text-align:left;font-weight:700;padding:8px 0}.k-fold table .pr{white-space:nowrap}.k-fold h4{margin:16px 0 4px;font-size:18px}
+
+/* pages that keep their own parts (plans, samples, guides): the same type, lines and colors over pages.css */
+body.k-doc{color-scheme:light dark;--bg8:light-dark(#fff,#0e1122);--ink8:light-dark(#12173a,#eef0fa);--soft8:light-dark(#555b78,#a9b0cf);--line8:light-dark(#d5d8e4,#2e3455);--act8:light-dark(#2546ea,#9db0ff);--pad:clamp(20px,3.6vw,60px);
+ --hw:500;--ls:-.022em;--r:0;--rr:0;--big:0;--bg:var(--bg8);--ink:var(--ink8);--ink2:var(--soft8);--line:var(--line8);--link:var(--ink8);--panel:light-dark(#f3f4f9,#171c33);--soft:light-dark(#f3f4f9,#171c33);background:var(--bg8);color:var(--ink8);line-height:1.5}
+:root[data-theme=light] body.k-doc{color-scheme:light}:root[data-theme=dark] body.k-doc{color-scheme:dark}
+.k-doc main :is(.in,.row,.c){max-width:none}.k-doc main .row{padding-inline:0}.k-doc main .row>:is(.in,.c){padding-inline:var(--pad);margin-inline:0}
+.k-doc main h1{font-size:clamp(34px,4vw,60px)!important;line-height:1.08;max-width:18em;font-weight:500}.k-doc main h2{font-size:clamp(26px,2.4vw,36px);font-weight:500}
+.k-doc .page-hero .say{display:block!important;padding-block:clamp(34px,4.6vw,70px) clamp(26px,3vw,44px)!important}.k-doc .page-hero .lede{margin-top:14px;font-size:clamp(19px,1.5vw,22px);color:var(--ink8);max-width:33em}.k-doc .byline{display:none}
+.k-doc .wall,.k-doc .wall>.in{background:var(--soft)!important;border-radius:0!important;margin-inline:0!important;--ink:var(--ink8);--ink2:var(--soft8);--link:var(--ink8);--line:var(--line8);--bg:var(--bg8);color:var(--ink8)}.k-doc .wall>.in{padding:clamp(26px,3.4vw,54px) var(--pad)!important}.k-doc .wall{padding:0!important}.k-doc .wall :is(h2,h3,dt,dd,p,a,li,strong,b,label,span){color:inherit}
+.k-doc :is(.lines .ln>summary .t,.ln>summary h2,.ln>summary h3){font-size:20px!important;font-weight:500!important;letter-spacing:0!important}.k-doc .btn{border-radius:0;background:light-dark(#12173a,#eef0fa);color:light-dark(#fff,#0e1122)!important;font-weight:500}.k-doc .sample-flag{background:var(--soft);color:var(--ink8);font-weight:500}
+.k-doc :is(.card,.slip,.term,.calc>*,.answer,figure,img,input,.brief){border-radius:0!important}.k-doc main .k{background:var(--bg8)}.k-doc main .k .k-write h2{font-size:clamp(28px,2.9vw,42px);line-height:1.08;margin:0}.k-doc main .k .k-write p{margin-bottom:0}.k-doc main .k .k-btn{font-weight:500}
+.k-doc .wall :is(.terms,.term) :is(*,*::before){color:var(--ink8)!important}.k-doc .draw{border-radius:0!important}.k-doc main button{border-radius:0!important}.k-doc main :is(.copy,.answer button){background:light-dark(#12173a,#eef0fa)!important;color:light-dark(#fff,#0e1122)!important;font-weight:500}.k-doc :is(.no,.price-line,.card b){color:var(--ink8)!important}
+
 @media(max-width:1000px){
+ .k-all th{width:auto}
  .k-folder,.k-bar:has(.k-trail)~main .k-folder{grid-template-columns:minmax(0,1fr);min-height:0}.k-list{gap:28px;padding-right:var(--pad);padding-bottom:38px}
  .k-show{height:auto}.k-show figure{position:static}.k-show img{position:relative!important;width:118%!important;left:6%;top:0;transform:none;margin:26px 0}.k-show figcaption{position:static;padding:0 var(--pad) 18px}.k-note span{display:inline}
  .k-door .k-show{display:none}.k-door .k-list{padding-bottom:0}

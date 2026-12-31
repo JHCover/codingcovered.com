@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="nl">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<html lang="nl"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
 <!--visitor--><script>(function(d,L){var here="nl",name="",T={},OLD=/^\/(blog|blog-backend-migration-with-ai|blog-build-an-app-with-ai|blog-scan-your-books|case-card-game|case-dev-team-engine|how-we-work|method|record|why|work)(\.html)?$/,K='cc-lang',up=here=='en'?'':'../',bar;
 function get(){try{return localStorage.getItem(K)}catch(e){}}
 function set(v){try{localStorage.setItem(K,v)}catch(e){}return get()==v}
@@ -17,7 +14,7 @@ else if((v=want())!='en'){var r=d.referrer,o=L.origin+'/',inside=r.indexOf(o)==0
 if(name==''&&!inside){try{sessionStorage.setItem(K,v)}catch(e){}return L.replace(at(v)+rest())}
 bar=[v,T[v][0],T[v][1],1]}}
 else if(here!='en'){try{if(sessionStorage.getItem(K)==here){sessionStorage.removeItem(K);bar=['en','Read this in English','Close',0]}}catch(e){}}
-d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.k-lang a[hreflang],.k-tree a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
 window.ccBar=function(s){if(!bar)return;var p=d.createElement('p'),a=d.createElement('a'),b=d.createElement('button');p.className='tolang';p.lang=a.hreflang=bar[0];a.href=at(bar[0]);a.textContent=bar[1];b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label',bar[2]);
 b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendChild(b);s.parentNode.insertBefore(p,s)}
 })(document,location);</script><!--/visitor-->
@@ -35,13 +32,12 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 <meta content="https://codingcovered.com/nl/img/index.png" property="og:image"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
-<meta content="Coding Covered. Software die oplost wat u ophoudt. Zoek uw probleem, zie wat het oplost en wat het kost." property="og:image:alt"/>
+<meta content="Coding Covered. Wij bouwen en repareren de software waar bedrijven op draaien." property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
-<link href="../pages.css" rel="stylesheet"/>
-<link rel="alternate" hreflang="en" href="https://codingcovered.com/">
+<link href="../v8.css" rel="stylesheet"/><link rel="alternate" hreflang="en" href="https://codingcovered.com/">
 <link rel="alternate" hreflang="de" href="https://codingcovered.com/de/">
 <link rel="alternate" hreflang="fr" href="https://codingcovered.com/fr/">
 <link rel="alternate" hreflang="nl" href="https://codingcovered.com/nl/">
@@ -49,101 +45,16 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 <link rel="alternate" hreflang="x-default" href="https://codingcovered.com/">
 <meta property="og:locale" content="nl_NL">
 </head>
-<body>
-<a class="skip" href="#main">Naar de inhoud</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
-<div class="bar">
-<header class="top">
-<a class="brand" href="#main">Coding Covered</a>
-<nav aria-label="Hoofdmenu" class="nav">
-<a href="what-we-build.html">Aanbod</a>
-<a href="sample-quote.html">Voorbeeldofferte</a>
-<a href="plans.html">Stappenplannen</a>
-<a href="about.html">Over ons</a>
-
-<details class="lang"><summary aria-label="Taal: Nederlands">NL</summary><ul><li><a href="../index.html" lang="en" hreflang="en">English</a></li><li><a href="../de/index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../nl/index.html" lang="nl" hreflang="nl" aria-current="true">Nederlands</a></li><li><a href="../es/index.html" lang="es" hreflang="es">Español</a></li></ul></details>
-    <a class="mail" href="#contact">Contact</a>
-</nav>
-</header>
-<hr class="page-rule"/>
-</div>
-<main class="sheet" id="main">
-<section aria-labelledby="h-top" class="row first h7"><div class="in row-in">
-<h1 id="h-top">Software die oplost <br class="big"/>wat u ophoudt.</h1>
-<p class="lede">Zoek uw probleem, en zie wat het oplost en wat een kleine opdracht kost.</p>
-</div></section>
-<section aria-label="Problemen die we oplossen" class="row sec" id="offers"><div class="c">
-<ul class="cards6 c7"><li class="t-sand"><a aria-hidden="true" class="set" href="spreadsheets.html" tabindex="-1"><img alt="" height="750" loading="lazy" sizes="(max-width:760px) 92vw, 400px" src="../img/offers/spreadsheet-s.webp" srcset="../img/offers/spreadsheet-s.webp 560w, ../img/offers/spreadsheet.webp 1200w" width="1200"/></a><h2><a href="spreadsheets.html">Maar één iemand snapt de spreadsheet</a></h2><p>Een app waarop uw medewerkers inloggen, met uw regels erin.</p><p class="buy"><span class="cost"><b>$ 4.000 tot $ 7.000</b></span></p></li>
-<li class="t-blue"><a aria-hidden="true" class="set" href="bookings.html" tabindex="-1"><img alt="" height="750" loading="lazy" sizes="(max-width:760px) 92vw, 400px" src="../img/offers/portals-s.webp" srcset="../img/offers/portals-s.webp 560w, ../img/offers/portals.webp 1200w" width="1200"/></a><h2><a href="bookings.html">Klanten moeten bellen om te boeken of te bestellen</a></h2><p>Uw klanten regelen boeken, betalen en nabestellen zelf, op elk uur van de dag.</p><p class="buy"><span class="cost"><b>$ 5.000 tot $ 8.000</b></span></p></li>
-<li class="t-sage"><a aria-hidden="true" class="set" href="connected-tools.html" tabindex="-1"><img alt="" height="750" loading="lazy" sizes="(max-width:760px) 92vw, 400px" src="../img/offers/connect-s.webp" srcset="../img/offers/connect-s.webp 560w, ../img/offers/connect.webp 1200w" width="1200"/></a><h2><a href="connected-tools.html">Dezelfde bestelling wordt twee keer ingetypt</a></h2><p>De programma’s waar u al voor betaalt, geven het vanzelf aan elkaar door.</p><p class="buy"><span class="cost"><b>$ 1.500 tot $ 3.000</b></span></p></li>
-<li class="t-peach"><a aria-hidden="true" class="set" href="dashboards.html" tabindex="-1"><img alt="" height="750" loading="lazy" sizes="(max-width:760px) 92vw, 400px" src="../img/offers/dashboard-s.webp" srcset="../img/offers/dashboard-s.webp 560w, ../img/offers/dashboard.webp 1200w" width="1200"/></a><h2><a href="dashboards.html">Ik zie niet hoe we ervoor staan</a></h2><p>De cijfers die u elke dag bekijkt, bij elkaar op één scherm.</p><p class="buy"><span class="cost"><b>$ 5.000 tot $ 8.000</b></span></p></li>
-<li class="t-navy"><a aria-hidden="true" class="set" href="ai-answers.html" tabindex="-1"><img alt="" height="750" loading="lazy" sizes="(max-width:760px) 92vw, 400px" src="../img/offers/ai-s.webp" srcset="../img/offers/ai-s.webp 560w, ../img/offers/ai.webp 1200w" width="1200"/></a><h2><a href="ai-answers.html">Het antwoord staat in een document dat niemand kan vinden</a></h2><p>Stel uw vraag in gewone woorden en zie op welke pagina het antwoord staat.</p><p class="buy"><span class="cost"><b>$ 5.000 tot $ 8.000</b></span></p></li>
-<li class="t-sky"><a aria-hidden="true" class="set" href="websites.html" tabindex="-1"><img alt="" height="750" loading="lazy" sizes="(max-width:760px) 92vw, 400px" src="../img/offers/website-s.webp" srcset="../img/offers/website-s.webp 560w, ../img/offers/website.webp 1200w" width="1200"/></a><h2><a href="websites.html">Mensen vinden onze site, maar laten niets horen</a></h2><p>Snelle pagina’s die zeggen wat u doet en het makkelijk maken om iets te vragen.</p><p class="buy"><span class="cost"><b>$ 3.000 tot $ 5.000</b></span></p></li>
-</ul>
-<p class="cap">De bedrijven op de afbeeldingen zijn verzonnen. <span class="cur">Prijzen zijn in Amerikaanse dollars.</span></p>
-<div class="range"><p>Wat we nog meer oplossen</p><ul><li><a href="fix-an-app.html"><img alt="" height="350" loading="lazy" src="../img/offers/finish-s.webp" width="560"/><span>App repareren</span></a></li><li><a href="new-ideas.html"><img alt="" height="350" loading="lazy" src="../img/offers/prototype-s.webp" width="560"/><span>Nieuwe ideeën</span></a></li><li><a href="moving-stores.html"><img alt="" height="350" loading="lazy" src="../img/offers/move-s.webp" width="560"/><span>Webshop verhuizen</span></a></li><li><a href="small-tools.html"><img alt="" height="350" loading="lazy" src="../img/offers/addons-s.webp" width="560"/><span>Kleine tools</span></a></li><li><a href="check-ups.html"><img alt="" height="350" loading="lazy" src="../img/offers/checkups-s.webp" width="560"/><span>Checks</span></a></li><li><a href="games-and-maps.html"><img alt="" height="350" loading="lazy" src="../img/offers/games-s.webp" width="560"/><span>Games en kaarten</span></a></li></ul></div>
-<p class="go"><a class="btn" href="what-we-build.html">Alle twaalf, met prijzen</a><a class="plain" href="#contact">Mijn probleem staat er niet bij</a></p>
-</div></section>
-<section aria-labelledby="h-see" class="row sec" id="see"><div class="c"><h2 id="h-see">Eerst even kijken</h2>
-<ul class="see7"><li><img alt="" height="750" loading="lazy" src="../img/offers/x-quote.webp" width="1200"/><h3><a href="sample-quote.html">Een offerte</a></h3><p>Een opdracht van $ 4.000, punt voor punt.</p></li>
-<li><img alt="" height="750" loading="lazy" src="../img/offers/x-report.webp" width="1200"/><h3><a href="sample-review.html">Een app-check</a></h3><p>Tien problemen in een boekingsapp, de ergste eerst.</p></li>
-<li><img alt="" height="750" loading="lazy" src="../img/offers/x-plan.webp" width="1200"/><h3><a href="plans.html#repairs">Een stappenplan</a></h3><p>Een app voor reparaties, van de eerste vraag tot de oplevering.</p></li></ul></div></section>
-<section aria-labelledby="h-how" class="row sec" id="steps"><div class="c">
-<h2 id="h-how">Na uw bericht</h2>
-<ol class="four"><li><b>Wij stellen vragen</b><span>Uiterlijk aan het eind van de volgende werkdag, schriftelijk.</span></li><li><b>U krijgt een offerte</b><span>Wat het moet doen, hoe u dat controleert, de planning en één prijs.</span></li><li><b>U probeert het</b><span>Halverwege, als er nog makkelijk iets te veranderen is.</span></li><li><b>U controleert het</b><span>Punt voor punt. De laatste betaling volgt als alles klopt.</span></li></ol>
-</div></section>
-<section aria-labelledby="h-count" class="row sec" id="pricing"><div class="c two-up">
-<h2 id="h-count">Wat is inbegrepen</h2>
-<div class="lines">
-<details class="ln"><summary><h3>Eén vaste prijs</h3></summary><div class="bd"><p>Op schrift voordat het werk begint. Zijn we langer bezig dan gedacht, dan is dat voor onze rekening. De prijs verandert alleen als de opdracht verandert, en u ziet de nieuwe prijs eerst.</p></div></details>
-<details class="ln"><summary><h3>30 dagen gratis herstel</h3></summary><div class="bd"><p>Doet iets wat wij gebouwd hebben het niet meer zoals afgesproken, dan herstellen we het gratis. Voor het prototype in een week en een app die weg moet bij een dienst die stopt, geldt dat twee weken, en voor een webshopverhuizing één week.</p></div></details>
-<details class="ln"><summary><h3>Alles op uw naam</h3></summary><div class="bd"><p>De code en de hosting staan vanaf de eerste dag in uw accounts, zodat een andere ontwikkelaar altijd verder kan. De code is van u zodra de laatste betaling binnen is.</p></div></details>
-<details class="ln"><summary><h3>U kunt stoppen</h3></summary><div class="bd"><p>Stopt een opdracht eerder, dan betaalt u voor de punten die klaar zijn en krijgt u de rest van uw geld terug.</p></div></details>
-</div>
-</div></section><section aria-labelledby="h-q" class="row sec" id="questions"><div class="c two-up">
-<h2 id="h-q">Vragen</h2>
-<div class="lines">
-<details class="ln" id="q-who"><summary><h3>Met wie krijg ik te maken?</h3></summary><div class="bd"><p>In uw offerte staat een vaste contactpersoon met naam. Alles wat we afspreken staat op schrift, zodat iedereen bij u het kan nalezen.</p></div></details>
-<details class="ln" id="q-phone"><summary><h3>Moeten we bellen?</h3></summary><div class="bd"><p>Nee. We werken schriftelijk. Bij een grote opdracht bieden we een gesprek aan, in het Engels, voordat we een prijs noemen. Moeten we zien hoe u iets nu doet, dan kunt u uw scherm opnemen.</p></div></details>
-<details class="ln" id="q-need"><summary><h3>Wat hebt u van mij nodig?</h3></summary><div class="bd"><p>Een paar zinnen om te beginnen. Voor een app die u al hebt: leestoegang tot de code en twee testaccounts. We vragen niet om wachtwoorden, actieve betaalsleutels of gegevens van uw klanten. Is uw ontwikkelaar vertrokken, dan staat in <a href="developer-left.html">een korte gids</a> welke zes dingen u moet opzoeken.</p></div></details>
-<details class="ln" id="q-right"><summary><h3>En als het niet kan, of uitloopt?</h3></summary><div class="bd"><p>Dat hoort u zodra wij het weten. We passen samen de lijst aan, met een eventuele nieuwe prijs eerst op schrift, of we stoppen: u betaalt voor de punten die klaar zijn en krijgt de rest terug.</p></div></details>
-<details class="ln" id="q-change"><summary><h3>Kan ik er daarna zelf aan blijven werken?</h3></summary><div class="bd"><p>Ja. Het blijft in uw accounts staan. We kunnen tests maken voor de onderdelen waar u geld mee verdient, zodat het opvalt als een wijziging zo’n onderdeel stukmaakt, wie die wijziging ook deed.</p></div></details>
-</div>
-</div></section>
-<section aria-labelledby="h-contact" class="row sec contact" id="contact">
-<div class="c ask-us">
-<div class="words">
-<h2 id="h-contact">Vertel ons over uw opdracht</h2>
-<p class="soon">Uiterlijk aan het eind van de volgende werkdag hebt u schriftelijk antwoord.</p>
-<p class="tongue">Schrijf ons in het Nederlands, dan antwoorden wij ook in het Nederlands.</p>
-<div class="address">
-<a href="mailto:sales@codingcovered.com?subject=Een%20opdracht%20voor%20Coding%20Covered">sales@codingcovered.com</a>
-<button class="copy" data-copy="sales@codingcovered.com" type="button">Kopieer het adres</button>
-</div>
-</div>
-<form aria-label="Schrijf uw bericht" class="helper" hidden="">
-<p class="about-line" hidden=""></p>
-<label for="m-want">Wat wilt u laten bouwen of repareren?</label><textarea id="m-want" rows="3"></textarea>
-<label for="m-who">Uw naam en bedrijf</label><input autocomplete="name" id="m-who" type="text"/>
-<details class="extra"><summary>Meer toevoegen</summary>
-<label for="m-now">Wat gebruikt u nu?</label><textarea id="m-now" rows="2"></textarea>
-<label for="m-when">Moet het voor een bepaalde datum klaar zijn?</label><input autocomplete="off" id="m-when" type="text"/></details>
-<div class="send"><a class="btn" href="mailto:sales@codingcovered.com" id="m-gmail" rel="noopener" target="_blank">Openen in Gmail</a><a class="btn second" href="mailto:sales@codingcovered.com" id="m-mail">Openen in mijn mailapp</a><button class="as-link" id="m-copy" type="button">Kopieer het bericht</button></div>
-<p class="small" id="m-note" role="status">U drukt zelf op Verzenden, in uw eigen e‑mail. Hier wordt niets opgeslagen.</p>
-</form>
-</div>
-</section>
+<body class="k k-home"><a class="k-skip" href="#main">Naar de inhoud</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
+<div class="k k-bar"><header class="k-top"><a class="k-brand" href="index.html">Coding Covered</a>
+<details class="k-menu"><summary><span class="s1">Wat we doen</span><span class="s2">Menu</span></summary><div class="k-tree"><ul><li><b><a href="serve-your-customers.html">Uw klanten bedienen</a></b><ul><li><a href="websites.html">Websites</a></li><li><a href="bookings.html">Boekingen en bestellingen</a></li><li><a href="moving-stores.html">Een webshop verhuizen</a></li><li><a href="games-and-maps.html">Games en kaarten</a></li></ul></li><li><b><a href="run-your-business.html">Uw bedrijf runnen</a></b><ul><li><a href="spreadsheets.html">Van spreadsheet naar app</a></li><li><a href="dashboards.html">Dashboards</a></li><li><a href="connected-tools.html">Koppelingen</a></li><li><a href="ai-answers.html">Antwoorden uit uw documenten</a></li><li><a href="small-tools.html">Kleine tools</a></li></ul></li><li><b><a href="fix-what-you-have.html">Repareren wat u hebt</a></b><ul><li><a href="fix-an-app.html">App repareren</a></li><li><a href="check-ups.html">Checks</a></li></ul></li><li><b><a href="build-something-new.html">Iets nieuws bouwen</a></b><ul><li><a href="new-ideas.html">Nieuwe ideeën</a></li></ul></li></ul><p class="k-small"><a href="how-it-works.html">Zo werkt het</a><a href="about.html">Over ons</a><a href="contact.html">Contact</a></p><p class="k-small"><a href="../index.html" lang="en" hreflang="en">English</a><a href="../de/index.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a><a href="../nl/index.html" lang="nl" hreflang="nl" aria-current="true">Nederlands</a><a href="../es/index.html" lang="es" hreflang="es">Español</a></p><p><a href="what-we-build.html">Alle diensten en prijzen op één pagina</a></p></div></details>
+<a class="k-wide" href="how-it-works.html">Zo werkt het</a><a class="k-wide" href="about.html">Over ons</a><details class="k-lang k-wide"><summary aria-label="Taal: Nederlands">Nederlands</summary><ul><li><a href="../index.html" lang="en" hreflang="en">English</a></li><li><a href="../de/index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../nl/index.html" lang="nl" hreflang="nl" aria-current="true">Nederlands</a></li><li><a href="../es/index.html" lang="es" hreflang="es">Español</a></li></ul></details><a class="k-wide" href="contact.html">Contact</a></header></div>
+<main id="main">
+<section aria-labelledby="h-top" class="k-folder"><div class="k-list"><h1 id="h-top">Wij bouwen en repareren de software waar bedrijven op draaien.</h1><div><ul><li><a href="serve-your-customers.html"><span class="n">Uw klanten bedienen</span><span class="d">Websites, boekingen, webshops verhuizen, games en kaarten</span></a></li><li><a href="run-your-business.html"><span class="n">Uw bedrijf runnen</span><span class="d">Spreadsheets, dashboards, koppelingen, documenten</span></a></li><li><a href="fix-what-you-have.html"><span class="n">Repareren wat u hebt</span><span class="d">Apps repareren en checken</span></a></li><li><a href="build-something-new.html"><span class="n">Iets nieuws bouwen</span><span class="d">Een eerste versie van uw idee, in een week</span></a></li></ul><p class="k-note">Bij elke opdracht staat een prijs.</p></div></div>
+<div class="k-show"><figure class="on" style="--b:#1f6f86;--on:#fff;--x:4%"><img alt="Een boekingsapp voor een aanbieder van kajaktochten: een kaart met tochten, één tocht met tijden en prijzen, en een ticket." height="900" src="../img/ex-kayaks.jpg" width="1440"/><figcaption>Een boekingsapp voor een kajakbedrijf. Verzonnen bedrijf.</figcaption></figure><figure style="--b:#b9c9ea;--on:#12173a;--x:9%"><img alt="Een overzicht van reparaties voor een naaimachinezaak: acht machines onderweg van inleveren tot klaar, waarvan één vijf dagen te laat." height="750" loading="lazy" src="../img/offers/spreadsheet.webp" width="1200"/><figcaption>Een opdrachtenoverzicht voor een naaimachinereparateur. Verzonnen bedrijf.</figcaption></figure><figure style="--b:#f3f1ef;--on:#12173a;--x:4%"><img alt="Een boekingsapp voor kajaktochten vóór de reparatie: twee keer snel drukken gaf twee boekingen." height="750" loading="lazy" src="../img/offers/finish.webp" width="1200"/><figcaption>Een boekingsapp, vóór en na de reparatie. Verzonnen bedrijf.</figcaption></figure><figure style="--b:#e9efe8;--on:#12173a;--x:4%"><img alt="Drie schermen van een mobiele app voor het onderhoud van vakantiehuisjes, die blijft werken zonder bereik." height="750" loading="lazy" src="../img/offers/prototype.webp" width="1200"/><figcaption>Een telefoonapp die zonder bereik werkt. Verzonnen bedrijf.</figcaption></figure></div></section>
+<section aria-labelledby="h-d" class="k-demo"><div class="k-say"><div><h2 id="h-d">Probeer er zelf een</h2><p>Een werkende bestelpagina voor een verzonnen kwekerij.</p></div><a class="k-btn" href="../demos/bookings/growers/nl/">Open de demo</a></div><a aria-hidden="true" class="k-screen" href="../demos/bookings/growers/nl/" tabindex="-1"><picture><source media="(max-width:600px)" srcset="img/demo-order-p.webp"/><img alt="De bestelpagina van een kwekerij op een telefoon, met daarnaast de bestelling zoals die binnenkomt: twaalf trays, met prijzen en een totaal." height="739" loading="lazy" sizes="100vw" src="img/demo-order-m.webp" srcset="img/demo-order-m.webp 1440w, img/demo-order.webp 2880w" width="1440"/></picture></a></section>
+<section aria-labelledby="h-w" class="k-write" id="contact"><div><h2 id="h-w">Vertel ons wat u nodig hebt</h2><p>Uiterlijk aan het eind van de volgende werkdag hebt u schriftelijk antwoord.</p></div><div class="to"><a class="k-btn" href="contact.html">Schrijf ons</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></div></section>
 </main>
-<footer class="foot">
-<div class="foot-in">
-<nav aria-label="Alle pagina’s" class="foot-cols three">
-<div><b>Wat we doen</b><a href="what-we-build.html">Aanbod en prijzen</a><a href="plans.html">Stappenplannen</a><a href="one-week-prototype.html">Prototype in een week</a><a href="growers.html">Voor kwekers</a></div>
-<div><b>Het bedrijf</b><a href="about.html">Over ons</a><a href="sample-quote.html">Een voorbeeldofferte</a><a href="sample-review.html">Een voorbeeldrapport</a></div>
-<div><b>Gratis te gebruiken</b><a href="developer-left.html">Als uw ontwikkelaar vertrekt</a></div>
-</nav>
-<p aria-hidden="true" class="foot-name">Coding Covered</p>
-<p class="foot-end"><span>© 2026 Coding Covered</span><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p>
-</div>
-</footer>
-<script defer="" src="site.js"></script>
-</body>
-</html>
+<footer class="k k-foot"><span>© 2026 Coding Covered</span><a href="sample-quote.html">Een voorbeeldofferte</a><a href="sample-review.html">Een voorbeeld van een app-check</a><a href="plans.html">Stappenplannen</a><a href="how-it-works.html">Zo werkt het</a><a href="about.html">Over ons</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></footer>
+<script src="../v8.js"></script>
+</body></html>

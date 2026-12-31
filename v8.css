@@ -130,3 +130,7 @@ body.k-doc{color-scheme:light dark;--bg8:light-dark(#fff,#0e1122);--ink8:light-d
 }
 @media print{.k-bar{position:static}}
 .tolang{margin:0;padding:4px 8px 4px 20px;display:flex;align-items:center;justify-content:center;gap:10px;background:light-dark(#f1f2f7,#1a1f38);color:var(--ink8);font-size:16px;line-height:1.3}.k .tolang a{font-weight:700;padding:9px 0}.k .tolang button{font-family:inherit;font-size:28px;line-height:1;color:inherit;background:none;border:0;width:44px;height:44px;cursor:pointer}
+/* the marker in the menu, in each language */
+html[lang=de] .k-tree [aria-current=page]::after{content:"Sie sind hier"}html[lang=fr] .k-tree [aria-current=page]::after{content:"Vous êtes ici"}html[lang=nl] .k-tree [aria-current=page]::after{content:"U bent hier"}html[lang=es] .k-tree [aria-current=page]::after{content:"Está aquí"}
+@media(max-width:600px){html:not([lang=en]) .k-trail ol{flex-wrap:nowrap;font-size:15px}html:not([lang=en]) .k-trail li,html:not([lang=en]) .k-trail li *{white-space:nowrap;text-wrap:nowrap}html:not([lang=en]) .k-trail li+li::before{margin:0 7px}html:not([lang=en]) .k-trail li:last-child{min-width:0}html:not([lang=en]) .k-trail li:last-child span{overflow:hidden;text-overflow:ellipsis}
+ html:not([lang=en]) :is(.k-sizes,.k-fold table) :is(td,th){overflow-wrap:anywhere}html:not([lang=en]) :is(.k-sizes,.k-fold table) .pr{white-space:normal}html:not([lang=en]) .k-sizes :is(td,th){padding-right:12px}}

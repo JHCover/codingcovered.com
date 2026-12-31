@@ -17,7 +17,7 @@ else if((v=want())!='en'){var r=d.referrer,o=L.origin+'/',inside=r.indexOf(o)==0
 if(name==''&&!inside){try{sessionStorage.setItem(K,v)}catch(e){}return L.replace(at(v)+rest())}
 bar=[v,T[v][0],T[v][1],1]}}
 else if(here!='en'){try{if(sessionStorage.getItem(K)==here){sessionStorage.removeItem(K);bar=['en','Read this in English','Close',0]}}catch(e){}}
-d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.k-lang a[hreflang],.k-tree a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
 window.ccBar=function(s){if(!bar)return;var p=d.createElement('p'),a=d.createElement('a'),b=d.createElement('button');p.className='tolang';p.lang=a.hreflang=bar[0];a.href=at(bar[0]);a.textContent=bar[1];b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label',bar[2]);
 b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendChild(b);s.parentNode.insertBefore(p,s)}
 })(document,location);</script><!--/visitor-->
@@ -41,6 +41,7 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <link href="../pages.css" rel="stylesheet"/>
+<link href="../v8.css" rel="stylesheet"/>
 <link rel="alternate" hreflang="en" href="https://codingcovered.com/one-week-prototype.html">
 <link rel="alternate" hreflang="de" href="https://codingcovered.com/de/one-week-prototype.html">
 <link rel="alternate" hreflang="fr" href="https://codingcovered.com/fr/one-week-prototype.html">
@@ -49,23 +50,11 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 <link rel="alternate" hreflang="x-default" href="https://codingcovered.com/one-week-prototype.html">
 <meta property="og:locale" content="fr_FR">
 </head>
-<body class="pg">
+<body class="pg k-doc">
 <a class="skip" href="#main">Aller au contenu</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
-<div class="bar">
-<header class="top">
-<a class="brand" href="index.html">Coding Covered</a>
-<nav aria-label="Site" class="nav">
-<a href="what-we-build.html">Offres</a>
-<a href="sample-quote.html">Exemple de devis</a>
-<a href="plans.html">Plans types</a>
-<a href="about.html">À propos</a>
-
-<details class="lang"><summary aria-label="Langue: Français">FR</summary><ul><li><a href="../one-week-prototype.html" lang="en" hreflang="en">English</a></li><li><a href="../de/one-week-prototype.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/one-week-prototype.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../nl/one-week-prototype.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/one-week-prototype.html" lang="es" hreflang="es">Español</a></li></ul></details>
-    <a class="mail" href="index.html#contact">Contact</a>
-</nav>
-</header>
-<hr class="page-rule"/>
-</div>
+<div class="k k-bar"><header class="k-top"><a class="k-brand" href="index.html">Coding Covered</a>
+<details class="k-menu"><summary><span class="s1">Ce que nous faisons</span><span class="s2">Menu</span></summary><div class="k-tree"><ul><li><b><a href="serve-your-customers.html">Servir vos clients</a></b><ul><li><a href="websites.html">Sites internet</a></li><li><a href="bookings.html">Réservations et commandes</a></li><li><a href="moving-stores.html">Migration d’une boutique en ligne</a></li><li><a href="games-and-maps.html">Jeux et cartes</a></li></ul></li><li><b><a href="run-your-business.html">Gérer votre entreprise</a></b><ul><li><a href="spreadsheets.html">Du fichier Excel à l’application</a></li><li><a href="dashboards.html">Tableaux de bord</a></li><li><a href="connected-tools.html">Outils reliés</a></li><li><a href="ai-answers.html">Des réponses tirées de vos documents</a></li><li><a href="small-tools.html">Petits outils</a></li></ul></li><li><b><a href="fix-what-you-have.html">Réparer l’existant</a></b><ul><li><a href="fix-an-app.html">Réparer une application</a></li><li><a href="check-ups.html">Diagnostics</a></li></ul></li><li><b><a href="build-something-new.html">Créer du nouveau</a></b><ul><li><a href="new-ideas.html">Nouvelles idées</a></li></ul></li></ul><p class="k-small"><a href="how-it-works.html">Comment ça marche</a><a href="about.html">À propos</a><a href="contact.html">Contact</a></p><p class="k-small"><a href="../one-week-prototype.html" lang="en" hreflang="en">English</a><a href="../de/one-week-prototype.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/one-week-prototype.html" lang="fr" hreflang="fr" aria-current="true">Français</a><a href="../nl/one-week-prototype.html" lang="nl" hreflang="nl">Nederlands</a><a href="../es/one-week-prototype.html" lang="es" hreflang="es">Español</a></p><p><a href="what-we-build.html">Toutes les offres et tous les prix sur une page</a></p></div></details>
+<a class="k-wide" href="how-it-works.html">Comment ça marche</a><a class="k-wide" href="about.html">À propos</a><details class="k-lang k-wide"><summary aria-label="Langue: Français">Français</summary><ul><li><a href="../one-week-prototype.html" lang="en" hreflang="en">English</a></li><li><a href="../de/one-week-prototype.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/one-week-prototype.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../nl/one-week-prototype.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/one-week-prototype.html" lang="es" hreflang="es">Español</a></li></ul></details><a class="k-wide" href="contact.html">Contact</a></header><nav aria-label="Vous êtes ici" class="k-trail"><ol><li><a href="index.html">Accueil</a></li><li><a href="build-something-new.html">Créer du nouveau</a></li><li><span aria-current="page">La semaine</span></li></ol></nav></div>
 <main class="sheet" id="main">
 <section aria-labelledby="h-top" class="row page-hero">
 <div class="in say"><div><h1 id="h-top">Votre idée d’application web, en état de marche en une semaine</h1><p class="byline">Pour les créateurs d’entreprise. <span class="cur">Prix en dollars américains.</span></p></div>
@@ -114,19 +103,10 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 </ul></div></details>
 <details class="ln" id="next"><summary><h2>Après la semaine</h2></summary><div class="bd"><p>Montrez-le à quelques testeurs et regardez ce qu’ils font. Si cela vaut la peine de continuer, la première version complète est construite sur cette base. Une petite version, avec une tâche principale, la connexion et les paiements, coûte de 4 000 à 8 000 $, et vous avez le prix par écrit avant de vous décider. <a href="new-ideas.html">Toutes les formules</a>.</p></div></details>
 </div></div></section>
-<section aria-label="Contact" class="row sec contact" id="contact"><div class="c"><div class="next"><h2>Parlez-nous de votre projet</h2><p class="intro">Ce que fait votre entreprise, à quoi sert l’application et où elle est restée bloquée.</p><p class="tongue">Écrivez-nous en français, nous vous répondons en français.</p><p class="next-mail"><a class="btn" href="index.html#contact">Écrivez-nous</a><a class="email" href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p></div></div></section>
+<div class="k"><section aria-labelledby="h-w" class="k-write" id="contact"><div><h2 id="h-w">Dites-nous ce qu’il vous faut</h2><p>Ce que fait votre entreprise, à quoi sert l’application et où elle est restée bloquée. Vous recevez une réponse écrite au plus tard à la fin du jour ouvré suivant.</p></div><div class="to"><a class="k-btn" href="contact.html">Écrivez-nous</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></div></section></div>
 </main>
-<footer class="foot">
-<div class="foot-in">
-<nav aria-label="Toutes les pages" class="foot-cols three">
-<div><b>Ce que nous faisons</b><a href="what-we-build.html">Offres et prix</a><a href="plans.html">Plans types</a><a href="one-week-prototype.html">Prototype en une semaine</a><a href="growers.html">Pour les pépiniéristes</a></div>
-<div><b>L’entreprise</b><a href="about.html">À propos</a><a href="sample-quote.html">Un exemple de devis</a><a href="sample-review.html">Un exemple de rapport</a></div>
-<div><b>En libre accès</b><a href="developer-left.html">Quand votre développeur s’en va</a></div>
-</nav>
-<p aria-hidden="true" class="foot-name">Coding Covered</p>
-<p class="foot-end"><span>© 2026 Coding Covered</span><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p>
-</div>
-</footer>
+<footer class="k k-foot"><span>© 2026 Coding Covered</span><a href="sample-quote.html">Un exemple de devis</a><a href="sample-review.html">Un exemple de diagnostic</a><a href="plans.html">Plans types</a><a href="how-it-works.html">Comment ça marche</a><a href="about.html">À propos</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></footer>
 <script defer="" src="site.js"></script>
+<script src="../v8.js"></script>
 </body>
 </html>

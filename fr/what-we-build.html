@@ -1,10 +1,7 @@
 <!DOCTYPE html>
 
-<html lang="fr">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<!--visitor--><script>(function(d,L){var here="fr",name="what-we-build.html",T={},OLD=/^\/(blog|blog-backend-migration-with-ai|blog-build-an-app-with-ai|blog-scan-your-books|case-card-game|case-dev-team-engine|how-we-work|method|record|why|work)(\.html)?$/,K='cc-lang',up=here=='en'?'':'../',bar;
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!--visitor--><script>(function(d,L){var here="fr",name="what-we-build",T={},OLD=/^\/(blog|blog-backend-migration-with-ai|blog-build-an-app-with-ai|blog-scan-your-books|case-card-game|case-dev-team-engine|how-we-work|method|record|why|work)(\.html)?$/,K='cc-lang',up=here=='en'?'':'../',bar;
 function get(){try{return localStorage.getItem(K)}catch(e){}}
 function set(v){try{localStorage.setItem(K,v)}catch(e){}return get()==v}
 function find(){return L.search.replace(/([?&])lang=[^&]*(&|$)/i,function(m,a,b){return b?a:''})}
@@ -17,142 +14,29 @@ else if((v=want())!='en'){var r=d.referrer,o=L.origin+'/',inside=r.indexOf(o)==0
 if(name==''&&!inside){try{sessionStorage.setItem(K,v)}catch(e){}return L.replace(at(v)+rest())}
 bar=[v,T[v][0],T[v][1],1]}}
 else if(here!='en'){try{if(sessionStorage.getItem(K)==here){sessionStorage.removeItem(K);bar=['en','Read this in English','Close',0]}}catch(e){}}
-d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.lang a[hreflang],.k-lang a[hreflang],.k-tree a[hreflang],.tolang a');if(!a)return;var l=a.hreflang,q=find();if(!set(l)&&l=='en')q=(q?q+'&':'?')+'lang=en';a.href=a.getAttribute('href').split(/[?#]/)[0]+q+L.hash},true);
 window.ccBar=function(s){if(!bar)return;var p=d.createElement('p'),a=d.createElement('a'),b=d.createElement('button');p.className='tolang';p.lang=a.hreflang=bar[0];a.href=at(bar[0]);a.textContent=bar[1];b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label',bar[2]);
 b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendChild(b);s.parentNode.insertBefore(p,s)}
 })(document,location);</script><!--/visitor-->
-<title>Ce que nous créons, et à quel prix · Coding Covered</title>
-<meta content="Douze problèmes courants, ce que nous créons pour chacun et ce que cela coûte, avec les prix d’un petit et d’un moyen projet, des exemples et les outils que nous utiliserions : applications qui remplacent un fichier Excel, espaces clients, applications mobiles, tableaux de bord, IA, migrations, sites internet et diagnostics." name="description"/>
-<link rel="canonical" href="https://codingcovered.com/fr/what-we-build.html">
-<link href="../favicon.ico" rel="icon" sizes="32x32"/>
-<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
-<meta content="website" property="og:type"/>
-<meta content="Coding Covered" property="og:site_name"/>
-<meta content="Ce que nous créons, et à quel prix · Coding Covered" property="og:title"/>
-<meta content="Douze problèmes courants, ce que nous créons pour chacun et ce que cela coûte, avec les prix d’un petit et d’un moyen projet, des exemples et les outils que nous utiliserions." property="og:description"/>
-<meta property="og:url" content="https://codingcovered.com/fr/what-we-build.html">
-<meta content="https://codingcovered.com/fr/img/what-we-build.png" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="Coding Covered. Ce que nous créons, et à quel prix. Douze types de projets, avec les prix d’un petit et d’un moyen projet." property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
+<title>Ce que nous créons, et à quel prix · Coding Covered</title><meta content="Douze problèmes courants, ce que nous créons pour chacun et ce que cela coûte, avec les prix d’un petit et d’un moyen projet, des exemples et les outils que nous utiliserions : applications qui remplacent un fichier Excel, espaces clients, applications mobiles, tableaux de bord, IA, migrations, sites internet et diagnostics." name="description"/><link rel="canonical" href="https://codingcovered.com/fr/what-we-build"><link href="../favicon.ico" rel="icon" sizes="32x32"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon"/><meta content="website" property="og:type"/><meta content="Coding Covered" property="og:site_name"/><meta content="Ce que nous créons, et à quel prix · Coding Covered" property="og:title"/><meta content="Douze problèmes courants, ce que nous créons pour chacun et ce que cela coûte, avec les prix d’un petit et d’un moyen projet, des exemples et les outils que nous utiliserions : applications qui remplacent un fichier Excel, espaces clients, applications mobiles, tableaux de bord, IA, migrations, sites internet et diagnostics." property="og:description"/><meta property="og:url" content="https://codingcovered.com/fr/what-we-build"><meta content="https://codingcovered.com/fr/img/what-we-build.png" property="og:image"/><meta content="summary_large_image" name="twitter:card"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
-<link href="../pages.css" rel="stylesheet"/>
-<link rel="alternate" hreflang="en" href="https://codingcovered.com/what-we-build.html">
-<link rel="alternate" hreflang="de" href="https://codingcovered.com/de/what-we-build.html">
-<link rel="alternate" hreflang="fr" href="https://codingcovered.com/fr/what-we-build.html">
-<link rel="alternate" hreflang="nl" href="https://codingcovered.com/nl/what-we-build.html">
-<link rel="alternate" hreflang="es" href="https://codingcovered.com/es/what-we-build.html">
-<link rel="alternate" hreflang="x-default" href="https://codingcovered.com/what-we-build.html">
+<link href="../v8.css" rel="stylesheet"/><link rel="alternate" hreflang="en" href="https://codingcovered.com/what-we-build">
+<link rel="alternate" hreflang="de" href="https://codingcovered.com/de/what-we-build">
+<link rel="alternate" hreflang="fr" href="https://codingcovered.com/fr/what-we-build">
+<link rel="alternate" hreflang="nl" href="https://codingcovered.com/nl/what-we-build">
+<link rel="alternate" hreflang="es" href="https://codingcovered.com/es/what-we-build">
+<link rel="alternate" hreflang="x-default" href="https://codingcovered.com/what-we-build">
 <meta property="og:locale" content="fr_FR">
 </head>
-<body>
-<!--
-  Every offer stands alone, between "part" and "/part". A price also shows in the list at the top of this page, in the same list
-  on the home page and in llms.txt. The prices of offers 3, 7 and 8 are on index.html, one-week-prototype.html, rescue.html and productcart.html too.
--->
-<a class="skip" href="#main">Aller au contenu</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
-<div class="bar">
-<header class="top">
-<a class="brand" href="index.html">Coding Covered</a>
-<nav aria-label="Site" class="nav">
-<a aria-current="page" href="what-we-build.html">Offres</a>
-<a href="sample-quote.html">Exemple de devis</a>
-<a href="plans.html">Plans types</a>
-<a href="about.html">À propos</a>
-
-<details class="lang"><summary aria-label="Langue: Français">FR</summary><ul><li><a href="../what-we-build.html" lang="en" hreflang="en">English</a></li><li><a href="../de/what-we-build.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/what-we-build.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../nl/what-we-build.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/what-we-build.html" lang="es" hreflang="es">Español</a></li></ul></details>
-    <a class="mail" href="#contact">Contact</a>
-</nav>
-</header>
-<hr class="page-rule"/>
-</div>
-<main class="sheet" id="main">
-<section aria-labelledby="h-top" class="row page-hero first"><div class="in row-in">
-<h1 id="h-top">Quel problème faut-il régler ?</h1>
-<p class="lede">Trouvez le vôtre, voyez la solution et ce qu’elle coûte. <span class="cur">Prix en dollars américains.</span></p>
-<nav aria-label="Aller à une offre" class="ix"><ul><li><a href="#spreadsheet"><img alt="" height="350" loading="lazy" src="../img/offers/spreadsheet-s.webp" width="560"/><span>Fichiers Excel</span></a></li><li><a href="#portals"><img alt="" height="350" loading="lazy" src="../img/offers/portals-s.webp" width="560"/><span>Réservations</span></a></li><li><a href="#connect"><img alt="" height="350" loading="lazy" src="../img/offers/connect-s.webp" width="560"/><span>Outils reliés</span></a></li><li><a href="#dashboard"><img alt="" height="350" loading="lazy" src="../img/offers/dashboard-s.webp" width="560"/><span>Tableaux de bord</span></a></li><li><a href="#ai"><img alt="" height="350" loading="lazy" src="../img/offers/ai-s.webp" width="560"/><span>Réponses par IA</span></a></li><li><a href="#website"><img alt="" height="350" loading="lazy" src="../img/offers/website-s.webp" width="560"/><span>Sites internet</span></a></li><li><a href="#finish"><img alt="" height="350" loading="lazy" src="../img/offers/finish-s.webp" width="560"/><span>Réparer une application</span></a></li><li><a href="#prototype"><img alt="" height="350" loading="lazy" src="../img/offers/prototype-s.webp" width="560"/><span>Nouvelles idées</span></a></li><li><a href="#move"><img alt="" height="350" loading="lazy" src="../img/offers/move-s.webp" width="560"/><span>Migrations</span></a></li><li><a href="#addons"><img alt="" height="350" loading="lazy" src="../img/offers/addons-s.webp" width="560"/><span>Petits outils</span></a></li><li><a href="#checkups"><img alt="" height="350" loading="lazy" src="../img/offers/checkups-s.webp" width="560"/><span>Diagnostics</span></a></li><li><a href="#games"><img alt="" height="350" loading="lazy" src="../img/offers/games-s.webp" width="560"/><span>Jeux et cartes</span></a></li></ul></nav>
-</div></section>
-<!-- part: the offers. Each stands alone. A price also shows on the home page and in llms.txt; prototype, finish and move on one-week-prototype.html, rescue.html and productcart.html too -->
-<section aria-label="Douze types de projets" class="row sec" id="offers"><div class="c"><article aria-labelledby="o-spreadsheet" class="o7" id="spreadsheet">
-<figure><img alt="Le suivi des réparations d’un atelier de machines à coudre : huit machines, du dépôt au retrait, dont une avec cinq jours de retard." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/spreadsheet.webp" srcset="../img/offers/spreadsheet-s.webp 560w, ../img/offers/spreadsheet.webp 1200w" width="1200"/><figcaption>Exemple, avec une entreprise fictive</figcaption></figure>
-<div><h2 id="o-spreadsheet">Une seule personne comprend le fichier Excel</h2><p class="fix">Une application où vos salariés se connectent, avec vos règles intégrées.</p>
-<p class="buy"><a class="btn" data-about="Une application pour remplacer un fichier Excel" href="#contact">Nous en parler</a><span class="cost"><b>4 000 à 7 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="spreadsheets.html">Formules, exemples et outils utilisés<span class="sr"> : Fichiers Excel</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-portals" class="o7" id="portals">
-<figure><img alt="Une application de réservation pour des sorties en kayak : une carte des sorties, une sortie avec ses horaires et ses prix, et un billet." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/portals.webp" srcset="../img/offers/portals-s.webp 560w, ../img/offers/portals.webp 1200w" width="1200"/><figcaption>Exemple, avec une entreprise fictive</figcaption></figure>
-<div><h2 id="o-portals">Nos clients doivent appeler pour réserver ou commander</h2><p class="fix">Vos clients réservent, paient et repassent commande seuls, à toute heure.</p>
-<p class="buy"><a class="btn" data-about="Devis, réservations ou espace client" href="#contact">Nous en parler</a><span class="cost"><b>5 000 à 8 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="bookings.html">Formules, exemples et outils utilisés<span class="sr"> : Réservations</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-connect" class="o7" id="connect">
-<figure><img alt="64 commandes d’une boutique en ligne transmises à la comptabilité et 63 à l’expédition, avec une commande en attente, retentée avant l’envoi d’une alerte." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/connect.webp" srcset="../img/offers/connect-s.webp 560w, ../img/offers/connect.webp 1200w" width="1200"/><figcaption>Exemple, avec une entreprise fictive</figcaption></figure>
-<div><h2 id="o-connect">On saisit chaque commande deux fois</h2><p class="fix">Les outils que vous payez déjà se transmettent la commande tout seuls.</p>
-<p class="buy"><a class="btn" data-about="Des outils à relier" href="#contact">Nous en parler</a><span class="cost"><b>1 500 à 3 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="connected-tools.html">Formules, exemples et outils utilisés<span class="sr"> : Outils reliés</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-dashboard" class="o7" id="dashboard">
-<figure><img alt="Un tableau de bord pour quatre bars à soupes : les ventes de la semaine, et une alerte sur le coût matière de l’un d’eux, qui semble anormal." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/dashboard.webp" srcset="../img/offers/dashboard-s.webp 560w, ../img/offers/dashboard.webp 1200w" width="1200"/><figcaption>Exemple, avec une entreprise fictive</figcaption></figure>
-<div><h2 id="o-dashboard">Je ne sais pas où on en est</h2><p class="fix">Les chiffres que vous regardez chaque jour, réunis sur un seul écran.</p>
-<p class="buy"><a class="btn" data-about="Mes chiffres sur un seul écran" href="#contact">Nous en parler</a><span class="cost"><b>5 000 à 8 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="dashboards.html">Formules, exemples et outils utilisés<span class="sr"> : Tableaux de bord</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-ai" class="o7" id="ai">
-<figure><img alt="Une question sur le remorquage, avec un non clair pour réponse, à côté de la page du règlement où le passage est surligné." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/ai.webp" srcset="../img/offers/ai-s.webp 560w, ../img/offers/ai.webp 1200w" width="1200"/><figcaption>Exemple, avec une entreprise fictive</figcaption></figure>
-<div><h2 id="o-ai">La réponse est dans un document introuvable</h2><p class="fix">Posez la question avec vos mots, et voyez la page d’où vient la réponse.</p>
-<p class="buy"><a class="btn" data-about="Une IA qui connaît mon entreprise" href="#contact">Nous en parler</a><span class="cost"><b>5 000 à 8 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="ai-answers.html">Formules, exemples et outils utilisés<span class="sr"> : Réponses par IA</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-website" class="o7" id="website">
-<figure><img alt="La page d’accueil d’une entreprise d’élagage, avec un bouton pour demander un prix." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/website.webp" srcset="../img/offers/website-s.webp 560w, ../img/offers/website.webp 1200w" width="1200"/><figcaption>Démo. Réalisée par Coding Covered, données fictives.</figcaption></figure>
-<div><h2 id="o-website">Notre site est visité, mais personne n’écrit</h2><p class="fix">Des pages rapides qui disent ce que vous faites et facilitent la prise de contact.</p>
-<p class="buy"><a class="btn" data-about="Un site internet" href="#contact">Nous en parler</a><span class="cost"><b>3 000 à 5 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="websites.html">Formules, exemples et outils utilisés<span class="sr"> : Sites internet</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-finish" class="o7" id="finish">
-<figure><img alt="Une application de réservation de kayaks avant sa réparation : deux appuis rapides ont créé deux réservations." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/finish.webp" srcset="../img/offers/finish-s.webp 560w, ../img/offers/finish.webp 1200w" width="1200"/><figcaption>Démo. Réalisée par Coding Covered, données fictives.</figcaption></figure>
-<div><h2 id="o-finish">Notre application est à moitié finie et on ne s’y fie pas</h2><p class="fix">Nous la vérifions, corrigeons ce qui est risqué et la mettons en ligne.</p>
-<p class="buy"><a class="btn" data-about="Une application à terminer, à réparer ou à vérifier" href="#contact">Nous en parler</a><span class="cost"><b>499 $</b> <small>le diagnostic</small></span></p><p class="more7"><a href="fix-an-app.html">Formules, exemples et outils utilisés<span class="sr"> : Réparer une application</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-prototype" class="o7" id="prototype">
-<figure><img alt="Trois écrans d’une application mobile pour l’entretien de chalets, qui fonctionne même sans réseau." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/prototype.webp" srcset="../img/offers/prototype-s.webp 560w, ../img/offers/prototype.webp 1200w" width="1200"/><figcaption>Démo. Réalisée par Coding Covered, données fictives.</figcaption></figure>
-<div><h2 id="o-prototype">J’ai une idée, mais rien à montrer</h2><p class="fix">Une application qui marche en une semaine, puis la version complète sur la même base.</p>
-<p class="buy"><a class="btn" data-about="Un prototype en une semaine" href="#contact">Nous en parler</a><span class="cost"><b>2 000 $</b> <small>pour une semaine</small></span></p><p class="more7"><a href="new-ideas.html">Formules, exemples et outils utilisés<span class="sr"> : Nouvelles idées</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-move" class="o7" id="move">
-<figure><img alt="Le rapport d’une migration de boutique, qui compte les produits, les clients, les commandes et les anciens liens dans l’ancienne boutique et dans la nouvelle." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/move.webp" srcset="../img/offers/move-s.webp 560w, ../img/offers/move.webp 1200w" width="1200"/><figcaption>Exemple, avec une entreprise fictive</figcaption></figure>
-<div><h2 id="o-move">La plateforme de notre boutique en ligne va fermer</h2><p class="fix">Nous transférons tout sur des comptes à votre nom.</p>
-<p class="buy"><a class="btn" data-about="Quelque chose à transférer" href="#contact">Nous en parler</a><span class="cost"><b>1 500 à 2 500 $</b> <small>jusqu’à 1 500 produits</small></span></p><p class="more7"><a href="moving-stores.html">Formules, exemples et outils utilisés<span class="sr"> : Migrations</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-addons" class="o7" id="addons">
-<figure><img alt="Une liste de produits à côté de la planche d’étiquettes créée à partir d’elle." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/addons.webp" srcset="../img/offers/addons-s.webp 560w, ../img/offers/addons.webp 1200w" width="1200"/><figcaption>Démo. Réalisée par Coding Covered, données fictives.</figcaption></figure>
-<div><h2 id="o-addons">Je refais les mêmes clics tous les jours</h2><p class="fix">Un petit outil qui fait ces clics à votre place.</p>
-<p class="buy"><a class="btn" data-about="Un petit outil ou un module à ajouter" href="#contact">Nous en parler</a><span class="cost"><b>750 à 1 500 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="small-tools.html">Formules, exemples et outils utilisés<span class="sr"> : Petits outils</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-checkups" class="o7" id="checkups">
-<figure><img alt="La première page du diagnostic d’une application : 17 problèmes trouvés, classés par urgence." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/checkups.webp" srcset="../img/offers/checkups-s.webp 560w, ../img/offers/checkups.webp 1200w" width="1200"/><figcaption>Démo. Réalisée par Coding Covered, données fictives.</figcaption></figure>
-<div><h2 id="o-checkups">Quelque chose cloche et personne ne sait quoi</h2><p class="fix">La liste écrite de ce que nous avons trouvé, le plus grave en premier.</p>
-<p class="buy"><a class="btn" data-about="Un diagnostic" href="#contact">Nous en parler</a><span class="cost"><b>499 $</b> <small>le diagnostic</small></span></p><p class="more7"><a href="check-ups.html">Formules, exemples et outils utilisés<span class="sr"> : Diagnostics</span></a></p>
-</div>
-</article>
-<article aria-labelledby="o-games" class="o7" id="games">
-<figure><img alt="Le plan d’une ville pour un festival gourmand, avec 38 adresses à chercher et à filtrer." height="750" loading="lazy" sizes="(max-width:1000px) 92vw, 640px" src="../img/offers/games.webp" srcset="../img/offers/games-s.webp 560w, ../img/offers/games.webp 1200w" width="1200"/><figcaption>Démo. Réalisée par Coding Covered, données fictives.</figcaption></figure>
-<div><h2 id="o-games">On cherche une animation pour notre événement</h2><p class="fix">Un jeu, un quiz ou une carte qui s’ouvre dans le navigateur.</p>
-<p class="buy"><a class="btn" data-about="Un jeu, un quiz ou une carte" href="#contact">Nous en parler</a><span class="cost"><b>3 000 à 6 000 $</b> <small>pour un petit projet</small></span></p><p class="more7"><a href="games-and-maps.html">Formules, exemples et outils utilisés<span class="sr"> : Jeux et cartes</span></a></p>
-</div>
-</article>
-</div></section>
-<!-- /part -->
-<section aria-labelledby="h-more" class="row sec" id="more"><div class="c two-up"><h2 id="h-more">Avant de nous écrire</h2>
-<div class="lines"><details class="ln" id="tools"><summary><h3>Avec quoi nous travaillons, et pourquoi</h3></summary><div class="bd"><p>La plupart des applications reposent sur cet ensemble. Vous n’avez rien à choisir. Si vous avez déjà une préférence, dites-le.</p>
+<body class="k"><a class="k-skip" href="#main">Aller au contenu</a><!--visitor--><script>ccBar(document.currentScript)</script><!--/visitor-->
+<div class="k k-bar"><header class="k-top"><a class="k-brand" href="index.html">Coding Covered</a>
+<details class="k-menu"><summary><span class="s1">Ce que nous faisons</span><span class="s2">Menu</span></summary><div class="k-tree"><ul><li><b><a href="serve-your-customers.html">Servir vos clients</a></b><ul><li><a href="websites.html">Sites internet</a></li><li><a href="bookings.html">Réservations et commandes</a></li><li><a href="moving-stores.html">Migration d’une boutique en ligne</a></li><li><a href="games-and-maps.html">Jeux et cartes</a></li></ul></li><li><b><a href="run-your-business.html">Gérer votre entreprise</a></b><ul><li><a href="spreadsheets.html">Du fichier Excel à l’application</a></li><li><a href="dashboards.html">Tableaux de bord</a></li><li><a href="connected-tools.html">Outils reliés</a></li><li><a href="ai-answers.html">Des réponses tirées de vos documents</a></li><li><a href="small-tools.html">Petits outils</a></li></ul></li><li><b><a href="fix-what-you-have.html">Réparer l’existant</a></b><ul><li><a href="fix-an-app.html">Réparer une application</a></li><li><a href="check-ups.html">Diagnostics</a></li></ul></li><li><b><a href="build-something-new.html">Créer du nouveau</a></b><ul><li><a href="new-ideas.html">Nouvelles idées</a></li></ul></li></ul><p class="k-small"><a href="how-it-works.html">Comment ça marche</a><a href="about.html">À propos</a><a href="contact.html">Contact</a></p><p class="k-small"><a href="../what-we-build.html" lang="en" hreflang="en">English</a><a href="../de/what-we-build.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/what-we-build.html" lang="fr" hreflang="fr" aria-current="true">Français</a><a href="../nl/what-we-build.html" lang="nl" hreflang="nl">Nederlands</a><a href="../es/what-we-build.html" lang="es" hreflang="es">Español</a></p><p><a aria-current="page" href="what-we-build.html">Toutes les offres et tous les prix sur une page</a></p></div></details>
+<a class="k-wide" href="how-it-works.html">Comment ça marche</a><a class="k-wide" href="about.html">À propos</a><details class="k-lang k-wide"><summary aria-label="Langue: Français">Français</summary><ul><li><a href="../what-we-build.html" lang="en" hreflang="en">English</a></li><li><a href="../de/what-we-build.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../fr/what-we-build.html" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../nl/what-we-build.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../es/what-we-build.html" lang="es" hreflang="es">Español</a></li></ul></details><a class="k-wide" href="contact.html">Contact</a></header><nav aria-label="Vous êtes ici" class="k-trail"><ol><li><a href="index.html">Accueil</a></li><li><span aria-current="page">Toutes les offres et tous les prix</span></li></ol></nav></div>
+<main id="main">
+<section class="k-page"><h1>Toutes les offres et tous les prix</h1><p>Les prix sont pour un petit projet. <span class="cur">Prix en dollars américains.</span></p></section><div id="offers"><section class="k-two k-all"><h2><a href="serve-your-customers.html">Servir vos clients</a></h2><div><table class="k-sizes"><tbody><tr id="website"><th scope="row"><a href="websites.html">Sites internet</a></th><td>Notre site est visité, mais personne n’écrit</td><td class="pr">3 000 à 5 000 $</td></tr><tr id="portals"><th scope="row"><a href="bookings.html">Réservations et commandes</a></th><td>Nos clients doivent appeler pour réserver ou commander</td><td class="pr">5 000 à 8 000 $</td></tr><tr id="move"><th scope="row"><a href="moving-stores.html">Migration d’une boutique en ligne</a></th><td>La plateforme de notre boutique en ligne va fermer</td><td class="pr">1 500 à 2 500 $</td></tr><tr id="games"><th scope="row"><a href="games-and-maps.html">Jeux et cartes</a></th><td>On cherche une animation pour notre événement</td><td class="pr">3 000 à 6 000 $</td></tr></tbody></table></div></section><section class="k-two k-all"><h2><a href="run-your-business.html">Gérer votre entreprise</a></h2><div><table class="k-sizes"><tbody><tr id="spreadsheet"><th scope="row"><a href="spreadsheets.html">Du fichier Excel à l’application</a></th><td>Une seule personne comprend le fichier Excel</td><td class="pr">4 000 à 7 000 $</td></tr><tr id="dashboard"><th scope="row"><a href="dashboards.html">Tableaux de bord</a></th><td>Je ne sais pas où on en est</td><td class="pr">5 000 à 8 000 $</td></tr><tr id="connect"><th scope="row"><a href="connected-tools.html">Outils reliés</a></th><td>On saisit chaque commande deux fois</td><td class="pr">1 500 à 3 000 $</td></tr><tr id="ai"><th scope="row"><a href="ai-answers.html">Des réponses tirées de vos documents</a></th><td>La réponse est dans un document introuvable</td><td class="pr">5 000 à 8 000 $</td></tr><tr id="addons"><th scope="row"><a href="small-tools.html">Petits outils</a></th><td>Je refais les mêmes clics tous les jours</td><td class="pr">750 à 1 500 $</td></tr></tbody></table></div></section><section class="k-two k-all"><h2><a href="fix-what-you-have.html">Réparer l’existant</a></h2><div><table class="k-sizes"><tbody><tr id="finish"><th scope="row"><a href="fix-an-app.html">Réparer une application</a></th><td>Notre application est à moitié finie et on ne s’y fie pas</td><td class="pr">499 $ <small>le diagnostic</small></td></tr><tr id="checkups"><th scope="row"><a href="check-ups.html">Diagnostics</a></th><td>Quelque chose cloche et personne ne sait quoi</td><td class="pr">499 $ <small>le diagnostic</small></td></tr></tbody></table></div></section><section class="k-two k-all"><h2><a href="build-something-new.html">Créer du nouveau</a></h2><div><table class="k-sizes"><tbody><tr id="prototype"><th scope="row"><a href="new-ideas.html">Nouvelles idées</a></th><td>J’ai une idée, mais rien à montrer</td><td class="pr">2 000 $ <small>pour une semaine</small></td></tr></tbody></table></div></section></div>
+<section class="k-two" id="more"><h2>Avant de nous écrire</h2><div><details class="k-fold" id="tools"><summary><h3>Avec quoi nous travaillons, et pourquoi</h3></summary><div class="bd"><p>La plupart des applications reposent sur cet ensemble. Vous n’avez rien à choisir. Si vous avez déjà une préférence, dites-le.</p>
 <table class="needs three">
 <thead><tr><th>élément</th><th>notre choix</th><th>pourquoi</th></tr></thead>
 <tbody>
@@ -171,7 +55,7 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 <li><b>Cloudflare à la place de Vercel :</b> quand la facture mensuelle doit rester minuscule.</li>
 <li><b>Better Auth à la place de Clerk :</b> quand vous voulez garder les données de connexion dans votre propre base, et que quelqu’un tiendra l’outil à jour.</li>
 </ul></div></details>
-<details class="ln" id="custom"><summary><h3>Projets sur mesure</h3></summary><div class="bd"><p class="intro">Nous prenons aussi des projets sur mesure. Certains des grands projets ci-dessus en font partie. Ils sont plus complexes : quelques éléments doivent donc être réunis avant de commencer. Dites-nous ce que vous voulez créer. Nous vous dirons ce qu’il nous faudrait de votre part, et si nous pouvons nous en charger.</p>
+<details class="k-fold" id="custom"><summary><h3>Projets sur mesure</h3></summary><div class="bd"><p class="intro">Nous prenons aussi des projets sur mesure. Certains des grands projets ci-dessus en font partie. Ils sont plus complexes : quelques éléments doivent donc être réunis avant de commencer. Dites-nous ce que vous voulez créer. Nous vous dirons ce qu’il nous faudrait de votre part, et si nous pouvons nous en charger.</p>
 <table class="needs">
 <thead><tr><th>par exemple</th><th>ce qu’il faut réunir d’abord</th></tr></thead>
 <tbody>
@@ -189,17 +73,17 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 </table>
 <p class="after-steps">Vous recevez un devis une fois ces éléments réunis. Un grand projet avance par phases, et chaque phase a son prix fixe et sa propre fin.</p>
 <p class="more"><a data-about="Un projet sur mesure" href="#contact">Parlez-nous d’un projet sur mesure</a></p></div></details>
-<details class="ln" id="sizes"><summary><h3>Ce qui fait un petit, un moyen ou un grand projet</h3></summary><div class="bd"><p>Plus de types d’utilisateurs, plus de systèmes à relier, des paiements, d’anciennes données à reprendre, et des règles qui doivent être parfaitement justes. Chaque élément ajoute du travail et des tests. Une même quantité de travail coûte à peu près le même prix, où qu’elle figure sur cette page.</p>
+<details class="k-fold" id="sizes"><summary><h3>Ce qui fait un petit, un moyen ou un grand projet</h3></summary><div class="bd"><p>Plus de types d’utilisateurs, plus de systèmes à relier, des paiements, d’anciennes données à reprendre, et des règles qui doivent être parfaitement justes. Chaque élément ajoute du travail et des tests. Une même quantité de travail coûte à peu près le même prix, où qu’elle figure sur cette page.</p>
 </div></details>
-<details class="ln" id="paying"><summary><h3>Comment se passe le paiement</h3></summary><div class="bd"><ul class="opts"><li><b>Paiement :</b> la moitié pour démarrer, la seconde moitié quand vous avez vérifié le travail terminé. À partir de 3 000 $, un quart du prix, pris sur cette seconde moitié, est dû dès que les contrôles de mi-parcours sont validés.</li><li><b>Tiers de confiance :</b> un tiers peut garder le premier paiement jusqu’à ce que vos contrôles soient validés. Ses frais sont à votre charge, 52 $ pour 2 000 $ chez Escrow.com.</li><li><b>Ensuite :</b> l’hébergeur et les autres sociétés vous facturent directement, 25 à 35 $ par mois dans notre <a href="sample-quote.html">exemple de devis</a>. Si vous voulez que nous suivions l’application, c’est 300 $ par mois.</li><li><b>Durée :</b> votre devis donne la date de début, le jour du premier essai et la date de fin. L’exemple dure environ cinq semaines.</li></ul></div></details>
-<details class="ln" id="price"><summary><h3>Ce qui fait le prix</h3></summary><div class="bd"><p>Pour une création : combien de types d’utilisateurs se connectent et ce que chacun peut faire, combien de systèmes sont reliés, si de l’argent y circule, et la quantité d’anciennes données à reprendre.</p><p>Pour une application que vous avez déjà, l’état du code compte autant que la modification voulue. Avant le devis, nous l’analysons avec SonarQube, qui compte les bugs, les alertes de sécurité, le code en double et les fonctions difficiles à suivre, et nous lisons les parties concernées par votre modification. Vous recevez les résultats de l’analyse avec le devis.</p></div></details>
-<details class="ln" id="after"><summary><h3>Qui s’en occupe une fois l’outil en service</h3></summary><div class="bd"><p>Un logiciel demande un suivi. Next.js, l’outil principal de la plupart des applications que nous créerions, publie ces derniers temps une mise à jour de sécurité environ une fois par mois, et quelqu’un doit installer chacune d’elles. Votre devis dit qui s’en charge :</p>
+<details class="k-fold" id="paying"><summary><h3>Comment se passe le paiement</h3></summary><div class="bd"><ul class="opts"><li><b>Paiement :</b> la moitié pour démarrer, la seconde moitié quand vous avez vérifié le travail terminé. À partir de 3 000 $, un quart du prix, pris sur cette seconde moitié, est dû dès que les contrôles de mi-parcours sont validés.</li><li><b>Tiers de confiance :</b> un tiers peut garder le premier paiement jusqu’à ce que vos contrôles soient validés. Ses frais sont à votre charge, 52 $ pour 2 000 $ chez Escrow.com.</li><li><b>Ensuite :</b> l’hébergeur et les autres sociétés vous facturent directement, 25 à 35 $ par mois dans notre <a href="sample-quote.html">exemple de devis</a>. Si vous voulez que nous suivions l’application, c’est 300 $ par mois.</li><li><b>Durée :</b> votre devis donne la date de début, le jour du premier essai et la date de fin. L’exemple dure environ cinq semaines.</li></ul></div></details>
+<details class="k-fold" id="price"><summary><h3>Ce qui fait le prix</h3></summary><div class="bd"><p>Pour une création : combien de types d’utilisateurs se connectent et ce que chacun peut faire, combien de systèmes sont reliés, si de l’argent y circule, et la quantité d’anciennes données à reprendre.</p><p>Pour une application que vous avez déjà, l’état du code compte autant que la modification voulue. Avant le devis, nous l’analysons avec SonarQube, qui compte les bugs, les alertes de sécurité, le code en double et les fonctions difficiles à suivre, et nous lisons les parties concernées par votre modification. Vous recevez les résultats de l’analyse avec le devis.</p></div></details>
+<details class="k-fold" id="after"><summary><h3>Qui s’en occupe une fois l’outil en service</h3></summary><div class="bd"><p>Un logiciel demande un suivi. Next.js, l’outil principal de la plupart des applications que nous créerions, publie ces derniers temps une mise à jour de sécurité environ une fois par mois, et quelqu’un doit installer chacune d’elles. Votre devis dit qui s’en charge :</p>
 <ul class="opts">
 <li><b>Un développeur de votre choix :</b> tout est sur vos comptes, et vous recevez un guide pour faire fonctionner l’application.</li>
 <li><b>Nous :</b> nous tenons l’application à jour et réparons ce qui casse, au mois. Vous pouvez arrêter à la fin de n’importe quel mois.</li>
 </ul><table class="sizes"><caption>Le suivi d’une application en service</caption><tbody><tr><th scope="row">Petit</th><td>Mises à jour installées, sauvegardes contrôlées, pannes examinées. Jusqu’à 4 heures de travail</td><td class="pr">300 $ par mois</td></tr><tr><th scope="row">Moyen</th><td>La même chose, avec en plus de petites fonctions et la publication des versions sur l’App Store et Google Play. Jusqu’à 10 heures de travail</td><td class="pr">700 $ par mois</td></tr><tr class="q"><th scope="row">Grand</th><td>Une application sans laquelle toute votre entreprise s’arrête</td><td class="pr">Sur devis</td></tr></tbody></table>
 <p>Les services utilisés par votre application vous sont facturés directement. Votre devis les liste, avec le coût mensuel de chacun.</p></div></details>
-<details class="ln" id="team"><summary><h3>Prestations à prix fixe pour un logiciel que vous vendez déjà</h3></summary><div class="bd"><p>Un travail terminé à prix fixe, pour une société qui a sa propre application ou son propre site.</p><table class="jobs">
+<details class="k-fold" id="team"><summary><h3>Prestations à prix fixe pour un logiciel que vous vendez déjà</h3></summary><div class="bd"><p>Un travail terminé à prix fixe, pour une société qui a sa propre application ou son propre site.</p><table class="jobs">
 <tbody>
 <tr id="p-expo">
 <td class="job"><strong>Mettre à niveau une application Expo</strong><b class="price">1 500 à 4 000 $</b><span>Passage au SDK actuel, remplacement des bibliothèques abandonnées, et test des versions iOS et Android.</span></td>
@@ -218,42 +102,9 @@ b.onclick=function(){if(bar[3])set('en');p.remove()};p.appendChild(a);p.appendCh
 </tr>
 </tbody>
 </table></div></details>
-</div></div></section>
-<section aria-labelledby="h-contact" class="row sec contact" id="contact">
-<div class="c ask-us">
-<div class="words">
-<h2 id="h-contact">Parlez-nous de votre projet</h2>
-<p class="soon">Vous recevez une réponse écrite au plus tard à la fin du jour ouvré suivant.</p>
-<p class="tongue">Écrivez-nous en français, nous vous répondons en français.</p>
-<div class="address">
-<a href="mailto:sales@codingcovered.com?subject=Un%20projet%20pour%20Coding%20Covered">sales@codingcovered.com</a>
-<button class="copy" data-copy="sales@codingcovered.com" type="button">Copier l’adresse</button>
-</div>
-</div>
-<form aria-label="Rédiger votre message" class="helper" hidden="">
-<p class="about-line" hidden=""></p>
-<label for="m-want">Que faut-il créer ou réparer ?</label><textarea id="m-want" rows="3"></textarea>
-<label for="m-who">Votre nom et votre entreprise</label><input autocomplete="name" id="m-who" type="text"/>
-<details class="extra"><summary>Ajouter des précisions</summary>
-<label for="m-now">Qu’utilisez-vous aujourd’hui ?</label><textarea id="m-now" rows="2"></textarea>
-<label for="m-when">Y a-t-il une date limite ?</label><input autocomplete="off" id="m-when" type="text"/></details>
-<div class="send"><a class="btn" href="mailto:sales@codingcovered.com" id="m-gmail" rel="noopener" target="_blank">Ouvrir dans Gmail</a><a class="btn second" href="mailto:sales@codingcovered.com" id="m-mail">Ouvrir dans ma messagerie</a><button class="as-link" id="m-copy" type="button">Copier le message</button></div>
-<p class="small" id="m-note" role="status">Vous envoyez le message depuis votre propre messagerie. Rien n’est enregistré ici.</p>
-</form>
-</div>
-</section>
+</div></section>
+<section aria-labelledby="h-w" class="k-write" id="contact"><div><h2 id="h-w">Dites-nous ce qu’il vous faut</h2><p>Vous recevez une réponse écrite au plus tard à la fin du jour ouvré suivant.</p></div><div class="to"><a class="k-btn" href="contact.html">Écrivez-nous</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></div></section>
 </main>
-<footer class="foot">
-<div class="foot-in">
-<nav aria-label="Toutes les pages" class="foot-cols three">
-<div><b>Ce que nous faisons</b><a href="what-we-build.html">Offres et prix</a><a href="plans.html">Plans types</a><a href="one-week-prototype.html">Prototype en une semaine</a><a href="growers.html">Pour les pépiniéristes</a></div>
-<div><b>L’entreprise</b><a href="about.html">À propos</a><a href="sample-quote.html">Un exemple de devis</a><a href="sample-review.html">Un exemple de rapport</a></div>
-<div><b>En libre accès</b><a href="developer-left.html">Quand votre développeur s’en va</a></div>
-</nav>
-<p aria-hidden="true" class="foot-name">Coding Covered</p>
-<p class="foot-end"><span>© 2026 Coding Covered</span><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></p>
-</div>
-</footer>
-<script defer="" src="site.js"></script>
-</body>
-</html>
+<footer class="k k-foot"><span>© 2026 Coding Covered</span><a href="sample-quote.html">Un exemple de devis</a><a href="sample-review.html">Un exemple de diagnostic</a><a href="plans.html">Plans types</a><a href="how-it-works.html">Comment ça marche</a><a href="about.html">À propos</a><a href="mailto:sales@codingcovered.com">sales@codingcovered.com</a></footer>
+<script src="../v8.js"></script><script defer="" src="site.js"></script>
+</body></html>

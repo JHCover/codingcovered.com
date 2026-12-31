@@ -108,3 +108,6 @@ Custom projects are more complex work that needs something in place first, such 
 
 ## Languages
 Clients can write in English, German, French, Dutch or Spanish, and get an answer in the same language. Calls are in English.
+
+## Demos
+- [Ten demos to try in the browser](https://codingcovered.com/demos/): order pages, a store move, a town map, a phone app and more, with made-up data.

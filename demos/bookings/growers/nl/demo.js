@@ -2,13 +2,11 @@ window.demo = {
  "title": "Bestelpagina van een kwekerij",
  "app": "../app.html?lang=nl",
  "words": {
-  "demo": "Demo.",
-  "by": "Gemaakt door Coding Covered, met voorbeeldgegevens.",
-  "shownAs": "Bekijk als",
   "language": "Taal",
   "again": "Opnieuw beginnen",
   "loading": "De demo wordt klaargezet.",
-  "places": "Begin hier"
+  "places": "Probeer dit",
+  "made": "Een demo met verzonnen gegevens"
  },
  "languages": [
   {
@@ -72,5 +70,9 @@ window.demo = {
     "ownPrices": true
    }
   }
- ]
+ ],
+ "back": {
+  "at": "../../../../nl/growers.html",
+  "label": "Terug naar onze site"
+ }
 };

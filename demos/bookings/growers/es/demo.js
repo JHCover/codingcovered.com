@@ -2,13 +2,11 @@ window.demo = {
  "title": "La página de pedidos de un vivero",
  "app": "../app.html?lang=es",
  "words": {
-  "demo": "Demo.",
-  "by": "Hecha por Coding Covered, con datos de ejemplo.",
-  "shownAs": "Ver como",
   "language": "Idioma",
   "again": "Empezar de nuevo",
   "loading": "Preparando la demo.",
-  "places": "Por dónde empezar"
+  "places": "Pruebe esto",
+  "made": "Una demo con datos inventados"
  },
  "languages": [
   {
@@ -72,5 +70,9 @@ window.demo = {
     "ownPrices": true
    }
   }
- ]
+ ],
+ "back": {
+  "at": "../../../../es/growers.html",
+  "label": "Volver a nuestra web"
+ }
 };

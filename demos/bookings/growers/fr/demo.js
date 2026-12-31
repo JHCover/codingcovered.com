@@ -2,13 +2,11 @@ window.demo = {
  "title": "La page de commande d'un pépiniériste",
  "app": "../app.html?lang=fr",
  "words": {
-  "demo": "Démo.",
-  "by": "Réalisée par Coding Covered, données fictives.",
-  "shownAs": "Exemple",
   "language": "Langue",
   "again": "Recommencer",
   "loading": "La démo se charge.",
-  "places": "Par où commencer"
+  "places": "À essayer",
+  "made": "Une démo avec des données inventées"
  },
  "languages": [
   {
@@ -72,5 +70,9 @@ window.demo = {
     "ownPrices": true
    }
   }
- ]
+ ],
+ "back": {
+  "at": "../../../../fr/growers.html",
+  "label": "Retour à notre site"
+ }
 };

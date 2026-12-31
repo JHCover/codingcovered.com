@@ -2,13 +2,11 @@ window.demo = {
  "title": "A plant grower's order page",
  "app": "app.html?lang=en",
  "words": {
-  "demo": "Demo.",
-  "by": "Built by Coding Covered, sample data.",
-  "shownAs": "Shown as",
   "language": "Language",
   "again": "Start over",
   "loading": "Getting the demo ready.",
-  "places": "Places to start"
+  "places": "Try this",
+  "made": "A demo with made-up data"
  },
  "languages": [
   {
@@ -72,5 +70,9 @@ window.demo = {
     "ownPrices": true
    }
   }
- ]
+ ],
+ "back": {
+  "at": "../../../growers.html",
+  "label": "Back to our site"
+ }
 };

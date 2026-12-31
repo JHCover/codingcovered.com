@@ -2,13 +2,11 @@ window.demo = {
  "title": "Bestellseite einer Staudengärtnerei",
  "app": "../app.html?lang=de",
  "words": {
-  "demo": "Demo.",
-  "by": "Erstellt von Coding Covered, mit Beispieldaten.",
-  "shownAs": "Ansicht als",
   "language": "Sprache",
   "again": "Neu starten",
   "loading": "Die Demo wird geladen.",
-  "places": "Hier starten"
+  "places": "Probieren Sie",
+  "made": "Eine Demo mit erfundenen Daten"
  },
  "languages": [
   {
@@ -72,5 +70,9 @@ window.demo = {
     "ownPrices": true
    }
   }
- ]
+ ],
+ "back": {
+  "at": "../../../../de/growers.html",
+  "label": "Zurück zu unserer Website"
+ }
 };

@@ -1,0 +1,2 @@
+/* Does nothing for a visitor. The review bar loads only in a browser that once opened this site with #review at the end. */
+(function(){var me=document.currentScript.src;function f(){try{if(location.hash==='#review')localStorage.setItem('dev-review','on');if(localStorage.getItem('dev-review')!=='on'||window.devReviewOn)return;window.devReviewOn=1;['list.js','review.js'].forEach(function(n){var s=document.createElement('script');s.async=false;s.src=me.replace('on.js',n);document.head.append(s)})}catch(e){}}f();addEventListener('hashchange',f)})();

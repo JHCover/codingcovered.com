@@ -1,14 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; frame-src 'self'; form-action 'none'; base-uri 'none'">
-    <title>A plant grower's order page, a demo by Coding Covered</title>
-                        <link rel="stylesheet" href="shell.css">
-  <meta name="robots" content="noindex"><link rel="stylesheet" href="../../../dev.css"></head>
-  <body><div class="dev-strip"><b>Test version.</b> <a href="../../../../demos/bookings/growers/">See this page on the real site</a></div>
-    <script src="demo.js"></script>
-    <script src="shell.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Trayful, a plant grower's order page. A demo by Coding Covered</title>
+<link rel="stylesheet" href="trayful.css">
+<meta name="robots" content="noindex"><link rel="stylesheet" href="../../../dev.css"></head>
+<body><div class="dev-strip"><b>Test version.</b> <a href="../../../../demos/bookings/growers/">See this page on the real site</a></div>
+<header>
+<div id="strip">
+<p class="line"><span>Demo</span> <a href="../../">Back to Coding Covered</a></p>
+<nav id="sides" class="line" aria-label="Whose side"></nav>
+</div>
+<p id="place" class="line"><b>Trayful</b> <span id="firm"></span> <span id="me"></span></p>
+<nav id="pages" class="line" aria-label="Pages"></nav>
+</header>
+<p id="said" role="status"></p>
+<main id="main"></main>
+<script src="trayful-data.js"></script>
+<script src="trayful.js"></script>
+</body>
 </html>
